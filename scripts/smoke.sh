@@ -1,21 +1,30 @@
 #!/bin/bash
-# Run inside an isolated Linux cgroup and private /tmp.
+# Dedicated Linux test host with systemd, cgroup v2 and sudo.
 set -euo pipefail
-test ! -e /tmp/run
-export IPC_DIR=$(mktemp -d) RUNTIME_ID=source APP_CONFIG_PATH="$PWD/build/app.json" DATA_POOL_CAPACITY=16777216
-mkdir "$IPC_DIR/runtime"
-pids=()
+ipc=$(mktemp -d "$PWD/build/ipc.XXXXXX")
+mkdir "$ipc/runtime"
+prefix="pool-test-${ipc##*.}"
+units=()
 cleanup() {
-  for p in "${pids[@]}"; do kill "$p" 2>/dev/null || true; done
+  for unit in "${units[@]}"; do sudo systemctl stop "$unit" || true; done
   wait || true
-  for f in build/*.log; do tail -8 "$f"; done
+  grep -E 'state=(REJECTED|FAILED)|reason=.+ decision|timeout session|error=' build/{node,source}.log | tail -12 || true
+  for f in build/{node,source,pool}.log; do tail -8 "$f"; done
+  rm -rf -- "$ipc"
 }
 trap cleanup EXIT
-build/data-pool >build/pool.log 2>&1 & pids+=($!)
-SO_DIR="$IPC_DIR/no-plugins" build/node-scheduler >build/node.log 2>&1 & pids+=($!)
-SO_DIR="$PWD/build" build/business-runtime >build/source.log 2>&1 & pids+=($!)
-echo 'smoke 100' > "$IPC_DIR/input"
-mv "$IPC_DIR/input" /tmp/run
+start() {
+  local name=$1 cpu=$2 mem=$3 so=$4
+  shift 4
+  units+=("$prefix-$name")
+  sudo systemd-run --unit="$prefix-$name" --wait --pipe --collect --working-directory="$PWD" --uid="$(id -u)" \
+    -p PrivateTmp=yes -p CPUQuota="$cpu" -p MemoryMax="$mem" \
+    --setenv=RUNTIME_ID=source --setenv=IPC_DIR="$ipc" --setenv=APP_CONFIG_PATH="$PWD/build/app.json" \
+    --setenv=SO_DIR="$so" --setenv=DATA_POOL_CAPACITY=16777216 "$@" >"build/$name.log" 2>&1 &
+}
+start pool 100% 896M "$ipc/no-plugins" "$PWD/build/data-pool"
+start node 100% 512M "$ipc/no-plugins" "$PWD/build/node-scheduler"
+start source 200% 512M "$PWD/build" /bin/bash -c 'echo "smoke 100" >/tmp/run; exec ./build/business-runtime'
 for i in {1..300}; do
   if grep -q end_round=smoke build/source.log; then break; fi
   sleep .1
