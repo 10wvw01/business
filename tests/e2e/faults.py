@@ -1,4 +1,4 @@
-"""Controlled faults against only the V1.5.0 acceptance namespace. Run with sudo."""
+"""Controlled faults against only the V1.0 acceptance namespace. Run with sudo."""
 import base64
 import concurrent.futures
 import json

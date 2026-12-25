@@ -1,0 +1,52 @@
+name: Single node acceptance
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/accept.yml', 'scripts/accept.sh']
+permissions:
+  contents: read
+jobs:
+  k3s:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24.13'
+      - name: Prepare isolated K3s runner
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y busybox-static
+          cd "$RUNNER_TEMP"
+          url=https://github.com/k3s-io/k3s/releases/download/v1.33.6%2Bk3s1
+          curl -fsSL --retry 3 "$url/k3s" -o k3s
+          echo '86945269160fdd1bbd06283ea5b3bafd6c0ec0d1df3ac68ad3686656632081a5  k3s' | sha256sum -c -
+          sudo install k3s /usr/local/bin/k3s
+          sudo systemd-run --unit=accept-k3s --property=Delegate=yes /usr/local/bin/k3s server --disable=traefik,servicelb,metrics-server,local-storage,coredns --kubelet-arg=container-log-max-size=48Mi
+          for i in {1..90}; do
+            if sudo k3s kubectl get nodes 2>/dev/null | grep -w Ready; then exit 0; fi
+            sleep 2
+          done
+          sudo journalctl -u accept-k3s -n 20
+          exit 1
+      - name: Three pods, performance, failures, queue saturation, soak and evidence
+        run: bash scripts/accept.sh
+      - if: failure()
+        run: |
+          sudo k3s kubectl -n pheromone-v100 get pods -o wide || true
+          sudo k3s kubectl -n pheromone-v100 get events | tail -20 || true
+          for role in node pool source; do sudo k3s kubectl -n pheromone-v100 logs deploy/$role --tail=12 || true; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: acceptance
+          path: |
+            build/ack-e2e/
+            build/SHA256SUMS
+            build/modules.json
+            build/business.sha
+          retention-days: 7

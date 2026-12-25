@@ -18,3 +18,5 @@ make e2e 执行三轮首请求、50 次预热及 500 次正式采样。插件已
 ## 开发契约
 
 业务类型和 Actor 位于 business，导出函数位于 plugin。TaskA 读取 SessionDataA，转大写后写入 ResultDataB。Runtime 依据 Node 路由请求在进程内调用 NewResultNotify 并通知 Actor。更新业务函数时同步更新 [Node 配置](https://github.com/10wvw01/node-scheduler/blob/main/config/app.json)，升级模块依赖后重新构建部署。
+
+在全新专用节点执行 bash scripts/accept.sh 可生成 build/ack-e2e 完整归档并离线核验。GitHub Actions 的 Single node acceptance 工作流使用临时节点，支持手动复跑。
