@@ -1,5 +1,7 @@
 # business V1.0
 
+[概要设计](docs/overview.md) · [详细设计](docs/design.md) · [使用说明](docs/usage.md)
+
 基线为 [Pheromone-mini V1.5.0](https://github.com/10wvw01/Pheromone-mini/tree/e5f662eb99742148158d8026b299b164f43853a9)。本仓提供示例 Actor、对象、TaskA、NewResultNotify、业务进程入口和联合验收。使用 Linux amd64、Go 1.24.13、CGO、gcc、Python 3。
 
 ## 独立构建
