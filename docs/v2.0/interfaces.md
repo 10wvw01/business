@@ -56,6 +56,8 @@ R->>B: Completed
 B->>B: 核对会话 ID 再提交下一项
 ```
 
+*当前会话收到匹配的完成信号后，发起者才提交下一项。*
+
 ## 错误及重入
 
 沿用发起样例的 5 秒业务等待窗口。超时只结束本轮等待，不能证明任务未执行。重复 MessageID 由 Runtime 合并，业务 OnMessage 不负责全局去重。TaskA 输入为空或类型不符时返回错误，不能重复写结果。构造器错误、panic 与来源失效的处理见 [回调规则](https://github.com/10wvw01/node-scheduler/blob/feature/v2.0/docs/v2.0/07-message.md)。插件函数同步执行，调度器禁止直接加载业务 SO。
