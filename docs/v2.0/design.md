@@ -14,6 +14,8 @@ O[验收人员] --> V([关联任务与回调记录])
 E --> V
 ```
 
+*测试发起者提交输入，验收人员用同一会话核对函数执行和结果回调。*
+
 单会话输入为 pheromone，预期输出 PHEROMONE。目标是在不改变业务函数调用方式的条件下，让不同节点执行同一份 SO，并把结果交回发起进程。
 
 ## 2–3. 业务进程和对象关系
@@ -31,6 +33,8 @@ B --> S
 B -->|ResultNotify| A
 ```
 
+*Worker 执行 TaskA，业务 Actor 接收结果，两者通过 DataSDK 访问对象。*
+
 ```mermaid
 classDiagram
 Actor --> SessionDataA : Put
@@ -41,6 +45,8 @@ NewResultNotify --> ResultNotify : 构建
 Actor --> ResultNotify : 接收
 Actor --> ResultDataB : 校验
 ```
+
+*TaskA 把输入转换为结果对象，构造器提取会话标识，原 Actor 再读取结果校验内容。*
 
 ## 4–5. 业务开发契约与完整配置
 
@@ -117,6 +123,8 @@ M --> N[NewResultNotify]
 N --> C[来源 Actor]
 ```
 
+*输入事件触发 TaskA，结果事件触发 NewResultNotify，整个会话只创建一个计算任务。*
+
 ## 6. TaskA
 
 ```mermaid
@@ -130,7 +138,9 @@ E -->|通知不明| U[记录待核查引用并返回 nil]
 E -->|明确失败| F[返回 error]
 ```
 
-读取失败直接退出。沿用现有 NotifyError 行为，验收不能只检查 error。plugin/main.go 与 business/actor.go 中旧 ref.ID 日志改用 Bucket 和 ObjectKey，避免丢失跨节点关联。
+*TaskA 把输入转成大写并保留会话标识。即使函数返回成功，也要单独核查结果通知。*
+
+读取失败直接退出。plugin/main.go 与 business/actor.go 中旧 ref.ID 日志改用 Bucket 和 ObjectKey，避免丢失跨节点关联。
 
 ## 7. 结果通知
 
@@ -148,6 +158,8 @@ A->>P: Get 并校验大写内容
 R->>A: Completed
 A-->>R: 会话完成信号
 ```
+
+*构造器第一次读结果以提取会话标识，业务 Actor 第二次读取并核对实际内容。*
 
 ## 8. SO 分发
 
@@ -170,6 +182,8 @@ N->>A: 构造通知并投递
 A->>P: 读结果并完成
 ```
 
+*本地场景中，两次对象写入都通知同一个调度器，回调在原进程完成。*
+
 ## 10. 双节点会话
 
 ```mermaid
@@ -187,6 +201,8 @@ B->>A: Task.Callback
 A->>R: 构造并回调
 B-->>A: Task.Completed
 ```
+
+*A 负责接收回调，B 负责执行函数。两端通过对象引用共享输入和结果。*
 
 ## 11. 三节点会话
 
@@ -217,6 +233,8 @@ sequenceDiagram
  R-->>C: 执行结束
  C-->>S: Completed
 ```
+
+*B 接管后继续转发给 C，C 把回调和任务终态分别送回 A。*
 
 图中 Pool 表示各节点自己的写入入口。回调与任务终态可交错。C 只写本地 Pool，A 通过本地 Pool 读取同一个 MinIO 对象。Source 从 A 传至 C 再返回 A。业务 Actor 和四个调度 Actor 的生命周期互相独立。
 
