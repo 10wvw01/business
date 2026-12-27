@@ -1,40 +1,8 @@
-# business V2.0 数据结构定义
+# business V2.0 · 业务数据与验收记录
 
-[详细设计](design.md) · [接口契约](interfaces.md) · [数据结构定义](models.md)
+[本仓目录](README.md) · [接口契约](interfaces.md) · [数据结构](models.md)
 
-设计基线为 main 的 53e8f46e。本文描述 V2.0 目标行为，现有 V1.0 程序尚未实现。
-
-## 三仓共享定义
-
-以 node-scheduler/common/model 和 common/ipc 为共享类型发布位置。下列为 V2.0 目标类型。字段按表中顺序对应 snake_case 线名，标识符为非空字符串。
-
-```go
-type ObjRef struct {
-    Bucket string    // bucket
-    ObjectKey string // object_key
-    Type string      // type，登记的 Go 类型名
-}
-type NodeRef struct {
-    NodeID string // node_id
-    Epoch string  // epoch，Scheduler 启动 UUID
-}
-type SourceContext struct {
-    Node NodeRef     // node
-    RuntimeID string // runtime_id
-    ProcessID string // process_id，注册身份，非 Linux PID
-}
-type EventDTO struct {
-    AppName string       // app_name
-    Category string      // category
-    Type string          // type，语义事件名
-    Objs []ObjRef        // objs
-    Source SourceContext // source
-}
-```
-
-- Source 始终指向最初发起业务请求的 Runtime。每次 Put 生成一个对象，对应事件的 objs 长度为 1。由同一事件派生的任务共享引用，各自有唯一 TaskID。
-- ObjRef 的三元组在各节点含义相同。移除旧 ID 寻址和 EventDTO.pool_epoch 校验。禁止把节点 Epoch 拼进对象键。Source 替代旧线协议的单独来源 PID，业务 API 兼容字段由 Runtime 映射。
-- 示例引用为 `{"bucket":"smf-demo","object_key":"smf-demo/SessionDataA/550e8400-e29b-41d4-a716-446655440000","type":"SessionDataA"}`。
+共享类型 [ObjRef、SourceContext、EventDTO](https://github.com/10wvw01/node-scheduler/blob/feature/v2.0/docs/v2.0/models.md) 由 node-scheduler/common 发布。以下只列本仓拥有的类型和使用约束。
 
 ## 业务类型
 
@@ -85,4 +53,40 @@ type SessionEvidence struct {
 }
 ```
 
-每会话聚合一条验收证据，路径按接管顺序记录 NodeID。子日志保存每次 AttemptID、前后节点、得分和拒绝码。构建归档记录完整提交 SHA、Go 版本及二进制哈希。配置摘要取 app.json 原字节 SHA-256，能力摘要按调度仓定义。验收缺任一关键关联字段时标记证据不足。
+每会话聚合一条验收证据，路径按接管顺序记录 NodeID。子日志保存每次 AttemptID、前后节点、得分和拒绝码。构建归档记录完整提交 SHA、Go 版本及二进制哈希。配置摘要取 app.json 原字节 SHA-256，能力摘要按[调度仓配置](https://github.com/10wvw01/node-scheduler/blob/feature/v2.0/docs/v2.0/configuration.md)定义。验收缺任一关键关联字段时标记证据不足。
+
+```mermaid
+classDiagram
+SessionEvidence --> ObjRef : 输入和输出
+SessionEvidence --> NodeRef : 发起与执行
+Deployment --> Artifact
+SessionDataA --> ResultDataB : 同一会话
+ResultNotify --> ResultDataB : SessionID
+```
+
+## 业务 JSON 示例
+
+```json
+{
+  "SessionID": "v20-local-0",
+  "Payload": "cGhlcm9tb25l"
+}
+```
+
+```json
+{
+  "SessionID": "v20-local-0",
+  "Result": "UEhFUk9NT05F"
+}
+```
+
+Go JSON 编码器将 []byte 转为 Base64。样例先后表示 pheromone 和 PHEROMONE。ResultNotify 只在原业务进程中构造。
+
+| 字段 | 生成方 / 单位 | 约束与生命周期 |
+|---|---|---|
+| SessionID | 发起 Actor，批次名加序号 | 非空，发起至校验保持一致 |
+| Payload / Result | 发起 Actor / TaskA，字节 | 读写由 Pool TTL 限制 |
+| Code | 构造器，整数 | 0 成功，非零拒绝 |
+| SHA256 / Builder | 构建脚本，摘要和布尔 | 每次发布重新生成 |
+| Path / ExecutionCount / CallbackCount | 离线校验器，节点列表与次数 | 只计实际接管和实际执行，不把重发 ACK 算作新任务 |
+| E2EUs | 来源 Runtime，微秒 | 无完整起止点时归档缺失标志，不填零 |
