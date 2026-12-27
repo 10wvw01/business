@@ -1,18 +1,194 @@
-# business V2.0 详细设计
+# business V2.0 · 业务详细设计
 
-[详细设计](design.md) · [接口契约](interfaces.md) · [数据结构定义](models.md)
+[本仓目录](README.md) · [接口契约](interfaces.md) · [数据结构](models.md)
 
-设计基线为 main 的 53e8f46e。本文描述 V2.0 目标行为，现有 V1.0 程序尚未实现。
+## 1. 目标业务用例
 
-## 联合部署
+```mermaid
+flowchart TD
+U[测试发起者] --> A([提交一批会话])
+A --> B([按对象事件触发 TaskA])
+B --> D([本地或远端转大写])
+D --> E([原进程验证结果])
+O[验收人员] --> V([关联任务与回调记录])
+E --> V
+```
 
-business 负责三仓构建、节点部署和验收。每节点运行一个 Pool、Scheduler 和样例 Runtime，共享本地 UDS 目录，节点间只开放 Actor 通信及到同一 MinIO 的访问。每个 Runtime 挂载相同全量 SO。Node 和 Pool 只读同一份 app.json，Node 独有 cluster.json。只有发起节点读取测试批次，其余节点正常注册并执行任务。
+单会话输入为 pheromone，预期输出 PHEROMONE。目标是在不改变业务函数调用方式的条件下，让不同节点执行同一份 SO，并把结果交回发起进程。
 
-1. 固定 common、data-pool、node-scheduler、business 的提交，检查模块实际解析版本。统一工具链、CGO、平台和构建选项编译宿主与 SO。优先验证兼容 Go 1.24.13 的 Proto.Actor 提交。产物和清单一次构建分发至所有节点。
-2. 初始化 MinIO 桶和应用前缀，每节点配置同一 endpoint，仅一个 Pool 清理。依次启动 Pool、Scheduler、Runtime，等待订阅、SO 注册、有效资源样本和预期成员集合。自动发现时种子可先启动。
-3. 收集各节点配置摘要、SO 摘要、节点启动代次、采样及路由日志。未满足就绪条件前不发压。停机时先停止提交，再排空任务和回调。
+## 2–3. 业务进程和对象关系
 
-## 样例时序
+```mermaid
+flowchart TD
+M[cmd/business-runtime] --> R[runtime.Run]
+R --> A[业务 Actor]
+R --> W[Worker Pool]
+W --> T[TaskA]
+A --> S[DataSDK]
+T --> S
+R --> B[NewResultNotify]
+B --> S
+B -->|ResultNotify| A
+```
+
+```mermaid
+classDiagram
+Actor --> SessionDataA : Put
+TaskA --> SessionDataA : Get
+TaskA --> ResultDataB : Put
+NewResultNotify --> ResultDataB : Get
+NewResultNotify --> ResultNotify : 构建
+Actor --> ResultNotify : 接收
+Actor --> ResultDataB : 校验
+```
+
+## 4–5. 业务开发契约与完整配置
+
+[导出函数和 Actor 签名](interfaces.md) 由插件与宿主共同遵守。下列示例取自 [配置原件](https://github.com/10wvw01/node-scheduler/blob/feature/v2.0/config/app.json)，用于说明映射。部署直接取原件，禁止从 Markdown 重新生成。
+
+```json
+{
+  "app_name": "smf-demo",
+  "objects": [
+    {
+      "type": "SessionDataA",
+      "event": {
+        "category": "task",
+        "type": "data-a-ready"
+      }
+    },
+    {
+      "type": "ResultDataB",
+      "event": {
+        "category": "actor",
+        "type": "data-b-ready"
+      }
+    }
+  ],
+  "functions": [
+    {
+      "so_name": "libvoicetask.so",
+      "func_name": "TaskA",
+      "resource": {
+        "cpu_cores": 0.5,
+        "memory_mb": 64
+      },
+      "trigger_events": [
+        {
+          "category": "task",
+          "type": "data-a-ready"
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "so_name": "libvoicetask.so",
+      "func_name": "NewResultNotify",
+      "attach_objs": true,
+      "trigger_events": [
+        {
+          "category": "actor",
+          "type": "data-b-ready"
+        }
+      ]
+    }
+  ]
+}
+```
+
+| 字段 | 样例含义 |
+|---|---|
+| app_name | smf-demo 的配置、对象及注册作用域 |
+| objects.type / event | Go 具名对象到类别、语义事件名 |
+| functions.so_name / func_name | Runtime 在 libvoicetask.so 查找 TaskA |
+| resource | 0.5 核和 64 MiB，经换算为 500m、67108864 字节 |
+| trigger_events | 按 category 与 type 同时匹配 |
+| messages | 构造器和回调规则，不创建第二个计算 Task |
+| attach_objs | 为真时业务消息保留引用，样例必须为真 |
+
+```mermaid
+flowchart TD
+A[SessionDataA] --> B[task / data-a-ready]
+B --> T[TaskA]
+T --> R[ResultDataB]
+R --> M[actor / data-b-ready]
+M --> N[NewResultNotify]
+N --> C[来源 Actor]
+```
+
+## 6. TaskA
+
+```mermaid
+flowchart TD
+A[校验输入引用] --> B[Get SessionDataA]
+B --> C[bytes.ToUpper]
+C --> D[保留 SessionID 并 Put ResultDataB]
+D --> E{写入结果}
+E -->|成功| K[返回 nil]
+E -->|通知不明| U[记录待核查引用并返回 nil]
+E -->|明确失败| F[返回 error]
+```
+
+读取失败直接退出。沿用现有 NotifyError 行为，验收不能只检查 error。plugin/main.go 与 business/actor.go 中旧 ref.ID 日志改用 Bucket 和 ObjectKey，避免丢失跨节点关联。
+
+## 7. 结果通知
+
+```mermaid
+sequenceDiagram
+participant R as 来源Runtime
+participant B as 构造器
+participant A as 业务Actor
+participant P as 本地Pool
+R->>B: NewResultNotify
+B->>P: Get 结果
+B-->>R: ResultNotify
+R->>A: Bind 后 OnMessage
+A->>P: Get 并校验大写内容
+R->>A: Completed
+A-->>R: 会话完成信号
+```
+
+## 8. SO 分发
+
+一次构建的插件在各节点只读挂载。见 [全量分发与 K3s 部署](deployment.md)。
+
+## 9. 本地会话
+
+```mermaid
+sequenceDiagram
+participant A as 业务Actor
+participant P as 本机Pool
+participant N as 调度器
+participant W as 本机Worker
+A->>P: Put 输入
+P->>N: task 事件
+N->>W: TaskA
+W->>P: Get 输入与 Put 结果
+P->>N: actor 事件
+N->>A: 构造通知并投递
+A->>P: 读结果并完成
+```
+
+## 10. 双节点会话
+
+```mermaid
+sequenceDiagram
+participant R as 业务进程A
+participant A as 调度器A
+participant B as 调度器B
+participant W as 业务进程B
+R->>A: 由 Pool 触发
+A->>B: 本地资源不足后 Handoff
+B-->>A: TAKEN
+B->>W: 下发 TaskA
+W->>W: 经 B 的 Pool 读取输入 写结果
+B->>A: Task.Callback
+A->>R: 构造并回调
+B-->>A: Task.Completed
+```
+
+## 11. 三节点会话
 
 ```mermaid
 sequenceDiagram
@@ -44,18 +220,6 @@ sequenceDiagram
 
 图中 Pool 表示各节点自己的写入入口。回调与任务终态可交错。C 只写本地 Pool，A 通过本地 Pool 读取同一个 MinIO 对象。Source 从 A 传至 C 再返回 A。业务 Actor 和四个调度 Actor 的生命周期互相独立。
 
-## 联合验收矩阵
+## 12–15. 部署、验证与性能
 
-| 场景 | 控制条件 | 必须观察到 |
-|---|---|---|
-| 本地优先 | A 有可用进程，B 分数更高 | A 执行，零跨节点接管 |
-| 单跳 | A 不足，B 满足 | B 执行，A 收到回调 |
-| 多跳 | A 不足，B 节点分最高但本地队列满，C 可执行 | A→B→C，仅 C 执行，A 结算一次 |
-| 阈值与负分 | 总量 4000m、4096 MiB，申请 1000m、1024 MiB | CPU 400m 排除，500m/512 MiB 入选且得分 −1 |
-| 候选耗尽 | 全部进程不足或达到跳数上限 | 无重复节点，最后节点报告 FAILED |
-| 时效与重启 | 阻断报告和直接同步，恢复后注入旧代次 | 3 s 过期、10 s 离线，新握手后旧包无效 |
-| ACK 丢失 | 分别丢弃接管确认和事件确认 | 前者查原节点，后者不重写，均无重复执行 |
-| 摘要冲突 | 一节点替换 SO 或 app.json | 不兼容节点不进入候选 |
-| 对象回收 | 读有效、已过期及已删除对象 | 正常、OBJECT_EXPIRED、OBJECT_NOT_FOUND |
-
-正常单会话应有 2 次 Put、3 次 Get、2 个事件、1 个 TaskA 执行、1 次回调。任务终态成功且结果校验通过才算成功。分开统计本地调度、每跳确认、MinIO 读写、函数执行和端到端耗时。端到端在发起进程内计时，跨机日志按 ID 关联，不直接相减单调时间。
+节点参数及批次入口见 [部署设计](deployment.md)。场景、打点、指标及证据要求见 [测试设计](test-design.md) 和 [数据结构](models.md)。
