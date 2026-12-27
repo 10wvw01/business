@@ -64,6 +64,8 @@ SessionDataA --> ResultDataB : 同一会话
 ResultNotify --> ResultDataB : SessionID
 ```
 
+*一条会话记录关联输入、输出、执行节点和任务路径，部署清单用于核对插件版本。*
+
 ## 业务 JSON 示例
 
 ```json
