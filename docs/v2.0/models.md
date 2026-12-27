@@ -4,6 +4,8 @@
 
 共享类型 [ObjRef、SourceContext、EventDTO](https://github.com/10wvw01/node-scheduler/blob/feature/v2.0/docs/v2.0/models.md) 由 node-scheduler/common 发布。以下只列本仓拥有的类型和使用约束。
 
+输入、结果和通知都带有同一个 `SessionID`。测试程序用它把任务路径、实际执行次数和回调结果对应到同一次业务请求。
+
 ## 业务类型
 
 ```go

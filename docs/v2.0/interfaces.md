@@ -2,6 +2,8 @@
 
 [本仓目录](README.md) · [接口契约](interfaces.md) · [数据结构](models.md)
 
+业务插件实现 `TaskA` 和 `NewResultNotify`。前者负责计算，后者生成回调消息。业务 Actor 负责发起会话和检查返回结果，Runtime 负责在正确的进程中调用它们。
+
 ## Runtime 与插件契约
 
 ```go
@@ -23,9 +25,10 @@ a 指 node-scheduler/pkg/taskapi。cmd/business-runtime 调用 runtime.Run(ctx, 
 
 ## 三仓交接
 
-- [调度接口](https://github.com/10wvw01/node-scheduler/blob/feature/v2.0/docs/v2.0/interfaces.md) 中的 HandoffAck 表示接管，Accepted 表示入队，Completed 表示任务终态。业务 Completed 是另一个信号。
+- [调度接口](https://github.com/10wvw01/node-scheduler/blob/feature/v2.0/docs/v2.0/interfaces.md) 中的 HandoffAck 中的 TAKEN 表示接管，Accepted 表示入队，Completed 表示任务终态。业务 Completed 是另一个信号。
 - [存储接口](https://github.com/10wvw01/data-pool/blob/feature/v2.0/docs/v2.0/interfaces.md) 的 Put 和 Get 签名保持不变。Runtime 在注册后为发起者生成 SourceContext，执行 Task 时创建绑定原 Source 的 SDK，禁止覆盖为执行节点身份。
 - Callback 按 Source.Node、RuntimeID、ProcessID 精确路由。来源实例已变返回 SOURCE_GONE，不得投递到同名新进程。原节点校验配置中的构造器及摘要后下发 MESSAGE_DELIVER，返回同一个 MessageID 的处理结果。
+
 ## 业务 Actor 接口与入口
 
 ```go
@@ -49,7 +52,7 @@ participant A as 发起者
 participant R as Runtime
 participant B as 业务Actor
 A->>R: 启动并传入 Actor
-R->>B: Run 返回可用 SDK 的函数
+R->>B: 调用 Run 并传入获取 SDK 的函数
 B->>B: Put 并等待会话
 R->>B: Bind 和 OnMessage
 R->>B: Completed

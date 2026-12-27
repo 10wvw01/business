@@ -2,6 +2,8 @@
 
 [本仓目录](README.md) · [接口契约](interfaces.md) · [数据结构](models.md)
 
+部署目标是让 A、B、C 都能独立收事件、调度任务和执行业务函数。三台机器共享 MinIO，每台机器上的调度器、数据池和业务进程各自运行在独立 Pod 中。
+
 ## Kubernetes / K3s 拓扑
 
 ```mermaid
