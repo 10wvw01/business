@@ -1,0 +1,39 @@
+2026-12-28T08:59:07+08:00
+Linux VM-0-8-ubuntu 6.8.0-138-generic #138-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 22:41:49 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Architecture:                            x86_64
+CPU(s):                                  2
+On-line CPU(s) list:                     0,1
+Model name:                              AMD EPYC 9754 128-Core Processor
+Hypervisor vendor:                       KVM
+NUMA node0 CPU(s):                       0,1
+               total        used        free      shared  buff/cache   available
+Mem:            3659        1200         578           1        2184        2459
+Swap:           1987         229        1758
+go version go1.24.13 linux/amd64
+local
+amd64
+linux
+1
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+minio version DEVELOPMENT.GOGET (commit-id=DEVELOPMENT.GOGET)
+Runtime: go1.24.13 linux/amd64
+License: GNU AGPLv3 - https://www.gnu.org/licenses/agpl-3.0.html
+Copyright: 2015-0000 MinIO, Inc.
+407bfb5a8eef2d46294438a141e362250befc0c5aa5a0af53c8f887f12053707  /tmp/ybin/minio
+NAME    STATUS   ROLES                  AGE    VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION      CONTAINER-RUNTIME
+pm150   Ready    control-plane,master   5d6h   v1.32.5+k3s1   10.3.0.8      <none>        Ubuntu 24.04.4 LTS   6.8.0-138-generic   containerd://2.0.5-k3s1.32
+k3s version v1.32.5+k3s1 (8e8f2a47)
+go version go1.23.8

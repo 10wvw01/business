@@ -1,0 +1,15 @@
+2026/12/28 00:54:32 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:54:32 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 00:54:32 listen=/run/pheromone/ipc/runtime/runtime-001.sock mode=0660
+2026/12/28 00:54:33 so=libvoicetask.so sha256=939c639a985557f001fb9661949b5e5d99b0b9e855e13e6d14fc0215b67cf56f
+2026/12/28 00:54:33 registered identity={RuntimeIdentity:{SchedulerEpoch:33186b99-1331-44b3-be91-b89c65d93d65 ProcessID:c42a648b-a79b-44c1-b3d4-ab34d37bd463 RuntimeID:runtime-001} Interval:100000000}
+2026/12/28 00:54:47 point=T09 ns=14116304308 task=e5d3add2-9da0-4b23-a709-d4a59ee4d891 target=c42a648b-a79b-44c1-b3d4-ab34d37bd463
+2026/12/28 00:54:47 metric=load ns=21429 cold=false task=e5d3add2-9da0-4b23-a709-d4a59ee4d891 source=5354a553-5b2e-450e-9441-65e854cb2115 target=c42a648b-a79b-44c1-b3d4-ab34d37bd463
+2026/12/28 00:54:47 point=T10 ns=14116380789 input=smf-demo/SessionDataA/35802e19-fe8d-4621-a4a2-bba1fb9ae5a2
+2026/12/28 00:54:47 metric=get ns=5680865 ref=smf-demo/SessionDataA/35802e19-fe8d-4621-a4a2-bba1fb9ae5a2
+2026/12/28 00:54:47 point=T11 ns=14122314859 session=drop-1798419286917903317-0 input=smf-demo/SessionDataA/35802e19-fe8d-4621-a4a2-bba1fb9ae5a2
+2026/12/28 00:54:47 point=T12 ns=14122322529 session=drop-1798419286917903317-0
+2026/12/28 00:54:47 metric=put ns=5146190 ref=smf-demo/ResultDataB/228230c0-7105-4952-af45-f7af3de1aa0a
+2026/12/28 00:54:47 point=T13 ns=14127490907 session=drop-1798419286917903317-0 bucket=yunhe-test output=smf-demo/ResultDataB/228230c0-7105-4952-af45-f7af3de1aa0a
+2026/12/28 00:54:47 point=T14 ns=14127497226 task=e5d3add2-9da0-4b23-a709-d4a59ee4d891
+2026/12/28 00:54:47 metric=execution ns=12014845 task=e5d3add2-9da0-4b23-a709-d4a59ee4d891

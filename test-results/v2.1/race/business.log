@@ -1,0 +1,4 @@
+ok  	github.com/10wvw01/business/business	1.025s
+?   	github.com/10wvw01/business/cmd/business-runtime	[no test files]
+ok  	github.com/10wvw01/business/plugin	1.010s
+ok  	github.com/10wvw01/business/tests/integration	1.901s

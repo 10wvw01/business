@@ -1,0 +1,12 @@
+local {'round': 1, 'metric': 'e2e_us', 'n': 500, 'success': 500, 'failed': 0, 'unknown': 0, 'Mean': 21651.531, 'P50': 19212.025, 'P90': 29608.855, 'P95': 35834.606, 'P99': 48636.249}
+local {'round': 2, 'metric': 'e2e_us', 'n': 500, 'success': 500, 'failed': 0, 'unknown': 0, 'Mean': 22925.247, 'P50': 20403.703, 'P90': 31354.668, 'P95': 35657.264, 'P99': 47805.475}
+local {'round': 3, 'metric': 'e2e_us', 'n': 500, 'success': 500, 'failed': 0, 'unknown': 0, 'Mean': 21032.608, 'P50': 18844.383, 'P90': 29479.859, 'P95': 33515.495, 'P99': 44623.133}
+local {'round': 'all', 'metric': 'e2e_us', 'n': 1500, 'success': 1500, 'failed': 0, 'unknown': 0, 'Mean': 21869.795, 'P50': 19628.572, 'P90': 30354.509, 'P95': 35186.492, 'P99': 48625.459}
+single-hop {'round': 1, 'metric': 'e2e_us', 'n': 500, 'success': 500, 'failed': 0, 'unknown': 0, 'Mean': 24971.527, 'P50': 21711.567, 'P90': 35292.442, 'P95': 42414.039, 'P99': 54056.503}
+single-hop {'round': 2, 'metric': 'e2e_us', 'n': 500, 'success': 500, 'failed': 0, 'unknown': 0, 'Mean': 26250.89, 'P50': 22904.046, 'P90': 35637.286, 'P95': 40453.911, 'P99': 56283.435}
+single-hop {'round': 3, 'metric': 'e2e_us', 'n': 500, 'success': 500, 'failed': 0, 'unknown': 0, 'Mean': 25101.15, 'P50': 22149.413, 'P90': 35536.835, 'P95': 38381.214, 'P99': 52827.189}
+single-hop {'round': 'all', 'metric': 'e2e_us', 'n': 1500, 'success': 1500, 'failed': 0, 'unknown': 0, 'Mean': 25441.189, 'P50': 22390.149, 'P90': 35597.651, 'P95': 40831.723, 'P99': 53732.486}
+multi-hop {'round': 1, 'metric': 'e2e_us', 'n': 500, 'success': 500, 'failed': 0, 'unknown': 0, 'Mean': 28296.265, 'P50': 24284.265, 'P90': 40184.08, 'P95': 47271.79, 'P99': 60811.978}
+multi-hop {'round': 2, 'metric': 'e2e_us', 'n': 500, 'success': 500, 'failed': 0, 'unknown': 0, 'Mean': 29032.376, 'P50': 25276.973, 'P90': 40611.176, 'P95': 46372.653, 'P99': 57720.136}
+multi-hop {'round': 3, 'metric': 'e2e_us', 'n': 500, 'success': 500, 'failed': 0, 'unknown': 0, 'Mean': 29744.18, 'P50': 25455.035, 'P90': 44223.186, 'P95': 50063.594, 'P99': 67298.712}
+multi-hop {'round': 'all', 'metric': 'e2e_us', 'n': 1500, 'success': 1500, 'failed': 0, 'unknown': 0, 'Mean': 29024.273, 'P50': 25150.655, 'P90': 41846.329, 'P95': 48088.407, 'P99': 61171.092}

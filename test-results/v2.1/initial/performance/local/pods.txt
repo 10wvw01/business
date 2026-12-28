@@ -1,0 +1,4 @@
+NAME            READY   STATUS    RESTARTS   AGE   IP         NODE    NOMINATED NODE   READINESS GATES
+node-node1      1/1     Running   0          1s    10.3.0.8   pm150   <none>           <none>
+pool-node1      1/1     Running   0          1s    10.3.0.8   pm150   <none>           <none>
+runtime-node1   1/1     Running   0          1s    10.3.0.8   pm150   <none>           <none>

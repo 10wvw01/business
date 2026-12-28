@@ -1,0 +1,15 @@
+M	README.md
+M	VERSION
+M	cmd/data-pool/main.go
+M	go.mod
+M	go.sum
+D	internal/binding/sdk.go
+D	pkg/datapool/ack_linux.go
+D	pkg/datapool/arena.go
+M	pkg/datapool/server.go
+A	pkg/datapool/server_test.go
+A	pkg/datapool/store.go
+M	pkg/datasdk/client.go
+A	pkg/datasdk/client_test.go
+M	pkg/datasdk/datasdk.go
+D	tests/datapool/arena_test.go

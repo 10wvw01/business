@@ -1,0 +1,26 @@
+bash scripts/deploy.sh
+configmap/application unchanged
+configmap/pool-node1 unchanged
+pod/pool-node1 created
+configmap/cluster-node1 unchanged
+pod/node-node1 created
+pod/runtime-node1 created
+configmap/pool-node2 unchanged
+pod/pool-node2 created
+configmap/cluster-node2 unchanged
+pod/node-node2 created
+pod/runtime-node2 created
+configmap/pool-node3 unchanged
+pod/pool-node3 created
+configmap/cluster-node3 unchanged
+pod/node-node3 created
+pod/runtime-node3 created
+pod/node-node1 condition met
+pod/node-node2 condition met
+pod/node-node3 condition met
+pod/pool-node1 condition met
+pod/pool-node2 condition met
+pod/pool-node3 condition met
+pod/runtime-node1 condition met
+pod/runtime-node2 condition met
+pod/runtime-node3 condition met

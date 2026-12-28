@@ -1,0 +1,25 @@
+2026/12/28 00:02:23 v1.0.0 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Capacity:536870912 Workers:2 Tasks:128 Messages:128 Retries:3 Connections:64 RPC:3s Event:500ms Message:1s TTL:5m0s Reap:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:02:23 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 00:02:23 listen=/run/pheromone/ipc/runtime/runtime-001.sock mode=0660
+2026/12/28 00:02:24 so=libvoicetask.so sha256=b9001b1ebd262f9bc64bcb1923a574d07d5d9fb8d05775f66dcac70e85c3fbb8
+2026/12/28 00:02:24 registered identity={RuntimeIdentity:{SchedulerEpoch:181dfd3a-41cc-409d-b26f-16dde3376886 ProcessID:9e2ac27d-c2bc-4bde-88a6-66245dd2a3e6 RuntimeID:runtime-001} Interval:100000000}
+2026/12/28 00:03:54 point=T09 ns=90095306352 task=690d7ff4-c482-48e9-ab33-08118039aad3 target=9e2ac27d-c2bc-4bde-88a6-66245dd2a3e6
+2026/12/28 00:03:54 metric=load ns=22037 cold=false task=690d7ff4-c482-48e9-ab33-08118039aad3 source=e5f6f4f1-42c4-4461-ab3b-a237d4806238 target=9e2ac27d-c2bc-4bde-88a6-66245dd2a3e6
+2026/12/28 00:03:54 point=T10 ns=90095381364 input=smf-demo/SessionDataA/c85dbd00-c6b6-47d4-bca2-e8d2f0cbadee
+2026/12/28 00:03:54 metric=get ns=5335821 ref=smf-demo/SessionDataA/c85dbd00-c6b6-47d4-bca2-e8d2f0cbadee
+2026/12/28 00:03:54 point=T11 ns=90100767710 session=hop-test-0 input=smf-demo/SessionDataA/c85dbd00-c6b6-47d4-bca2-e8d2f0cbadee
+2026/12/28 00:03:54 point=T12 ns=90100772849 session=hop-test-0
+2026/12/28 00:03:54 metric=put ns=5103735 ref=smf-demo/ResultDataB/4462e9f5-e367-45ba-9210-13f68e19ce40
+2026/12/28 00:03:54 point=T13 ns=90105943237 session=hop-test-0 bucket=yunhe-test output=smf-demo/ResultDataB/4462e9f5-e367-45ba-9210-13f68e19ce40
+2026/12/28 00:03:54 point=T14 ns=90105948787 task=690d7ff4-c482-48e9-ab33-08118039aad3
+2026/12/28 00:03:54 metric=execution ns=10657844 task=690d7ff4-c482-48e9-ab33-08118039aad3
+2026/12/28 00:03:54 point=T09 ns=90117487840 task=cf4f8d6e-7bfd-43c2-b24c-79838a34fcf4 target=9e2ac27d-c2bc-4bde-88a6-66245dd2a3e6
+2026/12/28 00:03:54 metric=load ns=14789 cold=false task=cf4f8d6e-7bfd-43c2-b24c-79838a34fcf4 source=e5f6f4f1-42c4-4461-ab3b-a237d4806238 target=9e2ac27d-c2bc-4bde-88a6-66245dd2a3e6
+2026/12/28 00:03:54 point=T10 ns=90117513858 input=smf-demo/SessionDataA/e3856260-a8cd-4d8d-8a46-061fd2b42df9
+2026/12/28 00:03:54 metric=get ns=2810972 ref=smf-demo/SessionDataA/e3856260-a8cd-4d8d-8a46-061fd2b42df9
+2026/12/28 00:03:54 point=T11 ns=90120362245 session=hop-test-1 input=smf-demo/SessionDataA/e3856260-a8cd-4d8d-8a46-061fd2b42df9
+2026/12/28 00:03:54 point=T12 ns=90120367384 session=hop-test-1
+2026/12/28 00:03:54 metric=put ns=5508634 ref=smf-demo/ResultDataB/ebf32fcf-9dd4-4030-9043-b24f28d60291
+2026/12/28 00:03:54 point=T13 ns=90126190865 session=hop-test-1 bucket=yunhe-test output=smf-demo/ResultDataB/ebf32fcf-9dd4-4030-9043-b24f28d60291
+2026/12/28 00:03:54 point=T14 ns=90126216163 task=cf4f8d6e-7bfd-43c2-b24c-79838a34fcf4
+2026/12/28 00:03:54 metric=execution ns=9564197 task=cf4f8d6e-7bfd-43c2-b24c-79838a34fcf4

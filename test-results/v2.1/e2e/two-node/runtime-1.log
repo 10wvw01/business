@@ -1,0 +1,23 @@
+2026/12/28 00:02:23 v1.0.0 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Capacity:536870912 Workers:2 Tasks:128 Messages:128 Retries:3 Connections:64 RPC:3s Event:500ms Message:1s TTL:5m0s Reap:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:02:23 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 00:02:23 listen=/run/pheromone/ipc/runtime/runtime-001.sock mode=0660
+2026/12/28 00:02:24 so=libvoicetask.so sha256=b9001b1ebd262f9bc64bcb1923a574d07d5d9fb8d05775f66dcac70e85c3fbb8
+2026/12/28 00:02:24 registered identity={RuntimeIdentity:{SchedulerEpoch:b33b873f-f134-415d-abbf-6988979e3552 ProcessID:e5f6f4f1-42c4-4461-ab3b-a237d4806238 RuntimeID:runtime-001} Interval:100000000}
+2026/12/28 00:03:54 start_round=hop-test
+2026/12/28 00:03:54 point=T01 ns=90266569228 session=hop-test-0
+2026/12/28 00:03:54 metric=put ns=5350210 ref=smf-demo/SessionDataA/c85dbd00-c6b6-47d4-bca2-e8d2f0cbadee
+2026/12/28 00:03:54 point=T16 ns=90284732290 message=d1b71dd9-9606-4e27-b4ec-7153fb70152d key=smf-demo/ResultDataB/4462e9f5-e367-45ba-9210-13f68e19ce40
+2026/12/28 00:03:54 metric=get ns=2358198 ref=smf-demo/ResultDataB/4462e9f5-e367-45ba-9210-13f68e19ce40
+2026/12/28 00:03:54 metric=get ns=1993055 ref=smf-demo/ResultDataB/4462e9f5-e367-45ba-9210-13f68e19ce40
+2026/12/28 00:03:54 point=T17 ns=90289185033 session=hop-test-0
+2026/12/28 00:03:54 message=d1b71dd9-9606-4e27-b4ec-7153fb70152d pid=e5f6f4f1-42c4-4461-ab3b-a237d4806238 ack=true reason=
+2026/12/28 00:03:54 metric=e2e ns=22610904 session=hop-test-0 ref=yunhe-test/smf-demo/SessionDataA/c85dbd00-c6b6-47d4-bca2-e8d2f0cbadee
+2026/12/28 00:03:54 point=T01 ns=90289284272 session=hop-test-1
+2026/12/28 00:03:54 metric=put ns=5350869 ref=smf-demo/SessionDataA/e3856260-a8cd-4d8d-8a46-061fd2b42df9
+2026/12/28 00:03:54 point=T16 ns=90304102168 message=0b63fa3e-662b-4792-b1d5-6b07c1e0ba8e key=smf-demo/ResultDataB/ebf32fcf-9dd4-4030-9043-b24f28d60291
+2026/12/28 00:03:54 metric=get ns=3008120 ref=smf-demo/ResultDataB/ebf32fcf-9dd4-4030-9043-b24f28d60291
+2026/12/28 00:03:54 metric=get ns=2221512 ref=smf-demo/ResultDataB/ebf32fcf-9dd4-4030-9043-b24f28d60291
+2026/12/28 00:03:54 point=T17 ns=90309399833 session=hop-test-1
+2026/12/28 00:03:54 message=0b63fa3e-662b-4792-b1d5-6b07c1e0ba8e pid=e5f6f4f1-42c4-4461-ab3b-a237d4806238 ack=true reason=
+2026/12/28 00:03:54 metric=e2e ns=20112531 session=hop-test-1 ref=yunhe-test/smf-demo/SessionDataA/e3856260-a8cd-4d8d-8a46-061fd2b42df9
+2026/12/28 00:03:54 end_round=hop-test

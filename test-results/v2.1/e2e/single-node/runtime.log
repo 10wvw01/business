@@ -1,0 +1,25 @@
+2026/12/28 00:00:50 v1.0.0 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Capacity:536870912 Workers:2 Tasks:128 Messages:128 Retries:3 Connections:64 RPC:3s Event:500ms Message:1s TTL:5m0s Reap:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:00:50 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 00:00:50 listen=/run/pheromone/ipc/runtime/runtime-001.sock mode=0660
+2026/12/28 00:00:51 so=libvoicetask.so sha256=b9001b1ebd262f9bc64bcb1923a574d07d5d9fb8d05775f66dcac70e85c3fbb8
+2026/12/28 00:00:51 registered identity={RuntimeIdentity:{SchedulerEpoch:b33b873f-f134-415d-abbf-6988979e3552 ProcessID:ec33b85d-b489-4193-9bf0-950a7c61fb61 RuntimeID:runtime-001} Interval:100000000}
+2026/12/28 00:01:53 start_round=smoke-v21
+2026/12/28 00:01:53 point=T01 ns=63108735902 session=smoke-v21-0
+2026/12/28 00:01:53 point=T09 ns=63114567061 task=97a1f553-c9ba-423b-ad73-0cf1bc3bd869 target=ec33b85d-b489-4193-9bf0-950a7c61fb61
+2026/12/28 00:01:53 metric=load ns=280162 cold=false task=97a1f553-c9ba-423b-ad73-0cf1bc3bd869 source=ec33b85d-b489-4193-9bf0-950a7c61fb61 target=ec33b85d-b489-4193-9bf0-950a7c61fb61
+2026/12/28 00:01:53 metric=put ns=6170015 ref=smf-demo/SessionDataA/ac996a22-e2d5-4908-9641-55b86b93896c
+2026/12/28 00:01:53 point=T10 ns=63114914305 input=smf-demo/SessionDataA/ac996a22-e2d5-4908-9641-55b86b93896c
+2026/12/28 00:01:53 metric=get ns=2397594 ref=smf-demo/SessionDataA/ac996a22-e2d5-4908-9641-55b86b93896c
+2026/12/28 00:01:53 point=T11 ns=63117400960 session=smoke-v21-0 input=smf-demo/SessionDataA/ac996a22-e2d5-4908-9641-55b86b93896c
+2026/12/28 00:01:53 point=T12 ns=63117405189 session=smoke-v21-0
+2026/12/28 00:01:53 metric=put ns=4652100 ref=smf-demo/ResultDataB/0bfbfab1-7ec7-4384-8858-e1c9b913abe1
+2026/12/28 00:01:53 point=T13 ns=63122110115 session=smoke-v21-0 bucket=yunhe-test output=smf-demo/ResultDataB/0bfbfab1-7ec7-4384-8858-e1c9b913abe1
+2026/12/28 00:01:53 point=T14 ns=63122147312 task=97a1f553-c9ba-423b-ad73-0cf1bc3bd869
+2026/12/28 00:01:53 metric=execution ns=7644993 task=97a1f553-c9ba-423b-ad73-0cf1bc3bd869
+2026/12/28 00:01:53 point=T16 ns=63122811833 message=eaf888c6-0da4-4f40-8225-fe807feb5768 key=smf-demo/ResultDataB/0bfbfab1-7ec7-4384-8858-e1c9b913abe1
+2026/12/28 00:01:53 metric=get ns=2659846 ref=smf-demo/ResultDataB/0bfbfab1-7ec7-4384-8858-e1c9b913abe1
+2026/12/28 00:01:53 metric=get ns=1740401 ref=smf-demo/ResultDataB/0bfbfab1-7ec7-4384-8858-e1c9b913abe1
+2026/12/28 00:01:53 point=T17 ns=63127398390 session=smoke-v21-0
+2026/12/28 00:01:53 message=eaf888c6-0da4-4f40-8225-fe807feb5768 pid=ec33b85d-b489-4193-9bf0-950a7c61fb61 ack=true reason=
+2026/12/28 00:01:53 metric=e2e ns=18657969 session=smoke-v21-0 ref=yunhe-test/smf-demo/SessionDataA/ac996a22-e2d5-4908-9641-55b86b93896c
+2026/12/28 00:01:53 end_round=smoke-v21

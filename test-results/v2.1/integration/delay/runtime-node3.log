@@ -1,0 +1,15 @@
+2026/12/28 00:54:10 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:54:10 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 00:54:10 listen=/run/pheromone/ipc/runtime/runtime-001.sock mode=0660
+2026/12/28 00:54:10 so=libvoicetask.so sha256=939c639a985557f001fb9661949b5e5d99b0b9e855e13e6d14fc0215b67cf56f
+2026/12/28 00:54:10 registered identity={RuntimeIdentity:{SchedulerEpoch:bf9b9499-3c44-4b35-9dcb-33ffa847196c ProcessID:a796df15-6f9d-444a-b9c4-56496c8f4a75 RuntimeID:runtime-001} Interval:100000000}
+2026/12/28 00:54:24 point=T09 ns=14100070372 task=010600f6-e4e1-4082-a1fa-625392571e40 target=a796df15-6f9d-444a-b9c4-56496c8f4a75
+2026/12/28 00:54:24 metric=load ns=21189 cold=false task=010600f6-e4e1-4082-a1fa-625392571e40 source=41896db3-0872-4333-b5e2-eb6f683be10b target=a796df15-6f9d-444a-b9c4-56496c8f4a75
+2026/12/28 00:54:24 point=T10 ns=14100293999 input=smf-demo/SessionDataA/8948625e-3604-4f26-9ed0-90e05cd4257e
+2026/12/28 00:54:24 metric=get ns=4670629 ref=smf-demo/SessionDataA/8948625e-3604-4f26-9ed0-90e05cd4257e
+2026/12/28 00:54:24 point=T11 ns=14105026273 session=delay-1798419264001755920-0 input=smf-demo/SessionDataA/8948625e-3604-4f26-9ed0-90e05cd4257e
+2026/12/28 00:54:24 point=T12 ns=14105031403 session=delay-1798419264001755920-0
+2026/12/28 00:54:24 metric=put ns=5256399 ref=smf-demo/ResultDataB/082faae7-eb48-461b-82a8-2fe6c71f55e2
+2026/12/28 00:54:24 point=T13 ns=14110310090 session=delay-1798419264001755920-0 bucket=yunhe-test output=smf-demo/ResultDataB/082faae7-eb48-461b-82a8-2fe6c71f55e2
+2026/12/28 00:54:24 point=T14 ns=14110315489 task=010600f6-e4e1-4082-a1fa-625392571e40
+2026/12/28 00:54:24 metric=execution ns=10300522 task=010600f6-e4e1-4082-a1fa-625392571e40

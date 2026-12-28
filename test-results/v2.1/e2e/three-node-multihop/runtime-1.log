@@ -1,0 +1,49 @@
+2026/12/28 00:02:23 v1.0.0 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Capacity:536870912 Workers:2 Tasks:128 Messages:128 Retries:3 Connections:64 RPC:3s Event:500ms Message:1s TTL:5m0s Reap:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:02:23 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 00:02:23 listen=/run/pheromone/ipc/runtime/runtime-001.sock mode=0660
+2026/12/28 00:02:24 so=libvoicetask.so sha256=b9001b1ebd262f9bc64bcb1923a574d07d5d9fb8d05775f66dcac70e85c3fbb8
+2026/12/28 00:02:24 registered identity={RuntimeIdentity:{SchedulerEpoch:b33b873f-f134-415d-abbf-6988979e3552 ProcessID:e5f6f4f1-42c4-4461-ab3b-a237d4806238 RuntimeID:runtime-001} Interval:100000000}
+2026/12/28 00:03:54 start_round=hop-test
+2026/12/28 00:03:54 point=T01 ns=90266569228 session=hop-test-0
+2026/12/28 00:03:54 metric=put ns=5350210 ref=smf-demo/SessionDataA/c85dbd00-c6b6-47d4-bca2-e8d2f0cbadee
+2026/12/28 00:03:54 point=T16 ns=90284732290 message=d1b71dd9-9606-4e27-b4ec-7153fb70152d key=smf-demo/ResultDataB/4462e9f5-e367-45ba-9210-13f68e19ce40
+2026/12/28 00:03:54 metric=get ns=2358198 ref=smf-demo/ResultDataB/4462e9f5-e367-45ba-9210-13f68e19ce40
+2026/12/28 00:03:54 metric=get ns=1993055 ref=smf-demo/ResultDataB/4462e9f5-e367-45ba-9210-13f68e19ce40
+2026/12/28 00:03:54 point=T17 ns=90289185033 session=hop-test-0
+2026/12/28 00:03:54 message=d1b71dd9-9606-4e27-b4ec-7153fb70152d pid=e5f6f4f1-42c4-4461-ab3b-a237d4806238 ack=true reason=
+2026/12/28 00:03:54 metric=e2e ns=22610904 session=hop-test-0 ref=yunhe-test/smf-demo/SessionDataA/c85dbd00-c6b6-47d4-bca2-e8d2f0cbadee
+2026/12/28 00:03:54 point=T01 ns=90289284272 session=hop-test-1
+2026/12/28 00:03:54 metric=put ns=5350869 ref=smf-demo/SessionDataA/e3856260-a8cd-4d8d-8a46-061fd2b42df9
+2026/12/28 00:03:54 point=T16 ns=90304102168 message=0b63fa3e-662b-4792-b1d5-6b07c1e0ba8e key=smf-demo/ResultDataB/ebf32fcf-9dd4-4030-9043-b24f28d60291
+2026/12/28 00:03:54 metric=get ns=3008120 ref=smf-demo/ResultDataB/ebf32fcf-9dd4-4030-9043-b24f28d60291
+2026/12/28 00:03:54 metric=get ns=2221512 ref=smf-demo/ResultDataB/ebf32fcf-9dd4-4030-9043-b24f28d60291
+2026/12/28 00:03:54 point=T17 ns=90309399833 session=hop-test-1
+2026/12/28 00:03:54 message=0b63fa3e-662b-4792-b1d5-6b07c1e0ba8e pid=e5f6f4f1-42c4-4461-ab3b-a237d4806238 ack=true reason=
+2026/12/28 00:03:54 metric=e2e ns=20112531 session=hop-test-1 ref=yunhe-test/smf-demo/SessionDataA/e3856260-a8cd-4d8d-8a46-061fd2b42df9
+2026/12/28 00:03:54 end_round=hop-test
+2026/12/28 00:04:52 start_round=multihop-test
+2026/12/28 00:04:52 point=T01 ns=149057794479 session=multihop-test-0
+2026/12/28 00:04:52 metric=put ns=5493295 ref=smf-demo/SessionDataA/d620cfd0-be7a-4063-b053-33e816ec49ad
+2026/12/28 00:04:52 point=T16 ns=149075151524 message=f5b1339f-7db4-482e-b200-ab8a2c995049 key=smf-demo/ResultDataB/13b52c79-e5b6-4ca8-b5cd-547ac787e1c5
+2026/12/28 00:04:52 metric=get ns=2420801 ref=smf-demo/ResultDataB/13b52c79-e5b6-4ca8-b5cd-547ac787e1c5
+2026/12/28 00:04:52 metric=get ns=1860658 ref=smf-demo/ResultDataB/13b52c79-e5b6-4ca8-b5cd-547ac787e1c5
+2026/12/28 00:04:52 point=T17 ns=149079494647 session=multihop-test-0
+2026/12/28 00:04:52 message=f5b1339f-7db4-482e-b200-ab8a2c995049 pid=e5f6f4f1-42c4-4461-ab3b-a237d4806238 ack=true reason=
+2026/12/28 00:04:52 metric=e2e ns=21695020 session=multihop-test-0 ref=yunhe-test/smf-demo/SessionDataA/d620cfd0-be7a-4063-b053-33e816ec49ad
+2026/12/28 00:04:52 point=T01 ns=149079659800 session=multihop-test-1
+2026/12/28 00:04:52 metric=put ns=5273378 ref=smf-demo/SessionDataA/25a27aa1-bbc9-4911-a6a2-66f2ae4947ab
+2026/12/28 00:04:52 point=T16 ns=149097935040 message=d443c3b0-d92c-49ff-ab90-05ca72803eec key=smf-demo/ResultDataB/46c8400c-c71e-4bec-bd58-fc96a76e5a32
+2026/12/28 00:04:52 metric=get ns=2181535 ref=smf-demo/ResultDataB/46c8400c-c71e-4bec-bd58-fc96a76e5a32
+2026/12/28 00:04:52 metric=get ns=1707334 ref=smf-demo/ResultDataB/46c8400c-c71e-4bec-bd58-fc96a76e5a32
+2026/12/28 00:04:52 point=T17 ns=149101888084 session=multihop-test-1
+2026/12/28 00:04:52 metric=e2e ns=22225484 session=multihop-test-1 ref=yunhe-test/smf-demo/SessionDataA/25a27aa1-bbc9-4911-a6a2-66f2ae4947ab
+2026/12/28 00:04:52 point=T01 ns=149101929120 session=multihop-test-2
+2026/12/28 00:04:52 message=d443c3b0-d92c-49ff-ab90-05ca72803eec pid=e5f6f4f1-42c4-4461-ab3b-a237d4806238 ack=true reason=
+2026/12/28 00:04:52 metric=put ns=7283421 ref=smf-demo/SessionDataA/4b6b04db-f673-4706-b02e-6113768cf78e
+2026/12/28 00:04:52 point=T16 ns=149121683448 message=805ce586-cc74-4220-a9ad-bfac50118a32 key=smf-demo/ResultDataB/08da7007-0ba7-4e8e-a382-5fc3d826afc5
+2026/12/28 00:04:52 metric=get ns=3281434 ref=smf-demo/ResultDataB/08da7007-0ba7-4e8e-a382-5fc3d826afc5
+2026/12/28 00:04:52 metric=get ns=2879234 ref=smf-demo/ResultDataB/08da7007-0ba7-4e8e-a382-5fc3d826afc5
+2026/12/28 00:04:52 point=T17 ns=149128340374 session=multihop-test-2
+2026/12/28 00:04:52 message=805ce586-cc74-4220-a9ad-bfac50118a32 pid=e5f6f4f1-42c4-4461-ab3b-a237d4806238 ack=true reason=
+2026/12/28 00:04:52 metric=e2e ns=26408384 session=multihop-test-2 ref=yunhe-test/smf-demo/SessionDataA/4b6b04db-f673-4706-b02e-6113768cf78e
+2026/12/28 00:04:52 end_round=multihop-test

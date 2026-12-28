@@ -1,0 +1,16 @@
+{
+	"Path": "github.com/minio/minio",
+	"Version": "v0.0.0-20250422221226-0d7408fc9969",
+	"Query": "RELEASE.2025-04-22T22-12-26Z",
+	"Info": "/home/ubuntu/go/pkg/mod/cache/download/github.com/minio/minio/@v/v0.0.0-20250422221226-0d7408fc9969.info",
+	"GoMod": "/home/ubuntu/go/pkg/mod/cache/download/github.com/minio/minio/@v/v0.0.0-20250422221226-0d7408fc9969.mod",
+	"Zip": "/home/ubuntu/go/pkg/mod/cache/download/github.com/minio/minio/@v/v0.0.0-20250422221226-0d7408fc9969.zip",
+	"Dir": "/home/ubuntu/go/pkg/mod/github.com/minio/minio@v0.0.0-20250422221226-0d7408fc9969",
+	"Sum": "h1:XqfWRNtM5qMJyGQ4IFsnfHb83fCaRYhrKxJJ0ajXdrQ=",
+	"GoModSum": "h1:qXfP53RocEXTwpgEwzAwuudDuilsP6gkBQGRwykavSY=",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/minio/minio",
+		"Hash": "0d7408fc9969caf07de6a8c3a84f9fbb10a6739e"
+	}
+}

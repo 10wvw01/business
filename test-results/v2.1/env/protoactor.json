@@ -1,0 +1,16 @@
+{
+	"Path": "github.com/asynkron/protoactor-go",
+	"Version": "v0.0.0-20250811172452-bf7e35c78401",
+	"Query": "bf7e35c78401ab30a2cb9fc3b2bf899a8966f673",
+	"Info": "/home/ubuntu/go/pkg/mod/cache/download/github.com/asynkron/protoactor-go/@v/v0.0.0-20250811172452-bf7e35c78401.info",
+	"GoMod": "/home/ubuntu/go/pkg/mod/cache/download/github.com/asynkron/protoactor-go/@v/v0.0.0-20250811172452-bf7e35c78401.mod",
+	"Zip": "/home/ubuntu/go/pkg/mod/cache/download/github.com/asynkron/protoactor-go/@v/v0.0.0-20250811172452-bf7e35c78401.zip",
+	"Dir": "/home/ubuntu/go/pkg/mod/github.com/asynkron/protoactor-go@v0.0.0-20250811172452-bf7e35c78401",
+	"Sum": "h1:qVGhtqJbY0hVX7ZGXP/juP9w5T2xGNWOadta4HiA+vU=",
+	"GoModSum": "h1:UXghHDFb5p9SwGtfHmEp05xWf9sES9cVS9SqMk2RgYc=",
+	"Origin": {
+		"VCS": "git",
+		"URL": "https://github.com/asynkron/protoactor-go",
+		"Hash": "bf7e35c78401ab30a2cb9fc3b2bf899a8966f673"
+	}
+}

@@ -1,0 +1,143 @@
+=== RUN   TestCodecPID
+--- PASS: TestCodecPID (0.00s)
+=== RUN   TestRemote
+[2m8:22AM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb [2mid=[0mCYdkUefBXB7WhrzHWWrSjb
+[2m8:22AM[0m [92mINF[0m Starting remote with address [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb [2maddress=[0m127.0.0.1:33965
+[2m8:22AM[0m [92mINF[0m Started Activator [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb
+[2m8:22AM[0m [92mINF[0m Started EndpointManager [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb
+[2m8:22AM[0m [92mINF[0m Starting Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb [2maddress=[0m127.0.0.1:33965
+[2m8:22AM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE [2mid=[0mhHEbRsUZbFroWsmaH8ykiE
+==================
+WARNING: DATA RACE
+Write at 0x0000016c6d00 by goroutine 11:
+  google.golang.org/grpc/grpclog.SetLoggerV2()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/grpclog/loggerv2.go:39 +0x13b
+  github.com/asynkron/protoactor-go/remote.(*Remote).Start()
+      /home/ubuntu/go/pkg/mod/github.com/asynkron/protoactor-go@v0.0.0-20250811172452-bf7e35c78401/remote/server.go:61 +0x32
+  github.com/10wvw01/node-scheduler/internal/actor/protoactor.(*Transport).Start()
+      /home/ubuntu/codes/yunhe/node-scheduler/internal/actor/protoactor/transport.go:70 +0x70d
+  github.com/10wvw01/node-scheduler/internal/actor/protoactor.TestRemote()
+      /home/ubuntu/codes/yunhe/node-scheduler/internal/actor/protoactor/transport_test.go:78 +0x5fe
+  testing.tRunner()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1792 +0x225
+  testing.(*T).Run.gowrap1()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1851 +0x44
+
+Previous read at 0x0000016c6d00 by goroutine 15:
+  google.golang.org/grpc/grpclog.InfoDepth()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/grpclog/grpclog.go:141 +0x8a
+  google.golang.org/grpc/grpclog.(*componentData).InfoDepth()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/grpclog/component.go:34 +0x16a
+  google.golang.org/grpc/internal/channelz.AddTraceEvent()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/internal/channelz/trace.go:200 +0x32e
+  google.golang.org/grpc/internal/channelz.Info()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/internal/channelz/logging.go:31 +0x10d
+  google.golang.org/grpc.(*Server).Serve()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/server.go:911 +0x6ac
+  github.com/asynkron/protoactor-go/remote.(*Remote).Start.gowrap1()
+      /home/ubuntu/go/pkg/mod/github.com/asynkron/protoactor-go@v0.0.0-20250811172452-bf7e35c78401/remote/server.go:85 +0x4f
+
+Goroutine 11 (running) created at:
+  testing.(*T).Run()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1851 +0x8f2
+  testing.runTests.func1()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:2279 +0x85
+  testing.tRunner()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1792 +0x225
+  testing.runTests()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:2277 +0x96c
+  testing.(*M).Run()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:2142 +0xeea
+  main.main()
+      _testmain.go:47 +0x164
+
+Goroutine 15 (running) created at:
+  github.com/asynkron/protoactor-go/remote.(*Remote).Start()
+      /home/ubuntu/go/pkg/mod/github.com/asynkron/protoactor-go@v0.0.0-20250811172452-bf7e35c78401/remote/server.go:85 +0xdd3
+  github.com/10wvw01/node-scheduler/internal/actor/protoactor.(*Transport).Start()
+      /home/ubuntu/codes/yunhe/node-scheduler/internal/actor/protoactor/transport.go:70 +0x70d
+  github.com/10wvw01/node-scheduler/internal/actor/protoactor.TestRemote()
+      /home/ubuntu/codes/yunhe/node-scheduler/internal/actor/protoactor/transport_test.go:78 +0x5fe
+  testing.tRunner()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1792 +0x225
+  testing.(*T).Run.gowrap1()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1851 +0x44
+==================
+==================
+WARNING: DATA RACE
+Write at 0x0000016c6d10 by goroutine 11:
+  google.golang.org/grpc/grpclog.SetLoggerV2()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/grpclog/loggerv2.go:40 +0x1cb
+  github.com/asynkron/protoactor-go/remote.(*Remote).Start()
+      /home/ubuntu/go/pkg/mod/github.com/asynkron/protoactor-go@v0.0.0-20250811172452-bf7e35c78401/remote/server.go:61 +0x32
+  github.com/10wvw01/node-scheduler/internal/actor/protoactor.(*Transport).Start()
+      /home/ubuntu/codes/yunhe/node-scheduler/internal/actor/protoactor/transport.go:70 +0x70d
+  github.com/10wvw01/node-scheduler/internal/actor/protoactor.TestRemote()
+      /home/ubuntu/codes/yunhe/node-scheduler/internal/actor/protoactor/transport_test.go:78 +0x5fe
+  testing.tRunner()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1792 +0x225
+  testing.(*T).Run.gowrap1()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1851 +0x44
+
+Previous read at 0x0000016c6d10 by goroutine 15:
+  google.golang.org/grpc/grpclog.InfoDepth()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/grpclog/grpclog.go:138 +0x3b
+  google.golang.org/grpc/grpclog.(*componentData).InfoDepth()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/grpclog/component.go:34 +0x16a
+  google.golang.org/grpc/internal/channelz.AddTraceEvent()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/internal/channelz/trace.go:200 +0x32e
+  google.golang.org/grpc/internal/channelz.Info()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/internal/channelz/logging.go:31 +0x10d
+  google.golang.org/grpc.(*Server).Serve()
+      /home/ubuntu/go/pkg/mod/google.golang.org/grpc@v1.74.0/server.go:911 +0x6ac
+  github.com/asynkron/protoactor-go/remote.(*Remote).Start.gowrap1()
+      /home/ubuntu/go/pkg/mod/github.com/asynkron/protoactor-go@v0.0.0-20250811172452-bf7e35c78401/remote/server.go:85 +0x4f
+
+Goroutine 11 (running) created at:
+  testing.(*T).Run()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1851 +0x8f2
+  testing.runTests.func1()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:2279 +0x85
+  testing.tRunner()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1792 +0x225
+  testing.runTests()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:2277 +0x96c
+  testing.(*M).Run()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:2142 +0xeea
+  main.main()
+      _testmain.go:47 +0x164
+
+Goroutine 15 (running) created at:
+  github.com/asynkron/protoactor-go/remote.(*Remote).Start()
+      /home/ubuntu/go/pkg/mod/github.com/asynkron/protoactor-go@v0.0.0-20250811172452-bf7e35c78401/remote/server.go:85 +0xdd3
+  github.com/10wvw01/node-scheduler/internal/actor/protoactor.(*Transport).Start()
+      /home/ubuntu/codes/yunhe/node-scheduler/internal/actor/protoactor/transport.go:70 +0x70d
+  github.com/10wvw01/node-scheduler/internal/actor/protoactor.TestRemote()
+      /home/ubuntu/codes/yunhe/node-scheduler/internal/actor/protoactor/transport_test.go:78 +0x5fe
+  testing.tRunner()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1792 +0x225
+  testing.(*T).Run.gowrap1()
+      /home/ubuntu/.local/go1.24.13/src/testing/testing.go:1851 +0x44
+==================
+[2m8:22AM[0m [92mINF[0m Starting remote with address [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE [2maddress=[0m127.0.0.1:35291
+[2m8:22AM[0m [92mINF[0m Started Activator [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE
+[2m8:22AM[0m [92mINF[0m Started EndpointManager [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE
+[2m8:22AM[0m [92mINF[0m Starting Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE [2maddress=[0m127.0.0.1:35291
+[2m8:22AM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb [2maddress=[0m127.0.0.1:35291
+[2m8:22AM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb [2maddress=[0m127.0.0.1:35291
+[2m8:22AM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb [2maddress=[0m127.0.0.1:35291 [2mcost=[0m6.881193ms
+[2m8:22AM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE [2maddress=[0m127.0.0.1:33965
+[2m8:22AM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE [2maddress=[0m127.0.0.1:33965
+[2m8:22AM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE [2maddress=[0m127.0.0.1:33965 [2mcost=[0m9.031792ms
+[2m8:22AM[0m [92mINF[0m [DeadLetter] [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb [2mpid=[0m"Address:\"127.0.0.1:33965\"  Id:\"future$7\"" [2mmessage=[0m"version:\"2.0\"  request_id:\"8609cf59-e67d-443b-910b-f3c365336350\"  sender:{node_id:\"b\"  epoch:\"epochb\"}  target_id:\"a\"  target_epoch:\"epocha\"  kind:\"ResolveReply\"  payload:\"\\n\\x11\\n\\x04slow\\x12\\x02id\\x1a\\x05TAKEN\"" [2msender=[0m<nil>
+[2m8:22AM[0m [92mINF[0m EndpointReader failed to read [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE [2merror=[0m"rpc error: code = Canceled desc = context canceled"
+[2m8:22AM[0m [92mINF[0m EndpointReader is closing [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE
+[2m8:22AM[0m [92mINF[0m Killed Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mhHEbRsUZbFroWsmaH8ykiE
+[2m8:22AM[0m [92mINF[0m EndpointReader failed to read [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb [2merror=[0m"rpc error: code = Canceled desc = context canceled"
+[2m8:22AM[0m [92mINF[0m EndpointReader is closing [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb
+[2m8:22AM[0m [92mINF[0m Killed Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mCYdkUefBXB7WhrzHWWrSjb
+    testing.go:1490: race detected during execution of test
+--- FAIL: TestRemote (0.11s)
+FAIL
+FAIL	github.com/10wvw01/node-scheduler/internal/actor/protoactor	0.132s
+FAIL

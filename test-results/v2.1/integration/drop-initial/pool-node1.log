@@ -1,0 +1,6 @@
+2026/12/28 00:26:45 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:26:45 listen=/run/pheromone/ipc/datapool.sock mode=0660
+2026/12/28 00:27:01 metric=minio_put ns=4665851 key=smf-demo/SessionDataA/11d01d68-2c91-43fc-bbc0-4ea3717ed554 request=b75f3943-dbd1-4eae-9c28-af5aaa90b369 ok=true
+2026/12/28 00:27:01 committed=true notified=true request=b75f3943-dbd1-4eae-9c28-af5aaa90b369 bucket=yunhe-test key=smf-demo/SessionDataA/11d01d68-2c91-43fc-bbc0-4ea3717ed554 type=SessionDataA source={Node:{NodeID:node1 Epoch:96e318e3-2095-48cd-b394-49a75c2ba1cb} RuntimeID:runtime-001 ProcessID:895dde07-0e67-41c4-b3b3-9e0f2419d86b}
+2026/12/28 00:27:01 metric=minio_get ns=1921403 key=smf-demo/ResultDataB/00c5a4b6-b149-4738-afd3-825eb425e9d0
+2026/12/28 00:27:01 metric=minio_get ns=1629362 key=smf-demo/ResultDataB/00c5a4b6-b149-4738-afd3-825eb425e9d0

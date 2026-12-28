@@ -1,0 +1,1006 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "kind": "ConfigMap",
+      "metadata": {
+        "name": "application",
+        "namespace": "yunhe-v21"
+      },
+      "data": {
+        "app.json": "{\n  \"app_name\": \"smf-demo\",\n  \"objects\": [\n    {\n      \"type\": \"SessionDataA\",\n      \"event\": {\n        \"category\": \"task\",\n        \"type\": \"data-a-ready\"\n      }\n    },\n    {\n      \"type\": \"ResultDataB\",\n      \"event\": {\n        \"category\": \"actor\",\n        \"type\": \"data-b-ready\"\n      }\n    }\n  ],\n  \"functions\": [\n    {\n      \"so_name\": \"libvoicetask.so\",\n      \"func_name\": \"TaskA\",\n      \"resource\": {\n        \"cpu_cores\": 0.5,\n        \"memory_mb\": 64\n      },\n      \"trigger_events\": [\n        {\n          \"category\": \"task\",\n          \"type\": \"data-a-ready\"\n        }\n      ]\n    }\n  ],\n  \"messages\": [\n    {\n      \"so_name\": \"libvoicetask.so\",\n      \"func_name\": \"NewResultNotify\",\n      \"attach_objs\": true,\n      \"trigger_events\": [\n        {\n          \"category\": \"actor\",\n          \"type\": \"data-b-ready\"\n        }\n      ]\n    }\n  ]\n}\n"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "ConfigMap",
+      "metadata": {
+        "name": "pool-node1",
+        "namespace": "yunhe-v21"
+      },
+      "data": {
+        "pool.json": "{\"endpoint\": \"127.0.0.1:19100\", \"use_tls\": false, \"bucket\": \"yunhe-test\", \"prefix\": \"smf-demo/\", \"ttl_seconds\": 3600, \"cleanup_enabled\": true, \"scan_interval_seconds\": 60, \"delete_grace_seconds\": 30, \"event_ack_timeout_ms\": 500}"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "pool-node1",
+        "namespace": "yunhe-v21"
+      },
+      "spec": {
+        "nodeName": "pm150",
+        "hostNetwork": true,
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 15000,
+          "runAsGroup": 15000,
+          "runAsNonRoot": true
+        },
+        "volumes": [
+          {
+            "name": "ipc",
+            "hostPath": {
+              "path": "/run/yunhe-v21/node1",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "app",
+            "configMap": {
+              "name": "application"
+            }
+          },
+          {
+            "name": "pool",
+            "configMap": {
+              "name": "pool-node1"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "pool",
+            "image": "yunhe-v21:implementation",
+            "imagePullPolicy": "Never",
+            "command": [
+              "/opt/pheromone/data-pool"
+            ],
+            "env": [
+              {
+                "name": "DATA_POOL_CONFIG_PATH",
+                "value": "/opt/pheromone/settings/pool.json"
+              },
+              {
+                "name": "MINIO_ACCESS_KEY",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "name": "storage",
+                    "key": "MINIO_ACCESS_KEY"
+                  }
+                }
+              },
+              {
+                "name": "MINIO_SECRET_KEY",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "name": "storage",
+                    "key": "MINIO_SECRET_KEY"
+                  }
+                }
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "1000m",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "readinessProbe": {
+              "exec": {
+                "command": [
+                  "/bin/busybox",
+                  "test",
+                  "-f",
+                  "/tmp/ready"
+                ]
+              },
+              "periodSeconds": 2
+            },
+            "volumeMounts": [
+              {
+                "name": "ipc",
+                "mountPath": "/run/pheromone/ipc",
+                "readOnly": false
+              },
+              {
+                "name": "app",
+                "mountPath": "/opt/pheromone/config",
+                "readOnly": true
+              },
+              {
+                "name": "pool",
+                "mountPath": "/opt/pheromone/settings",
+                "readOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "ConfigMap",
+      "metadata": {
+        "name": "cluster-node1",
+        "namespace": "yunhe-v21"
+      },
+      "data": {
+        "cluster.json": "{\"node_id\": \"node1\", \"actor\": {\"provider\": \"protoactor\", \"listen\": \"127.0.0.1:18101\", \"advertise_addr\": \"127.0.0.1:18101\"}, \"discovery\": {\"mode\": \"auto\", \"seed_nodes\": [\"127.0.0.1:18101\"]}, \"resource\": {}, \"scheduling\": {\"max_hops\": 0}}"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "node-node1",
+        "namespace": "yunhe-v21"
+      },
+      "spec": {
+        "nodeName": "pm150",
+        "hostNetwork": true,
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 15000,
+          "runAsGroup": 15000,
+          "runAsNonRoot": true
+        },
+        "volumes": [
+          {
+            "name": "ipc",
+            "hostPath": {
+              "path": "/run/yunhe-v21/node1",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "app",
+            "configMap": {
+              "name": "application"
+            }
+          },
+          {
+            "name": "cluster",
+            "configMap": {
+              "name": "cluster-node1"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "node",
+            "image": "yunhe-v21:implementation",
+            "imagePullPolicy": "Never",
+            "command": [
+              "/opt/pheromone/node-scheduler"
+            ],
+            "env": [
+              {
+                "name": "CLUSTER_CONFIG_PATH",
+                "value": "/opt/pheromone/settings/cluster.json"
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "1000m",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "readinessProbe": {
+              "exec": {
+                "command": [
+                  "/bin/busybox",
+                  "test",
+                  "-f",
+                  "/tmp/ready"
+                ]
+              },
+              "periodSeconds": 2
+            },
+            "volumeMounts": [
+              {
+                "name": "ipc",
+                "mountPath": "/run/pheromone/ipc",
+                "readOnly": false
+              },
+              {
+                "name": "app",
+                "mountPath": "/opt/pheromone/config",
+                "readOnly": true
+              },
+              {
+                "name": "cluster",
+                "mountPath": "/opt/pheromone/settings",
+                "readOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "runtime-node1",
+        "namespace": "yunhe-v21"
+      },
+      "spec": {
+        "nodeName": "pm150",
+        "hostNetwork": true,
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 15000,
+          "runAsGroup": 15000,
+          "runAsNonRoot": true
+        },
+        "volumes": [
+          {
+            "name": "ipc",
+            "hostPath": {
+              "path": "/run/yunhe-v21/node1",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "plugins",
+            "hostPath": {
+              "path": "/srv/yunhe-v21/so",
+              "type": "Directory"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "runtime",
+            "image": "yunhe-v21:implementation",
+            "imagePullPolicy": "Never",
+            "command": [
+              "/opt/pheromone/business-runtime"
+            ],
+            "env": [],
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "readinessProbe": {
+              "exec": {
+                "command": [
+                  "/bin/busybox",
+                  "test",
+                  "-f",
+                  "/tmp/ready"
+                ]
+              },
+              "periodSeconds": 2
+            },
+            "volumeMounts": [
+              {
+                "name": "ipc",
+                "mountPath": "/run/pheromone/ipc",
+                "readOnly": false
+              },
+              {
+                "name": "plugins",
+                "mountPath": "/opt/pheromone/so",
+                "readOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "ConfigMap",
+      "metadata": {
+        "name": "pool-node2",
+        "namespace": "yunhe-v21"
+      },
+      "data": {
+        "pool.json": "{\"endpoint\": \"127.0.0.1:19100\", \"use_tls\": false, \"bucket\": \"yunhe-test\", \"prefix\": \"smf-demo/\", \"ttl_seconds\": 3600, \"cleanup_enabled\": false, \"scan_interval_seconds\": 60, \"delete_grace_seconds\": 30, \"event_ack_timeout_ms\": 500}"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "pool-node2",
+        "namespace": "yunhe-v21"
+      },
+      "spec": {
+        "nodeName": "pm150",
+        "hostNetwork": true,
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 15000,
+          "runAsGroup": 15000,
+          "runAsNonRoot": true
+        },
+        "volumes": [
+          {
+            "name": "ipc",
+            "hostPath": {
+              "path": "/run/yunhe-v21/node2",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "app",
+            "configMap": {
+              "name": "application"
+            }
+          },
+          {
+            "name": "pool",
+            "configMap": {
+              "name": "pool-node2"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "pool",
+            "image": "yunhe-v21:implementation",
+            "imagePullPolicy": "Never",
+            "command": [
+              "/opt/pheromone/data-pool"
+            ],
+            "env": [
+              {
+                "name": "DATA_POOL_CONFIG_PATH",
+                "value": "/opt/pheromone/settings/pool.json"
+              },
+              {
+                "name": "MINIO_ACCESS_KEY",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "name": "storage",
+                    "key": "MINIO_ACCESS_KEY"
+                  }
+                }
+              },
+              {
+                "name": "MINIO_SECRET_KEY",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "name": "storage",
+                    "key": "MINIO_SECRET_KEY"
+                  }
+                }
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "1000m",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "readinessProbe": {
+              "exec": {
+                "command": [
+                  "/bin/busybox",
+                  "test",
+                  "-f",
+                  "/tmp/ready"
+                ]
+              },
+              "periodSeconds": 2
+            },
+            "volumeMounts": [
+              {
+                "name": "ipc",
+                "mountPath": "/run/pheromone/ipc",
+                "readOnly": false
+              },
+              {
+                "name": "app",
+                "mountPath": "/opt/pheromone/config",
+                "readOnly": true
+              },
+              {
+                "name": "pool",
+                "mountPath": "/opt/pheromone/settings",
+                "readOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "ConfigMap",
+      "metadata": {
+        "name": "cluster-node2",
+        "namespace": "yunhe-v21"
+      },
+      "data": {
+        "cluster.json": "{\"node_id\": \"node2\", \"actor\": {\"provider\": \"protoactor\", \"listen\": \"127.0.0.1:18102\", \"advertise_addr\": \"127.0.0.1:18102\"}, \"discovery\": {\"mode\": \"auto\", \"seed_nodes\": [\"127.0.0.1:18101\"]}, \"resource\": {}, \"scheduling\": {\"max_hops\": 0}}"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "node-node2",
+        "namespace": "yunhe-v21"
+      },
+      "spec": {
+        "nodeName": "pm150",
+        "hostNetwork": true,
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 15000,
+          "runAsGroup": 15000,
+          "runAsNonRoot": true
+        },
+        "volumes": [
+          {
+            "name": "ipc",
+            "hostPath": {
+              "path": "/run/yunhe-v21/node2",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "app",
+            "configMap": {
+              "name": "application"
+            }
+          },
+          {
+            "name": "cluster",
+            "configMap": {
+              "name": "cluster-node2"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "node",
+            "image": "yunhe-v21:implementation",
+            "imagePullPolicy": "Never",
+            "command": [
+              "/opt/pheromone/node-scheduler"
+            ],
+            "env": [
+              {
+                "name": "CLUSTER_CONFIG_PATH",
+                "value": "/opt/pheromone/settings/cluster.json"
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "1000m",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "readinessProbe": {
+              "exec": {
+                "command": [
+                  "/bin/busybox",
+                  "test",
+                  "-f",
+                  "/tmp/ready"
+                ]
+              },
+              "periodSeconds": 2
+            },
+            "volumeMounts": [
+              {
+                "name": "ipc",
+                "mountPath": "/run/pheromone/ipc",
+                "readOnly": false
+              },
+              {
+                "name": "app",
+                "mountPath": "/opt/pheromone/config",
+                "readOnly": true
+              },
+              {
+                "name": "cluster",
+                "mountPath": "/opt/pheromone/settings",
+                "readOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "runtime-node2",
+        "namespace": "yunhe-v21"
+      },
+      "spec": {
+        "nodeName": "pm150",
+        "hostNetwork": true,
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 15000,
+          "runAsGroup": 15000,
+          "runAsNonRoot": true
+        },
+        "volumes": [
+          {
+            "name": "ipc",
+            "hostPath": {
+              "path": "/run/yunhe-v21/node2",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "plugins",
+            "hostPath": {
+              "path": "/srv/yunhe-v21/so",
+              "type": "Directory"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "runtime",
+            "image": "yunhe-v21:implementation",
+            "imagePullPolicy": "Never",
+            "command": [
+              "/opt/pheromone/business-runtime"
+            ],
+            "env": [
+              {
+                "name": "QUEUE_BARRIER",
+                "value": "1"
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "2000m",
+                "memory": "896Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "readinessProbe": {
+              "exec": {
+                "command": [
+                  "/bin/busybox",
+                  "test",
+                  "-f",
+                  "/tmp/ready"
+                ]
+              },
+              "periodSeconds": 2
+            },
+            "volumeMounts": [
+              {
+                "name": "ipc",
+                "mountPath": "/run/pheromone/ipc",
+                "readOnly": false
+              },
+              {
+                "name": "plugins",
+                "mountPath": "/opt/pheromone/so",
+                "readOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "ConfigMap",
+      "metadata": {
+        "name": "pool-node3",
+        "namespace": "yunhe-v21"
+      },
+      "data": {
+        "pool.json": "{\"endpoint\": \"127.0.0.1:19100\", \"use_tls\": false, \"bucket\": \"yunhe-test\", \"prefix\": \"smf-demo/\", \"ttl_seconds\": 3600, \"cleanup_enabled\": false, \"scan_interval_seconds\": 60, \"delete_grace_seconds\": 30, \"event_ack_timeout_ms\": 500}"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "pool-node3",
+        "namespace": "yunhe-v21"
+      },
+      "spec": {
+        "nodeName": "pm150",
+        "hostNetwork": true,
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 15000,
+          "runAsGroup": 15000,
+          "runAsNonRoot": true
+        },
+        "volumes": [
+          {
+            "name": "ipc",
+            "hostPath": {
+              "path": "/run/yunhe-v21/node3",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "app",
+            "configMap": {
+              "name": "application"
+            }
+          },
+          {
+            "name": "pool",
+            "configMap": {
+              "name": "pool-node3"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "pool",
+            "image": "yunhe-v21:implementation",
+            "imagePullPolicy": "Never",
+            "command": [
+              "/opt/pheromone/data-pool"
+            ],
+            "env": [
+              {
+                "name": "DATA_POOL_CONFIG_PATH",
+                "value": "/opt/pheromone/settings/pool.json"
+              },
+              {
+                "name": "MINIO_ACCESS_KEY",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "name": "storage",
+                    "key": "MINIO_ACCESS_KEY"
+                  }
+                }
+              },
+              {
+                "name": "MINIO_SECRET_KEY",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "name": "storage",
+                    "key": "MINIO_SECRET_KEY"
+                  }
+                }
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "1000m",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "readinessProbe": {
+              "exec": {
+                "command": [
+                  "/bin/busybox",
+                  "test",
+                  "-f",
+                  "/tmp/ready"
+                ]
+              },
+              "periodSeconds": 2
+            },
+            "volumeMounts": [
+              {
+                "name": "ipc",
+                "mountPath": "/run/pheromone/ipc",
+                "readOnly": false
+              },
+              {
+                "name": "app",
+                "mountPath": "/opt/pheromone/config",
+                "readOnly": true
+              },
+              {
+                "name": "pool",
+                "mountPath": "/opt/pheromone/settings",
+                "readOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "ConfigMap",
+      "metadata": {
+        "name": "cluster-node3",
+        "namespace": "yunhe-v21"
+      },
+      "data": {
+        "cluster.json": "{\"node_id\": \"node3\", \"actor\": {\"provider\": \"protoactor\", \"listen\": \"127.0.0.1:18103\", \"advertise_addr\": \"127.0.0.1:18103\"}, \"discovery\": {\"mode\": \"auto\", \"seed_nodes\": [\"127.0.0.1:18101\"]}, \"resource\": {}, \"scheduling\": {\"max_hops\": 0}}"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "node-node3",
+        "namespace": "yunhe-v21"
+      },
+      "spec": {
+        "nodeName": "pm150",
+        "hostNetwork": true,
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 15000,
+          "runAsGroup": 15000,
+          "runAsNonRoot": true
+        },
+        "volumes": [
+          {
+            "name": "ipc",
+            "hostPath": {
+              "path": "/run/yunhe-v21/node3",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "app",
+            "configMap": {
+              "name": "application"
+            }
+          },
+          {
+            "name": "cluster",
+            "configMap": {
+              "name": "cluster-node3"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "node",
+            "image": "yunhe-v21:implementation",
+            "imagePullPolicy": "Never",
+            "command": [
+              "/opt/pheromone/node-scheduler"
+            ],
+            "env": [
+              {
+                "name": "CLUSTER_CONFIG_PATH",
+                "value": "/opt/pheromone/settings/cluster.json"
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "1000m",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "readinessProbe": {
+              "exec": {
+                "command": [
+                  "/bin/busybox",
+                  "test",
+                  "-f",
+                  "/tmp/ready"
+                ]
+              },
+              "periodSeconds": 2
+            },
+            "volumeMounts": [
+              {
+                "name": "ipc",
+                "mountPath": "/run/pheromone/ipc",
+                "readOnly": false
+              },
+              {
+                "name": "app",
+                "mountPath": "/opt/pheromone/config",
+                "readOnly": true
+              },
+              {
+                "name": "cluster",
+                "mountPath": "/opt/pheromone/settings",
+                "readOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "runtime-node3",
+        "namespace": "yunhe-v21"
+      },
+      "spec": {
+        "nodeName": "pm150",
+        "hostNetwork": true,
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 15000,
+          "runAsGroup": 15000,
+          "runAsNonRoot": true
+        },
+        "volumes": [
+          {
+            "name": "ipc",
+            "hostPath": {
+              "path": "/run/yunhe-v21/node3",
+              "type": "Directory"
+            }
+          },
+          {
+            "name": "plugins",
+            "hostPath": {
+              "path": "/srv/yunhe-v21/so",
+              "type": "Directory"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "runtime",
+            "image": "yunhe-v21:implementation",
+            "imagePullPolicy": "Never",
+            "command": [
+              "/opt/pheromone/business-runtime"
+            ],
+            "env": [],
+            "resources": {
+              "limits": {
+                "cpu": "1100m",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "readinessProbe": {
+              "exec": {
+                "command": [
+                  "/bin/busybox",
+                  "test",
+                  "-f",
+                  "/tmp/ready"
+                ]
+              },
+              "periodSeconds": 2
+            },
+            "volumeMounts": [
+              {
+                "name": "ipc",
+                "mountPath": "/run/pheromone/ipc",
+                "readOnly": false
+              },
+              {
+                "name": "plugins",
+                "mountPath": "/opt/pheromone/so",
+                "readOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

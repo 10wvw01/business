@@ -1,0 +1,22 @@
+2026/12/28 00:57:06 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:57:06 app=smf-demo config_sha256=0d120cab8b7c58d5d2ca74bbcb37237714ab81bae77584a519b81d334e4b8154 scheduler_epoch=616302a6-246c-40a6-9a8e-bfa99501285e
+2026/12/28 00:57:06 node=node3 epoch=616302a6-246c-40a6-9a8e-bfa99501285e address=127.0.0.1:18103
+[2m12:57AM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm [2mid=[0m7RiHXT3Va86PptHYNbESjm
+[2m12:57AM[0m [92mINF[0m Starting remote with address [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm [2maddress=[0m127.0.0.1:18103
+[2m12:57AM[0m [92mINF[0m Started Activator [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm
+[2m12:57AM[0m [92mINF[0m Started EndpointManager [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm
+[2m12:57AM[0m [92mINF[0m Starting Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm [2maddress=[0m127.0.0.1:18103
+2026/12/28 00:57:06 listen=/run/pheromone/ipc/node.sock mode=0660
+2026/12/28 00:57:06 subscribed
+2026/12/28 00:57:06 manifest_digest=aa8f341746d30d019ec2c532505df617e3d8dad9022ee9a9014f7c1d510a5c4a
+2026/12/28 00:57:06 runtime={SchedulerEpoch:616302a6-246c-40a6-9a8e-bfa99501285e ProcessID:4abfaa35-12d3-4867-8696-93609008bd4e RuntimeID:runtime-001} endpoint=/run/pheromone/ipc/runtime/runtime-001.sock
+2026/12/28 00:57:06 sample=1 id={SchedulerEpoch:616302a6-246c-40a6-9a8e-bfa99501285e ProcessID:4abfaa35-12d3-4867-8696-93609008bd4e RuntimeID:runtime-001} groups=[{GroupID:498157 ParentGroupID: Limit:{CPU:1100 Memory:536870912 Queue:0} Used:{CPU:6 Memory:1957888 Queue:0}}] slots=32
+[2m12:57AM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm [2maddress=[0m127.0.0.1:18102
+[2m12:57AM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm [2maddress=[0m127.0.0.1:18102
+[2m12:57AM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm [2maddress=[0m127.0.0.1:18102 [2mcost=[0m6.392614ms
+[2m12:57AM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm [2maddress=[0m127.0.0.1:18101
+[2m12:57AM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm [2maddress=[0m127.0.0.1:18101
+[2m12:57AM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0m7RiHXT3Va86PptHYNbESjm [2maddress=[0m127.0.0.1:18101 [2mcost=[0m2.300564ms
+2026/12/28 00:57:11 register=127.0.0.1:18101 err=INCOMPATIBLE
+2026/12/28 00:57:16 register=127.0.0.1:18101 err=INCOMPATIBLE
+2026/12/28 00:57:16 sample=100 id={SchedulerEpoch:616302a6-246c-40a6-9a8e-bfa99501285e ProcessID:4abfaa35-12d3-4867-8696-93609008bd4e RuntimeID:runtime-001} groups=[{GroupID:498157 ParentGroupID: Limit:{CPU:1100 Memory:536870912 Queue:0} Used:{CPU:9 Memory:4653056 Queue:0}}] slots=32

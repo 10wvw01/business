@@ -1,0 +1,284 @@
+?   	github.com/10wvw01/node-scheduler/cmd/node-scheduler	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor/pb	[no test files]
+=== RUN   TestCodecPID
+--- PASS: TestCodecPID (0.00s)
+=== RUN   TestRemote
+[2m8:40AM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm [2mid=[0mXCBK8dutS2TySGqGyMnwcm
+[2m8:40AM[0m [92mINF[0m Starting remote with address [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm [2maddress=[0m127.0.0.1:34311
+[2m8:40AM[0m [92mINF[0m Started Activator [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm
+[2m8:40AM[0m [92mINF[0m Started EndpointManager [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm
+[2m8:40AM[0m [92mINF[0m Starting Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm [2maddress=[0m127.0.0.1:34311
+[2m8:40AM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2mid=[0m2MMojjUyd2hCB5EWiZb7nW
+[2m8:40AM[0m [92mINF[0m Starting remote with address [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2maddress=[0m127.0.0.1:40785
+[2m8:40AM[0m [92mINF[0m Started Activator [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW
+[2m8:40AM[0m [92mINF[0m Started EndpointManager [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW
+[2m8:40AM[0m [92mINF[0m Starting Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2maddress=[0m127.0.0.1:40785
+[2m8:40AM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2maddress=[0m127.0.0.1:34311
+[2m8:40AM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2maddress=[0m127.0.0.1:34311
+[2m8:40AM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2maddress=[0m127.0.0.1:34311 [2mcost=[0m11.240556ms
+[2m8:40AM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm [2maddress=[0m127.0.0.1:40785
+[2m8:40AM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm [2maddress=[0m127.0.0.1:40785
+[2m8:40AM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm [2maddress=[0m127.0.0.1:40785 [2mcost=[0m11.812826ms
+[2m8:40AM[0m [92mINF[0m [DeadLetter] [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2mpid=[0m"Address:\"127.0.0.1:40785\"  Id:\"future$7\"" [2mmessage=[0m"version:\"2.0\"  request_id:\"57804bac-affe-4a65-ba12-bc84b8065324\"  sender:{node_id:\"b\"  epoch:\"epochb\"}  target_id:\"a\"  target_epoch:\"epocha\"  kind:\"ResolveReply\"  payload:\"\\n\\x11\\n\\x04slow\\x12\\x02id\\x1a\\x05TAKEN\"" [2msender=[0m<nil>
+[2m8:40AM[0m [92mINF[0m EndpointReader failed to read [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2merror=[0m"rpc error: code = Canceled desc = context canceled"
+[2m8:40AM[0m [92mINF[0m EndpointReader is closing [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW
+[2m8:40AM[0m [92mINF[0m Killed Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW
+[2m8:40AM[0m [92mINF[0m EndpointReader failed to read [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm [2merror=[0m"rpc error: code = Canceled desc = context canceled"
+[2m8:40AM[0m [92mINF[0m EndpointReader is closing [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm
+[2m8:40AM[0m [92mINF[0m Killed Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mXCBK8dutS2TySGqGyMnwcm
+[2m8:40AM[0m [91mERR[0m EndpointWriter lost connection [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2maddress=[0m127.0.0.1:34311 [2merror=[0m"rpc error: code = Unavailable desc = error reading from server: EOF"
+[2m8:40AM[0m [92mINF[0m EndpointWatcher handling terminated [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2maddress=[0m127.0.0.1:34311 [2mwatched=[0m0
+[2m8:40AM[0m [92mINF[0m EndpointWriter closing client connection [2mlib=[0mProto.Actor [2msystem=[0m2MMojjUyd2hCB5EWiZb7nW [2maddress=[0m127.0.0.1:34311
+--- PASS: TestRemote (0.15s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/internal/actor/protoactor	0.159s
+=== RUN   TestCapabilities
+2026/12/28 08:40:47 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 08:40:47 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0 scheduler_epoch=9f7349be-3eca-4f35-a3d7-c029713d92d5
+--- PASS: TestCapabilities (0.00s)
+=== RUN   TestHandoffOnce
+2026/12/28 08:40:47 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 08:40:47 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0 scheduler_epoch=8a2f612a-ef0e-438f-ae89-318fb3397875
+2026/12/28 08:40:47 taken=5c38363d-7b51-428e-ae21-bf740168892e attempt=1dd9789f-047c-4199-973b-2c04daeff6aa path=[a b]
+--- PASS: TestHandoffOnce (0.00s)
+=== RUN   TestResolveBeforeTaken
+2026/12/28 08:40:47 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 08:40:47 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0 scheduler_epoch=8867f628-80b4-410c-8416-ad495bdd433a
+2026/12/28 08:40:47 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 08:40:47 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0 scheduler_epoch=96770c07-12e2-4a5a-b41e-3e159fb4b1d9
+2026/12/28 08:40:47 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 08:40:47 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0 scheduler_epoch=f77c882e-ddb6-483c-a6f2-3a21688ceb02
+2026/12/28 08:40:47 taken=a6fd5523-68e7-4a5a-8b4d-fb17196c4ca6 attempt=fa792f89-fdb1-479b-a033-06791b15478d path=[a b]
+2026/12/28 08:40:47 resolve=a6fd5523-68e7-4a5a-8b4d-fb17196c4ca6 attempt=fa792f89-fdb1-479b-a033-06791b15478d node=b err=<nil>
+2026/12/28 08:40:47 unverified=task_id:"a6fd5523-68e7-4a5a-8b4d-fb17196c4ca6"  attempt_id:"fa792f89-fdb1-479b-a033-06791b15478d"  state:"SUCCEEDED"  reporter:{node_id:"c"  epoch:"7b1d9075-14a0-421e-b838-1ed59289714d"}  revision:2
+2026/12/28 08:40:47 resolve=a6fd5523-68e7-4a5a-8b4d-fb17196c4ca6 attempt=fa792f89-fdb1-479b-a033-06791b15478d node=b err=<nil>
+2026/12/28 08:40:47 point=T18 ns=3352395 task=a6fd5523-68e7-4a5a-8b4d-fb17196c4ca6 state=SUCCEEDED code= executor=c attempt=8b9475e9-5e22-4fa4-a8a5-7a3017df65f2
+2026/12/28 08:40:47 resolve=a6fd5523-68e7-4a5a-8b4d-fb17196c4ca6 attempt=fa792f89-fdb1-479b-a033-06791b15478d node=b err=<nil>
+--- PASS: TestResolveBeforeTaken (0.00s)
+=== RUN   TestTimeoutNotFound
+2026/12/28 08:40:47 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 08:40:47 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0 scheduler_epoch=25f658aa-3137-41fd-a7e3-9e3a56bf9e7d
+2026/12/28 08:40:47 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 08:40:47 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0 scheduler_epoch=50d89094-3112-409b-8ee5-263dea62df15
+2026/12/28 08:40:47 resolve=b247f63c-bed1-4b7a-a046-4d0b4a74d0de attempt=6678d151-a174-4017-8f40-43a9fda97e62 node=b err=<nil>
+2026/12/28 08:40:47 taken=b247f63c-bed1-4b7a-a046-4d0b4a74d0de attempt=6678d151-a174-4017-8f40-43a9fda97e62 path=[a b]
+2026/12/28 08:40:47 resolve=b247f63c-bed1-4b7a-a046-4d0b4a74d0de attempt=6678d151-a174-4017-8f40-43a9fda97e62 node=b err=<nil>
+2026/12/28 08:40:47 point=T06 ns=206112694 task=b247f63c-bed1-4b7a-a046-4d0b4a74d0de attempt=6678d151-a174-4017-8f40-43a9fda97e62 node=b
+--- PASS: TestTimeoutNotFound (0.20s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/internal/node	0.214s
+=== RUN   TestEpoch
+--- PASS: TestEpoch (0.00s)
+=== RUN   TestStaticPeers
+--- PASS: TestStaticPeers (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/internal/node/discovery	0.009s
+=== RUN   TestParent
+--- PASS: TestParent (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/internal/node/noderesource	0.002s
+?   	github.com/10wvw01/node-scheduler/internal/node/scheduler	[no test files]
+=== RUN   TestNegative
+--- PASS: TestNegative (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/internal/node/scheduler/scoring	0.002s
+?   	github.com/10wvw01/node-scheduler/internal/node/taskstate	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/pluginloader	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/resourceprobe	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/timing	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/resource	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/manager	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/taskqueue	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/taskapi	[no test files]
+=== RUN   TestConfig
+=== RUN   TestConfig/valid
+=== RUN   TestConfig/unknown
+=== RUN   TestConfig/trailing
+=== RUN   TestConfig/duplicate
+=== RUN   TestConfig/category
+=== RUN   TestConfig/wrongTask
+=== RUN   TestConfig/wrongMessage
+=== RUN   TestConfig/unexported
+=== RUN   TestConfig/escape
+=== RUN   TestConfig/resource
+=== RUN   TestConfig/attach
+=== RUN   TestConfig/conflict
+--- PASS: TestConfig (0.01s)
+    --- PASS: TestConfig/valid (0.00s)
+    --- PASS: TestConfig/unknown (0.00s)
+    --- PASS: TestConfig/trailing (0.00s)
+    --- PASS: TestConfig/duplicate (0.00s)
+    --- PASS: TestConfig/category (0.00s)
+    --- PASS: TestConfig/wrongTask (0.00s)
+    --- PASS: TestConfig/wrongMessage (0.00s)
+    --- PASS: TestConfig/unexported (0.00s)
+    --- PASS: TestConfig/escape (0.00s)
+    --- PASS: TestConfig/resource (0.00s)
+    --- PASS: TestConfig/attach (0.00s)
+    --- PASS: TestConfig/conflict (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/tests/app	0.016s
+=== RUN   TestProbeAndQueue
+--- PASS: TestProbeAndQueue (0.10s)
+=== RUN   TestActiveDrain
+--- PASS: TestActiveDrain (0.20s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/tests/manager	0.304s
+=== RUN   TestStaging
+2026/12/28 08:40:49 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+--- PASS: TestStaging (0.00s)
+=== RUN   TestNodeWithoutSO
+2026/12/28 08:40:49 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 08:40:49 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0 scheduler_epoch=1afe01df-b481-4aae-ab4d-4d131790543c
+--- PASS: TestNodeWithoutSO (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/tests/node	0.011s
+=== RUN   TestEpochPolicyHistory
+--- PASS: TestEpochPolicyHistory (0.00s)
+=== RUN   TestFreshnessDrainAndOffline
+--- PASS: TestFreshnessDrainAndOffline (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/tests/noderesource	0.002s
+=== RUN   TestBudget
+--- PASS: TestBudget (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/tests/resource	0.002s
+=== RUN   TestActor
+--- PASS: TestActor (0.00s)
+=== RUN   TestRealPluginDispatchAndResolve
+2026/12/28 08:40:50 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 08:40:52 listen=/tmp/TestRealPluginDispatchAndResolve3237221419/001/rt mode=0660
+=== RUN   TestRealPluginDispatchAndResolve/Corrupt
+2026/12/28 08:40:52 type=TASK_RESOLVE err=TASK_NOT_FOUND
+2026/12/28 08:40:52 write unix /tmp/TestRealPluginDispatchAndResolve3237221419/001/rt->@: write: broken pipe
+2026/12/28 08:40:52 point=T09 ns=1527209567 task=71984907-9d63-4f67-9716-29d2a26eb635 target=p
+2026/12/28 08:40:52 metric=load ns=6122811 cold=true task=71984907-9d63-4f67-9716-29d2a26eb635 source=other target=p
+2026/12/28 08:40:52 metric=execution ns=6160958 task=71984907-9d63-4f67-9716-29d2a26eb635
+=== RUN   TestRealPluginDispatchAndResolve/Invalid
+2026/12/28 08:40:52 type=TASK_RESOLVE err=TASK_NOT_FOUND
+2026/12/28 08:40:52 write unix /tmp/TestRealPluginDispatchAndResolve3237221419/001/rt->@: write: broken pipe
+2026/12/28 08:40:52 point=T09 ns=1535605375 task=679c3906-2b74-4b0e-b68f-69f55b7ed8c0 target=p
+2026/12/28 08:40:52 so=test.so sha256=f06f7c676fad25fccc8208a4f40dfbd545c85add81fdc1331a63b7abc6ec3971
+2026/12/28 08:40:52 metric=load ns=9612712 cold=true task=679c3906-2b74-4b0e-b68f-69f55b7ed8c0 source=other target=p
+2026/12/28 08:40:52 metric=execution ns=9636709 task=679c3906-2b74-4b0e-b68f-69f55b7ed8c0
+=== RUN   TestRealPluginDispatchAndResolve/Missing
+2026/12/28 08:40:52 write unix /tmp/TestRealPluginDispatchAndResolve3237221419/001/rt->@: write: broken pipe
+2026/12/28 08:40:52 point=T09 ns=1546278808 task=57f9da1f-0bda-4cdb-abf2-96e9003ec4f3 target=p
+2026/12/28 08:40:52 metric=load ns=9730 cold=false task=57f9da1f-0bda-4cdb-abf2-96e9003ec4f3 source=other target=p
+2026/12/28 08:40:52 metric=execution ns=13140 task=57f9da1f-0bda-4cdb-abf2-96e9003ec4f3
+=== RUN   TestRealPluginDispatchAndResolve/Fail
+2026/12/28 08:40:52 write unix /tmp/TestRealPluginDispatchAndResolve3237221419/001/rt->@: write: broken pipe
+2026/12/28 08:40:52 point=T09 ns=1547067278 task=d5b73273-611b-48a7-95d5-b5e4e32fe15d target=p
+2026/12/28 08:40:52 metric=load ns=9008 cold=false task=d5b73273-611b-48a7-95d5-b5e4e32fe15d source=other target=p
+2026/12/28 08:40:52 point=T14 ns=1547117562 task=d5b73273-611b-48a7-95d5-b5e4e32fe15d
+2026/12/28 08:40:52 metric=execution ns=57033 task=d5b73273-611b-48a7-95d5-b5e4e32fe15d
+=== RUN   TestRealPluginDispatchAndResolve/Crash
+2026/12/28 08:40:52 write unix /tmp/TestRealPluginDispatchAndResolve3237221419/001/rt->@: write: broken pipe
+2026/12/28 08:40:52 point=T09 ns=1547973514 task=ab8da626-f4cc-476e-b2d2-0e2f7c5b0de3 target=p
+2026/12/28 08:40:52 metric=load ns=8429 cold=false task=ab8da626-f4cc-476e-b2d2-0e2f7c5b0de3 source=other target=p
+2026/12/28 08:40:52 metric=execution ns=40035 task=ab8da626-f4cc-476e-b2d2-0e2f7c5b0de3
+=== RUN   TestRealPluginDispatchAndResolve/Pass
+2026/12/28 08:40:52 type=TASK_RESOLVE err=TASK_NOT_FOUND
+2026/12/28 08:40:52 write unix /tmp/TestRealPluginDispatchAndResolve3237221419/001/rt->@: write: broken pipe
+2026/12/28 08:40:52 point=T09 ns=1550072698 task=2aedba71-d207-413b-9032-a7bf8f3d07ba target=p
+2026/12/28 08:40:52 metric=load ns=27177 cold=false task=2aedba71-d207-413b-9032-a7bf8f3d07ba source=other target=p
+2026/12/28 08:40:52 point=T14 ns=1550105725 task=2aedba71-d207-413b-9032-a7bf8f3d07ba
+2026/12/28 08:40:52 metric=execution ns=35506 task=2aedba71-d207-413b-9032-a7bf8f3d07ba
+--- PASS: TestRealPluginDispatchAndResolve (1.55s)
+    --- PASS: TestRealPluginDispatchAndResolve/Corrupt (0.01s)
+    --- PASS: TestRealPluginDispatchAndResolve/Invalid (0.01s)
+    --- PASS: TestRealPluginDispatchAndResolve/Missing (0.00s)
+    --- PASS: TestRealPluginDispatchAndResolve/Fail (0.00s)
+    --- PASS: TestRealPluginDispatchAndResolve/Crash (0.00s)
+    --- PASS: TestRealPluginDispatchAndResolve/Pass (0.00s)
+=== RUN   TestAttachAfterBuild
+--- PASS: TestAttachAfterBuild (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/tests/runtime	1.556s
+=== RUN   TestIndependent
+2026/12/28 08:40:50 point=T07 ns=301778 task=46d075a7-cf23-486e-9b59-99b8254ee8ba process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=404507 task=4bd8f3cb-db99-4590-895a-3737a41124df process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=459731 task=e3ecbdd5-b0c5-4e35-88c6-68ab97ff691b process=p2 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=477400 task=7f4f589c-9c86-48f3-a53c-77aa978495a8 process=p2 score=0.86875
+--- PASS: TestIndependent (0.00s)
+=== RUN   TestFailedSelection
+2026/12/28 08:40:50 point=T07 ns=584299 task=b9285497-6e32-42b2-8dff-2df2b75d1043 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=602246 task=f003d006-bdcc-48a8-bfe1-0a72f17f24a0 process=p1 score=0.86875
+--- PASS: TestFailedSelection (0.00s)
+=== RUN   TestUnknownCursor
+2026/12/28 08:40:50 point=T07 ns=667220 task=1d6b0347-f420-477d-9e58-26ccc8ec9daa process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=101805230 task=b77a8083-b1ca-4375-81eb-8248f49b0727 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=101938136 task=130a5060-f86f-4150-877f-fe80f29e999e process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=202633461 task=57a04281-3d97-4f5e-a700-82468d25b9a0 process=p2 score=0.86875
+--- PASS: TestUnknownCursor (0.20s)
+=== RUN   TestDispatchBound
+2026/12/28 08:40:50 point=T07 ns=202770716 task=9824d9bb-925b-4f2e-a174-1aea9d8eba79 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=202801684 task=8f937dbb-a36c-4d9f-8642-8a1ed7527a92 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=202835029 task=9bb15b13-1e54-4841-bc35-6e4fc9c3cf45 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=202851358 task=95fea18e-5813-4274-ab5e-e3ca1c0a7435 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=202887254 task=b6a2e52f-2084-4f8a-9b4a-4d7368119458 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=202916731 task=7ec88007-20e1-45fc-8413-0e2e4cd2ba4c process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=202943698 task=ebf10cdf-8335-44fc-ac23-bed85216f4f2 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=202978545 task=322ca176-7833-4ecd-8a09-351574352e9b process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=203001993 task=8a6b0951-134c-47bc-8b92-43894f96f9e3 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204038317 task=8b056b75-abfa-49d2-90de-59f385a2b7a3 process=p1 score=0.86875
+    hardening_test.go:194: peak 2 completed 10
+--- PASS: TestDispatchBound (0.00s)
+=== RUN   TestConcurrentCursor
+2026/12/28 08:40:50 point=T07 ns=204299449 task=1e994662-7036-4841-a242-08d29793501d process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204352594 task=56e93f3d-d708-4db1-98d5-0a44e36d9ca1 process=p2 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204675381 task=fa7a2c23-e8a9-4cdc-8b6f-f7f170bbae7a process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204729845 task=352c0395-7d5d-45a0-9508-e811d94c06aa process=p2 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204758312 task=665f7f8b-109b-4545-914e-91fa0245edb7 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204773691 task=89b75994-142e-46bb-85d5-a374fdb3d04d process=p2 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204795269 task=9a7fa21e-4871-47f9-925b-0758b75d7570 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204809047 task=328ad01a-99e2-4eb8-b203-be435f5fea51 process=p2 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204829915 task=6043f7c3-560a-4c0d-9101-e89194b2075f process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204844943 task=b9075559-2fa8-4cc1-85a4-252476ab721c process=p2 score=0.86875
+--- PASS: TestConcurrentCursor (0.00s)
+=== RUN   TestCancelReleases
+2026/12/28 08:40:50 point=T07 ns=204940264 task=cf358866-b51f-423f-8f08-88acda69120c process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=204972600 task=df6fe0b9-c40b-441c-a901-55faa02d2d94 process=p1 score=0.86875
+--- PASS: TestCancelReleases (0.00s)
+=== RUN   TestSingleSlotReuse
+2026/12/28 08:40:50 point=T07 ns=205012146 task=e485a44a-8d52-4015-aa94-8ac08841da07 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=205024385 task=b0109570-c1da-4099-9a4e-c3e8dccb896e process=p2 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=205056891 task=6977122a-9021-428f-8aaa-12d834064298 process=p2 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=205084129 task=828a5ff3-c314-426d-8f0a-965f1bcdc7cf process=p2 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=205098717 task=911dd125-45eb-4313-9309-9c3c9e8c4a76 process=p2 score=0.86875
+--- PASS: TestSingleSlotReuse (0.00s)
+=== RUN   TestReportBeforeResolve
+2026/12/28 08:40:50 point=T07 ns=205140312 task=cb7bb462-a69e-4a00-83ab-12ac0a16d702 process=p1 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=205157181 task=a5a0830f-0299-4bbc-a40f-4ce71310ad0a process=p2 score=0.86875
+2026/12/28 08:40:50 point=T07 ns=205170370 task=92580955-75fa-475d-9c55-c731a17ca942 process=p1 score=0.86875
+--- PASS: TestReportBeforeResolve (0.00s)
+=== RUN   TestScoringReplacement
+2026/12/28 08:40:50 point=T07 ns=205247192 task=4a8c26a9-a9ef-415e-9e05-740ece6b0bb7 process=887a77e7-7333-4abe-bc91-2ebb0a217857 score=-0.71875
+2026/12/28 08:40:50 point=T07 ns=205378458 task=430c21ae-9d34-42e1-8717-87e5c930a3ed process=0018f6a4-3426-4b21-a1b6-232eb6d7add6 score=0.86875
+--- PASS: TestScoringReplacement (0.00s)
+=== RUN   TestConcurrentReservation
+2026/12/28 08:40:50 point=T07 ns=206274567 task=faf4dde1-5c0f-4781-b9b6-062cd0951bd5 process=fbc06cd0-687c-466a-bc81-93c70e615725 score=0.71875
+2026/12/28 08:40:50 point=T07 ns=206329590 task=1c8dfb32-5649-41e2-8f4d-fb0939f66923 process=fbc06cd0-687c-466a-bc81-93c70e615725 score=0.4666666666666667
+2026/12/28 08:40:50 point=T07 ns=208560161 task=c65f320b-cab8-4dd2-9a59-a4f9f133e141 process=7077a505-c396-4b8b-8377-3337fd3a827e score=0.7
+2026/12/28 08:40:50 point=T07 ns=208593179 task=624a9ea1-4e4f-4ee9-874e-8ea82af367da process=7077a505-c396-4b8b-8377-3337fd3a827e score=0.4444444444444444
+2026/12/28 08:40:50 point=T07 ns=210124741 task=5f22516b-0dbd-48cd-a5a0-a50f2c062009 process=6dbd6420-1cc4-4b4d-86f6-48ed4d73284f score=0.91875
+2026/12/28 08:40:50 point=T07 ns=210207562 task=044ae2ef-e31f-4593-8556-98ade8bc26a7 process=6dbd6420-1cc4-4b4d-86f6-48ed4d73284f score=0.9111111111111111
+--- PASS: TestConcurrentReservation (0.01s)
+=== RUN   TestUnknownAndReconciliation
+2026/12/28 08:40:50 point=T07 ns=214974363 task=7a8f3ad5-6ed7-4de0-a70c-d6160592996f process=c44405c6-87ca-43da-a789-9b3565b191d1 score=0
+--- PASS: TestUnknownAndReconciliation (0.00s)
+=== RUN   TestTieAndExit
+2026/12/28 08:40:50 point=T07 ns=215390180 task=bf818ba2-fd5d-4134-9b89-065d521f9ffb process=8cdb240f-1359-476e-a19a-ef58ae655de5 score=0.84375
+2026/12/28 08:40:50 point=T07 ns=215473562 task=0ac24b14-fc56-46d0-adcf-6cd01cbbf9b9 process=eea279b2-a60f-49c2-af83-e0ea9655be0e score=0.84375
+--- PASS: TestTieAndExit (0.00s)
+=== RUN   TestPlatformRejection
+--- PASS: TestPlatformRejection (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/tests/scheduler	0.219s
+=== RUN   TestFrozenABI
+--- PASS: TestFrozenABI (0.00s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/tests/taskapi	0.002s

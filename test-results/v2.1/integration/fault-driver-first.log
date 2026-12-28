@@ -1,0 +1,21 @@
+delay PASS
+Error from server (BadRequest): previous terminated container "runtime" in pod "runtime-node3" not found
+Traceback (most recent call last):
+  File "/home/ubuntu/codes/yunhe/business/scripts/v21/faults.py", line 50, in <module>
+    fault(name)
+    ~~~~~^^^^^^
+  File "/home/ubuntu/codes/yunhe/business/scripts/v21/faults.py", line 31, in fault
+    (root/'runtime-before.log').write_text(kub('logs','runtime-node3','--previous'))
+                                           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/codes/yunhe/business/scripts/v21/run.py", line 9, in kub
+    return subprocess.check_output(k+list(args),text=True,**kw)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linuxbrew/.linuxbrew/Cellar/python@3.15/3.15.2/lib/python3.15/subprocess.py", line 587, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/home/linuxbrew/.linuxbrew/Cellar/python@3.15/3.15.2/lib/python3.15/subprocess.py", line 692, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command ['sudo', 'k3s', 'kubectl', '-n', 'yunhe-v21', 'logs', 'runtime-node3', '--previous'] returned non-zero exit status 1.

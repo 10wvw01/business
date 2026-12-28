@@ -1,0 +1,17 @@
+2026/12/28 00:54:08 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:54:08 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 00:54:08 listen=/run/pheromone/ipc/runtime/runtime-001.sock mode=0660
+2026/12/28 00:54:08 dial unix /run/pheromone/ipc/node.sock: connect: no such file or directory
+2026/12/28 00:54:09 NODE_NOT_READY
+2026/12/28 00:54:09 so=libvoicetask.so sha256=939c639a985557f001fb9661949b5e5d99b0b9e855e13e6d14fc0215b67cf56f
+2026/12/28 00:54:09 registered identity={RuntimeIdentity:{SchedulerEpoch:0e06c932-3462-4f39-847d-2712fcaa701c ProcessID:41896db3-0872-4333-b5e2-eb6f683be10b RuntimeID:runtime-001} Interval:100000000}
+2026/12/28 00:54:24 start_round=delay-1798419264001755920
+2026/12/28 00:54:24 point=T01 ns=15493523579 session=delay-1798419264001755920-0
+2026/12/28 00:54:24 metric=put ns=5359590 ref=smf-demo/SessionDataA/8948625e-3604-4f26-9ed0-90e05cd4257e
+2026/12/28 00:54:24 point=T16 ns=15512211028 message=ef86254f-fb68-4816-8bba-17a291317a68 key=smf-demo/ResultDataB/082faae7-eb48-461b-82a8-2fe6c71f55e2
+2026/12/28 00:54:24 metric=get ns=2113163 ref=smf-demo/ResultDataB/082faae7-eb48-461b-82a8-2fe6c71f55e2
+2026/12/28 00:54:24 metric=get ns=1636832 ref=smf-demo/ResultDataB/082faae7-eb48-461b-82a8-2fe6c71f55e2
+2026/12/28 00:54:24 point=T17 ns=15516128245 session=delay-1798419264001755920-0
+2026/12/28 00:54:24 message=ef86254f-fb68-4816-8bba-17a291317a68 pid=41896db3-0872-4333-b5e2-eb6f683be10b ack=true reason=
+2026/12/28 00:54:24 metric=e2e ns=22600166 session=delay-1798419264001755920-0 ref=yunhe-test/smf-demo/SessionDataA/8948625e-3604-4f26-9ed0-90e05cd4257e
+2026/12/28 00:54:24 end_round=delay-1798419264001755920

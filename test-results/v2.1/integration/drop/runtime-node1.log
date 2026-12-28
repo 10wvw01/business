@@ -1,0 +1,15 @@
+2026/12/28 00:54:31 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 00:54:31 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 00:54:31 listen=/run/pheromone/ipc/runtime/runtime-001.sock mode=0660
+2026/12/28 00:54:32 so=libvoicetask.so sha256=939c639a985557f001fb9661949b5e5d99b0b9e855e13e6d14fc0215b67cf56f
+2026/12/28 00:54:32 registered identity={RuntimeIdentity:{SchedulerEpoch:0d87683a-f559-4ee5-9d8c-e692439993d5 ProcessID:5354a553-5b2e-450e-9441-65e854cb2115 RuntimeID:runtime-001} Interval:100000000}
+2026/12/28 00:54:47 start_round=drop-1798419286917903317
+2026/12/28 00:54:47 point=T01 ns=15284674761 session=drop-1798419286917903317-0
+2026/12/28 00:54:47 metric=put ns=6086604 ref=smf-demo/SessionDataA/35802e19-fe8d-4621-a4a2-bba1fb9ae5a2
+2026/12/28 00:54:47 point=T16 ns=15305591412 message=8d236d0a-9068-4518-96af-1ffadc334237 key=smf-demo/ResultDataB/228230c0-7105-4952-af45-f7af3de1aa0a
+2026/12/28 00:54:47 metric=get ns=2422111 ref=smf-demo/ResultDataB/228230c0-7105-4952-af45-f7af3de1aa0a
+2026/12/28 00:54:47 metric=get ns=2389475 ref=smf-demo/ResultDataB/228230c0-7105-4952-af45-f7af3de1aa0a
+2026/12/28 00:54:47 point=T17 ns=15310499067 session=drop-1798419286917903317-0
+2026/12/28 00:54:47 message=8d236d0a-9068-4518-96af-1ffadc334237 pid=5354a553-5b2e-450e-9441-65e854cb2115 ack=true reason=
+2026/12/28 00:54:47 metric=e2e ns=25820176 session=drop-1798419286917903317-0 ref=yunhe-test/smf-demo/SessionDataA/35802e19-fe8d-4621-a4a2-bba1fb9ae5a2
+2026/12/28 00:54:47 end_round=drop-1798419286917903317

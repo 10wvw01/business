@@ -1,0 +1,35 @@
+=== RUN   TestCodecPID
+--- PASS: TestCodecPID (0.00s)
+=== RUN   TestRemote
+[2m8:24AM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2mid=[0mTVgNi58pptBzDfxwtUURyn
+[2m8:24AM[0m [92mINF[0m Starting remote with address [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2maddress=[0m127.0.0.1:37265
+[2m8:24AM[0m [92mINF[0m Started Activator [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn
+[2m8:24AM[0m [92mINF[0m Started EndpointManager [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn
+[2m8:24AM[0m [92mINF[0m Starting Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2maddress=[0m127.0.0.1:37265
+[2m8:24AM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2mid=[0mVzi7bpVRN2FEwhunmZ5cCD
+[2m8:24AM[0m [92mINF[0m Starting remote with address [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2maddress=[0m127.0.0.1:46365
+[2m8:24AM[0m [92mINF[0m Started Activator [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD
+[2m8:24AM[0m [92mINF[0m Started EndpointManager [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD
+[2m8:24AM[0m [92mINF[0m Starting Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2maddress=[0m127.0.0.1:46365
+[2m8:24AM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2maddress=[0m127.0.0.1:37265
+[2m8:24AM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2maddress=[0m127.0.0.1:37265
+[2m8:24AM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2maddress=[0m127.0.0.1:37265 [2mcost=[0m16.24253ms
+[2m8:24AM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2maddress=[0m127.0.0.1:46365
+[2m8:24AM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2maddress=[0m127.0.0.1:46365
+[2m8:24AM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2maddress=[0m127.0.0.1:46365 [2mcost=[0m12.316534ms
+[2m8:24AM[0m [92mINF[0m [DeadLetter] [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2mpid=[0m"Address:\"127.0.0.1:46365\"  Id:\"future$7\"" [2mmessage=[0m"version:\"2.0\"  request_id:\"e41b9a3d-c149-4aa6-b93b-c50f3fd449fe\"  sender:{node_id:\"b\"  epoch:\"epochb\"}  target_id:\"a\"  target_epoch:\"epocha\"  kind:\"ResolveReply\"  payload:\"\\n\\x11\\n\\x04slow\\x12\\x02id\\x1a\\x05TAKEN\"" [2msender=[0m<nil>
+[2m8:24AM[0m [92mINF[0m Killed Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD
+[2m8:24AM[0m [92mINF[0m EndpointReader failed to read [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2merror=[0m"rpc error: code = Canceled desc = context canceled"
+[2m8:24AM[0m [92mINF[0m EndpointReader is closing [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD
+[2m8:24AM[0m [91mERR[0m EndpointWriter lost connection [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2maddress=[0m127.0.0.1:46365 [2merror=[0m"rpc error: code = Unavailable desc = error reading from server: EOF"
+[2m8:24AM[0m [92mINF[0m EndpointWatcher handling terminated [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2maddress=[0m127.0.0.1:46365 [2mwatched=[0m0
+[2m8:24AM[0m [92mINF[0m EndpointWriter closing client connection [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2maddress=[0m127.0.0.1:46365
+[2m8:24AM[0m [92mINF[0m Killed Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn
+[2m8:24AM[0m [92mINF[0m EndpointReader failed to read [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn [2merror=[0m"rpc error: code = Canceled desc = context canceled"
+[2m8:24AM[0m [92mINF[0m EndpointReader is closing [2mlib=[0mProto.Actor [2msystem=[0mTVgNi58pptBzDfxwtUURyn
+[2m8:24AM[0m [91mERR[0m EndpointWriter lost connection [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2maddress=[0m127.0.0.1:37265 [2merror=[0m"rpc error: code = Unavailable desc = error reading from server: EOF"
+[2m8:24AM[0m [92mINF[0m EndpointWatcher handling terminated [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2maddress=[0m127.0.0.1:37265 [2mwatched=[0m0
+[2m8:24AM[0m [92mINF[0m EndpointWriter closing client connection [2mlib=[0mProto.Actor [2msystem=[0mVzi7bpVRN2FEwhunmZ5cCD [2maddress=[0m127.0.0.1:37265
+--- PASS: TestRemote (1.14s)
+PASS
+ok  	github.com/10wvw01/node-scheduler/internal/actor/protoactor	2.159s
