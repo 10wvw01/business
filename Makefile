@@ -1,4 +1,4 @@
-.PHONY: build build-all test vet deploy e2e smoke
+.PHONY: build build-all test vet images acceptance-images deploy e2e smoke
 build:
 	bash scripts/build.sh
 build-all:
@@ -8,10 +8,15 @@ test:
 	go test -race -count=1 ./...
 vet:
 	go vet ./...
-deploy: build-all
+images: build-all
 	python3 scripts/pack-images.py
+acceptance-images:
+	RUNTIME_TAGS=acceptance bash scripts/build.sh all
+	python3 scripts/pack-images.py
+deploy:
 	bash scripts/deploy.sh
 e2e:
-	python3 tests/e2e/e2e.py
-smoke: build-all
+	python3 scripts/v21/run.py
+	python3 scripts/v21/analyze.py
+smoke:
 	bash scripts/smoke.sh

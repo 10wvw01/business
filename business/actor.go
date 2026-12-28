@@ -4,6 +4,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	c "github.com/10wvw01/node-scheduler/common/contract"
 	api "github.com/10wvw01/node-scheduler/pkg/taskapi"
 	"log"
 	"os"
@@ -23,7 +24,7 @@ func NewActor() *Actor                        { return &Actor{done: make(chan co
 func (a Actor) Bind(s *api.DataSDK) api.Actor { a.sdk = s; return &a }
 func (a *Actor) OnMessage(m api.Message) {
 	n, ok := m.Msg.(*ResultNotify)
-	if !ok || n.Code != 0 || len(m.Objs) != 1 {
+	if !ok || n == nil || n.SessionID == "" || n.Code != 0 || len(m.Objs) != 1 {
 		panic("unexpected message")
 	}
 	var result ResultDataB
@@ -32,6 +33,7 @@ func (a *Actor) OnMessage(m api.Message) {
 	}
 }
 func (a *Actor) Completed(m api.Message, at time.Time) {
+	c.Point("T17", "session=%s", m.Msg.(*ResultNotify).SessionID)
 	select {
 	case a.done <- completion{m.Msg.(*ResultNotify).SessionID, at}:
 	default:
@@ -61,6 +63,7 @@ func (a *Actor) Run(ctx context.Context, sdk func() *api.DataSDK) {
 	samples:
 		for i := range count {
 			id := fmt.Sprintf("%s-%d", round, i)
+			c.Point("T01", "session=%s", id)
 			start := time.Now()
 			ref, e := s.Put(SessionDataA{id, []byte("pheromone")})
 			var n *api.NotifyError
@@ -70,17 +73,23 @@ func (a *Actor) Run(ctx context.Context, sdk func() *api.DataSDK) {
 					break
 				}
 			}
-			select {
-			case got := <-a.done:
-				if got.id != id {
-					log.Fatal("wrong session")
+			timeout := time.After(5 * time.Second)
+		await:
+			for {
+				select {
+				case got := <-a.done:
+					if got.id != id {
+						log.Printf("late_session=%s", got.id)
+						continue
+					}
+					log.Printf("metric=e2e ns=%d session=%s ref=%s", got.at.Sub(start), id, ref.Bucket+"/"+ref.ObjectKey)
+					break await
+				case <-timeout:
+					log.Printf("timeout session=%s", id)
+					break samples
+				case <-ctx.Done():
+					return
 				}
-				log.Printf("metric=e2e ns=%d session=%s ref=%s", got.at.Sub(start), id, ref.ID)
-			case <-time.After(5 * time.Second):
-				log.Printf("timeout session=%s", id)
-				break samples
-			case <-ctx.Done():
-				return
 			}
 		}
 		log.Printf("end_round=%s", round)

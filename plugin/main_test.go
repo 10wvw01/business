@@ -7,7 +7,7 @@ import (
 
 func TestBadReference(t *testing.T) {
 	var sdk *a.DataSDK
-	refs := []*a.ObjRef{{ID: "demo", Type: "invalid"}}
+	refs := []*a.ObjRef{{ObjectKey: "demo", Type: "invalid"}}
 	if TaskA(a.Task{Objs: refs}, sdk) == nil {
 		t.Fatal("task accepted invalid input")
 	}

@@ -48,6 +48,7 @@ if __name__ == '__main__':
     libs = [('/usr/bin/busybox', 'bin/busybox'),
             ('/lib64/ld-linux-x86-64.so.2', 'lib64/ld-linux-x86-64.so.2'),
             ('/lib/x86_64-linux-gnu/libc.so.6', 'lib/x86_64-linux-gnu/libc.so.6')]
+    libs.append(("/etc/ssl/certs/ca-certificates.crt","etc/ssl/certs/ca-certificates.crt"))
     programs = ['business-runtime', 'data-pool', 'node-scheduler']
-    pack('pheromone-mini:v1.0.0', libs+[('build/'+n, 'opt/pheromone/'+n) for n in programs],
+    pack('yunhe-v21:implementation', libs+[('build/'+n, 'opt/pheromone/'+n) for n in programs],
          ['/opt/pheromone/node-scheduler'])
