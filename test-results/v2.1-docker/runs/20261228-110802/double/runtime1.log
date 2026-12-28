@@ -1,0 +1,15 @@
+2026/12/28 03:08:31 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node1.sock ID:runtime-node1 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:08:31 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 03:08:31 listen=/run/pheromone/ipc/runtime/runtime-node1.sock mode=0660
+2026/12/28 03:08:31 so=libvoicetask.so sha256=e6daba2b2810762b3beb00e18f585fb3516e3117b1df1bbaa1d3c8d572ac043c
+2026/12/28 03:08:31 registered identity={RuntimeIdentity:{SchedulerEpoch:b1556f35-95d7-4641-aacb-e3039906d140 ProcessID:e25530ac-a5f1-4afb-9061-aa32ac3ad3ee RuntimeID:runtime-node1} Interval:100000000}
+2026/12/28 03:08:41 start_round=dockereb1c6f7523e8
+2026/12/28 03:08:41 point=T01 ns=10454474014 session=dockereb1c6f7523e8-0
+2026/12/28 03:08:41 metric=put ns=10805539 ref=smf-demo/SessionDataA/6ed12dfd-b2e5-4683-a54f-2fc40e249cb3
+2026/12/28 03:08:41 point=T16 ns=10491984428 message=17f1b395-8e49-4a22-be03-8a42c9196f35 key=smf-demo/ResultDataB/1dc6647b-74a0-400a-8769-31585f11d340
+2026/12/28 03:08:42 metric=get ns=13246007 ref=smf-demo/ResultDataB/1dc6647b-74a0-400a-8769-31585f11d340
+2026/12/28 03:08:42 metric=get ns=4910175 ref=smf-demo/ResultDataB/1dc6647b-74a0-400a-8769-31585f11d340
+2026/12/28 03:08:42 point=T17 ns=10510892904 session=dockereb1c6f7523e8-0
+2026/12/28 03:08:42 message=17f1b395-8e49-4a22-be03-8a42c9196f35 pid=e25530ac-a5f1-4afb-9061-aa32ac3ad3ee ack=true reason=
+2026/12/28 03:08:42 metric=e2e ns=56413451 session=dockereb1c6f7523e8-0 ref=yunhe-docker/smf-demo/SessionDataA/6ed12dfd-b2e5-4683-a54f-2fc40e249cb3
+2026/12/28 03:08:42 end_round=dockereb1c6f7523e8

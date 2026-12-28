@@ -1,0 +1,83 @@
+{
+  "node1": {
+    "process": "596354f7-5f4b-4c95-9d99-f6c4cd13c1a5",
+    "cpu_m": 400,
+    "memory": 536870912,
+    "stats": [
+      "3862528",
+      "usage_usec",
+      "160840",
+      "user_usec",
+      "102730",
+      "system_usec",
+      "58110",
+      "core_sched.force_idle_usec",
+      "0",
+      "nr_periods",
+      "55",
+      "nr_throttled",
+      "0",
+      "throttled_usec",
+      "0",
+      "nr_bursts",
+      "0",
+      "burst_usec",
+      "0"
+    ],
+    "sample": "2026/12/28 03:09:03 sample=1 id={SchedulerEpoch:b1556f35-95d7-4641-aacb-e3039906d140 ProcessID:596354f7-5f4b-4c95-9d99-f6c4cd13c1a5 RuntimeID:runtime-node1} groups=[{GroupID:502079 ParentGroupID: Limit:{CPU:400 Memory:536870912 Queue:0} Used:{CPU:3 Memory:2310144 Queue:0}}] slots=32"
+  },
+  "node2": {
+    "process": "629f5551-85db-4e38-94b7-4afaac0c031d",
+    "cpu_m": 2000,
+    "memory": 939524096,
+    "stats": [
+      "6737920",
+      "usage_usec",
+      "841142",
+      "user_usec",
+      "546955",
+      "system_usec",
+      "294187",
+      "core_sched.force_idle_usec",
+      "0",
+      "nr_periods",
+      "331",
+      "nr_throttled",
+      "0",
+      "throttled_usec",
+      "0",
+      "nr_bursts",
+      "0",
+      "burst_usec",
+      "0"
+    ],
+    "sample": "2026/12/28 03:09:05 sample=300 id={SchedulerEpoch:cd2effdb-b931-46fe-83de-c60269cb30d5 ProcessID:629f5551-85db-4e38-94b7-4afaac0c031d RuntimeID:runtime-node2} groups=[{GroupID:501684 ParentGroupID: Limit:{CPU:2000 Memory:939524096 Queue:0} Used:{CPU:8 Memory:6356992 Queue:0}}] slots=32"
+  },
+  "node3": {
+    "process": "0c6e0706-50b3-4330-bbc5-0ce51bea5ef8",
+    "cpu_m": 1000,
+    "memory": 671088640,
+    "stats": [
+      "6279168",
+      "usage_usec",
+      "515249",
+      "user_usec",
+      "364505",
+      "system_usec",
+      "150743",
+      "core_sched.force_idle_usec",
+      "0",
+      "nr_periods",
+      "195",
+      "nr_throttled",
+      "0",
+      "throttled_usec",
+      "0",
+      "nr_bursts",
+      "0",
+      "burst_usec",
+      "0"
+    ],
+    "sample": "2026/12/28 03:08:59 sample=100 id={SchedulerEpoch:944b62d7-e047-46d7-aeb7-24515a0d5b09 ProcessID:0c6e0706-50b3-4330-bbc5-0ce51bea5ef8 RuntimeID:runtime-node3} groups=[{GroupID:502000 ParentGroupID: Limit:{CPU:1000 Memory:671088640 Queue:0} Used:{CPU:13 Memory:4755456 Queue:0}}] slots=32"
+  }
+}

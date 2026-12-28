@@ -1,0 +1,6 @@
+2026/12/28 03:12:44 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node2.sock ID:runtime-node2 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:12:44 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 03:12:44 listen=/run/pheromone/ipc/runtime/runtime-node2.sock mode=0660
+2026/12/28 03:12:44 queue_barrier=full
+2026/12/28 03:12:44 so=libvoicetask.so sha256=d957834d66e41ecb6f2d04bf4b77f4823fc6cc9e89552a6120f336d497d8547e
+2026/12/28 03:12:44 registered identity={RuntimeIdentity:{SchedulerEpoch:9aa3bec7-de1a-4e9a-96d7-4928703171a4 ProcessID:d59d7e1d-5fb7-4fb6-878f-b3ab128dfdd2 RuntimeID:runtime-node2} Interval:100000000}

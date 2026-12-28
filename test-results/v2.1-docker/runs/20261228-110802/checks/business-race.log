@@ -1,0 +1,5 @@
+ok  	github.com/10wvw01/business/business	1.017s
+?   	github.com/10wvw01/business/cmd/business-runtime	[no test files]
+ok  	github.com/10wvw01/business/plugin	1.018s
+?   	github.com/10wvw01/business/scripts/v21docker	[no test files]
+ok  	github.com/10wvw01/business/tests/integration	2.113s

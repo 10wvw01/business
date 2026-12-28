@@ -1,0 +1,103 @@
+Evidence: /home/ubuntu/codes/yunhe/business/test-results/v2.1-docker/runs/20261228-110444
+ Network yunhe-v21-docker_cluster  Creating
+ Network yunhe-v21-docker_cluster  Created
+ Volume yunhe-v21-docker_objects  Creating
+ Volume yunhe-v21-docker_objects  Created
+ Container yunhe-v21-docker-minio-1  Creating
+ Container yunhe-v21-docker-minio-1  Created
+ Container yunhe-v21-docker-minio-1  Starting
+ Container yunhe-v21-docker-minio-1  Started
+ Container yunhe-v21-docker-minio-1  Waiting
+ Container yunhe-v21-docker-minio-1  Healthy
+ Volume yunhe-v21-docker_ipc1  Creating
+ Volume yunhe-v21-docker_ipc1  Created
+ Volume yunhe-v21-docker_ipc3  Creating
+ Volume yunhe-v21-docker_ipc3  Created
+ Volume yunhe-v21-docker_ipc2  Creating
+ Volume yunhe-v21-docker_ipc2  Created
+ Container yunhe-v21-docker-minio-1  Running
+ Container yunhe-v21-docker-pool2-1  Creating
+ Container yunhe-v21-docker-pool1-1  Creating
+ Container yunhe-v21-docker-pool3-1  Creating
+ Container yunhe-v21-docker-pool3-1  Created
+ Container yunhe-v21-docker-node3-1  Creating
+ Container yunhe-v21-docker-pool1-1  Created
+ Container yunhe-v21-docker-node1-1  Creating
+ Container yunhe-v21-docker-pool2-1  Created
+ Container yunhe-v21-docker-node2-1  Creating
+ Container yunhe-v21-docker-node1-1  Created
+ Container yunhe-v21-docker-runtime1-1  Creating
+ Container yunhe-v21-docker-node3-1  Created
+ Container yunhe-v21-docker-runtime3-1  Creating
+ Container yunhe-v21-docker-node2-1  Created
+ Container yunhe-v21-docker-runtime2-1  Creating
+ Container yunhe-v21-docker-runtime3-1  Created
+ Container yunhe-v21-docker-runtime1-1  Created
+ Container yunhe-v21-docker-runtime2-1  Created
+ Container yunhe-v21-docker-minio-1  Waiting
+ Container yunhe-v21-docker-minio-1  Waiting
+ Container yunhe-v21-docker-minio-1  Waiting
+ Container yunhe-v21-docker-minio-1  Healthy
+ Container yunhe-v21-docker-pool3-1  Starting
+ Container yunhe-v21-docker-minio-1  Healthy
+ Container yunhe-v21-docker-pool2-1  Starting
+ Container yunhe-v21-docker-minio-1  Healthy
+ Container yunhe-v21-docker-pool1-1  Starting
+ Container yunhe-v21-docker-pool2-1  Started
+ Container yunhe-v21-docker-pool2-1  Waiting
+ Container yunhe-v21-docker-pool3-1  Started
+ Container yunhe-v21-docker-pool3-1  Waiting
+ Container yunhe-v21-docker-pool1-1  Started
+ Container yunhe-v21-docker-pool1-1  Waiting
+ Container yunhe-v21-docker-pool2-1  Healthy
+ Container yunhe-v21-docker-node2-1  Starting
+ Container yunhe-v21-docker-pool3-1  Healthy
+ Container yunhe-v21-docker-node3-1  Starting
+ Container yunhe-v21-docker-pool1-1  Healthy
+ Container yunhe-v21-docker-node1-1  Starting
+ Container yunhe-v21-docker-node2-1  Started
+ Container yunhe-v21-docker-node2-1  Waiting
+ Container yunhe-v21-docker-node3-1  Started
+ Container yunhe-v21-docker-node3-1  Waiting
+ Container yunhe-v21-docker-node1-1  Started
+ Container yunhe-v21-docker-node1-1  Waiting
+ Container yunhe-v21-docker-node2-1  Healthy
+ Container yunhe-v21-docker-runtime2-1  Starting
+ Container yunhe-v21-docker-node3-1  Healthy
+ Container yunhe-v21-docker-runtime3-1  Starting
+ Container yunhe-v21-docker-node1-1  Healthy
+ Container yunhe-v21-docker-runtime1-1  Starting
+ Container yunhe-v21-docker-runtime2-1  Started
+ Container yunhe-v21-docker-runtime3-1  Started
+ Container yunhe-v21-docker-runtime1-1  Started
+ Container yunhe-v21-docker-pool1-1  Waiting
+ Container yunhe-v21-docker-runtime1-1  Waiting
+ Container yunhe-v21-docker-node2-1  Waiting
+ Container yunhe-v21-docker-pool3-1  Waiting
+ Container yunhe-v21-docker-minio-1  Waiting
+ Container yunhe-v21-docker-node3-1  Waiting
+ Container yunhe-v21-docker-runtime3-1  Waiting
+ Container yunhe-v21-docker-node1-1  Waiting
+ Container yunhe-v21-docker-pool2-1  Waiting
+ Container yunhe-v21-docker-runtime2-1  Waiting
+ Container yunhe-v21-docker-minio-1  Healthy
+ Container yunhe-v21-docker-node3-1  Healthy
+ Container yunhe-v21-docker-node2-1  Healthy
+ Container yunhe-v21-docker-pool3-1  Healthy
+ Container yunhe-v21-docker-pool2-1  Healthy
+ Container yunhe-v21-docker-node1-1  Healthy
+ Container yunhe-v21-docker-pool1-1  Healthy
+ Container yunhe-v21-docker-runtime2-1  Healthy
+ Container yunhe-v21-docker-runtime1-1  Healthy
+ Container yunhe-v21-docker-runtime3-1  Healthy
+NAME                          IMAGE                  COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+yunhe-v21-docker-minio-1      yunhe-minio:0d7408f    "/bin/minio server /…"   minio      14 seconds ago   Up 13 seconds (healthy)   
+yunhe-v21-docker-node1-1      yunhe-docker:0b3b1b1   "/opt/pheromone/node…"   node1      10 seconds ago   Up 5 seconds (healthy)    
+yunhe-v21-docker-node2-1      yunhe-docker:0b3b1b1   "/opt/pheromone/node…"   node2      10 seconds ago   Up 5 seconds (healthy)    
+yunhe-v21-docker-node3-1      yunhe-docker:0b3b1b1   "/opt/pheromone/node…"   node3      10 seconds ago   Up 5 seconds (healthy)    
+yunhe-v21-docker-pool1-1      yunhe-docker:0b3b1b1   "/bin/busybox sh -ec…"   pool1      10 seconds ago   Up 8 seconds (healthy)    
+yunhe-v21-docker-pool2-1      yunhe-docker:0b3b1b1   "/bin/busybox sh -ec…"   pool2      10 seconds ago   Up 8 seconds (healthy)    
+yunhe-v21-docker-pool3-1      yunhe-docker:0b3b1b1   "/bin/busybox sh -ec…"   pool3      10 seconds ago   Up 8 seconds (healthy)    
+yunhe-v21-docker-runtime1-1   yunhe-docker:0b3b1b1   "/opt/pheromone/busi…"   runtime1   10 seconds ago   Up 3 seconds (healthy)    
+yunhe-v21-docker-runtime2-1   yunhe-docker:0b3b1b1   "/opt/pheromone/busi…"   runtime2   10 seconds ago   Up 3 seconds (healthy)    
+yunhe-v21-docker-runtime3-1   yunhe-docker:0b3b1b1   "/opt/pheromone/busi…"   runtime3   10 seconds ago   Up 3 seconds (healthy)

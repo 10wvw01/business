@@ -1,0 +1,48 @@
+?   	github.com/10wvw01/data-pool/cmd/data-pool	[no test files]
+=== RUN   TestRef
+2026/12/28 11:14:03 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+--- PASS: TestRef (0.00s)
+=== RUN   TestMinIO
+2026/12/28 11:14:03 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 11:14:03 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 11:14:03 listen=/tmp/TestMinIO1187911161/001/pool mode=0660
+2026/12/28 11:14:03 listen=/tmp/TestMinIO1187911161/002/pool mode=0660
+2026/12/28 11:14:03 type=PUT_OBJECT err=EVENT_BACKPRESSURE
+2026/12/28 11:14:03 request=790f5ce8-be6a-4fee-8629-1f3bd0277f35 put_error=EVENT_BACKPRESSURE
+2026/12/28 11:14:03 metric=minio_put ns=9674435 key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e request=a98ed129-8bf0-4f53-8c77-a3e5c7a57bda ok=true
+2026/12/28 11:14:03 type=PUT_OBJECT err=EVENT_BACKPRESSURE
+2026/12/28 11:14:03 request=705c4fb8-77a8-4ec8-96fb-4e7012fd9f95 put_error=EVENT_BACKPRESSURE
+2026/12/28 11:14:03 committed=true notified=true request=a98ed129-8bf0-4f53-8c77-a3e5c7a57bda bucket=yunhe-test key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e type=Sample source={Node:{NodeID:a Epoch:8e7a8488-0479-4976-b09f-ffca2c49aed4} RuntimeID:rt ProcessID:6e1d0094-898b-44fb-bc76-e4f9fc778f74}
+2026/12/28 11:14:03 metric=put ns=11313466 ref=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e
+2026/12/28 11:14:03 metric=minio_put ns=1575649 key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e request= ok=false
+2026/12/28 11:14:03 metric=minio_get ns=3450355 key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e
+2026/12/28 11:14:03 metric=get ns=3734356 ref=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e
+2026/12/28 11:14:03 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 11:14:04 listen=/tmp/TestMinIO1187911161/003/pool mode=0660
+2026/12/28 11:14:04 metric=minio_get ns=7469432 key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e
+2026/12/28 11:14:04 metric=get ns=7773150 ref=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e
+2026/12/28 11:14:04 metric=minio_put ns=5844599 key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/c9930e6b-a79b-47f4-b962-bd7f9e14ac3a request=137a2aa5-cae7-44b1-9f00-e31817e0df3f ok=true
+2026/12/28 11:14:04 committed=true notified=false request=137a2aa5-cae7-44b1-9f00-e31817e0df3f bucket=yunhe-test key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/c9930e6b-a79b-47f4-b962-bd7f9e14ac3a type=Sample source={Node:{NodeID:a Epoch:8e7a8488-0479-4976-b09f-ffca2c49aed4} RuntimeID:rt ProcessID:6e1d0094-898b-44fb-bc76-e4f9fc778f74}
+2026/12/28 11:14:04 type=PUT_OBJECT err=NOTIFY_ERROR
+2026/12/28 11:14:04 request=137a2aa5-cae7-44b1-9f00-e31817e0df3f put_error=NOTIFY_ERROR
+2026/12/28 11:14:04 metric=put ns=206867854 ref=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/c9930e6b-a79b-47f4-b962-bd7f9e14ac3a
+2026/12/28 11:14:04 metric=minio_get ns=2083566 key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e
+2026/12/28 11:14:04 metric=get ns=2373996 ref=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e
+2026/12/28 11:14:04 delete=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/c9930e6b-a79b-47f4-b962-bd7f9e14ac3a err=<nil>
+2026/12/28 11:14:04 delete=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e err=<nil>
+2026/12/28 11:14:04 metric=minio_get ns=581211 key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/d3584fd6-db56-467d-b17b-830c70166b7e
+2026/12/28 11:14:04 type=GET_OBJECT err=OBJECT_NOT_FOUND
+2026/12/28 11:14:04 metric=minio_put ns=4690988 key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/2ae6e1e9-9a35-4831-93fb-ee6d20514aa1 request=de4884a1-dc35-4f51-8b32-f2d4609d8aa4 ok=true
+2026/12/28 11:14:05 metric=minio_get ns=2052378 key=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/2ae6e1e9-9a35-4831-93fb-ee6d20514aa1
+2026/12/28 11:14:05 type=GET_OBJECT err=OBJECT_EXPIRED
+2026/12/28 11:14:05 delete=41a75e06-235f-4ddc-9803-48d282486b1d/Sample/2ae6e1e9-9a35-4831-93fb-ee6d20514aa1 err=<nil>
+--- PASS: TestMinIO (1.37s)
+PASS
+ok  	github.com/10wvw01/data-pool/pkg/datapool	1.383s
+=== RUN   TestFailedDecodeAndCorrelation
+2026/12/28 11:14:03 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 11:14:03 listen=/tmp/TestFailedDecodeAndCorrelation2859269120/001/pool mode=0660
+2026/12/28 11:14:03 request=afc002a3-13f2-423a-87e5-a70723ffa86e put_error=INVALID_RESPONSE
+--- PASS: TestFailedDecodeAndCorrelation (0.00s)
+PASS
+ok  	github.com/10wvw01/data-pool/pkg/datasdk	0.020s

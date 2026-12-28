@@ -1,0 +1,16 @@
+=== RUN   TestCompletion
+2026/12/28 11:14:09 point=T17 ns=219858 session=abc
+--- PASS: TestCompletion (0.00s)
+PASS
+ok  	github.com/10wvw01/business/business	0.003s
+?   	github.com/10wvw01/business/cmd/business-runtime	[no test files]
+=== RUN   TestBadReference
+2026/12/28 11:14:09 point=T10 ns=188890 input=demo
+--- PASS: TestBadReference (0.00s)
+PASS
+ok  	github.com/10wvw01/business/plugin	0.005s
+?   	github.com/10wvw01/business/scripts/v21docker	[no test files]
+=== RUN   TestBuiltPlugin
+--- PASS: TestBuiltPlugin (1.00s)
+PASS
+ok  	github.com/10wvw01/business/tests/integration	1.010s

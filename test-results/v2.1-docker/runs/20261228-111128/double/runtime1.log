@@ -1,0 +1,15 @@
+2026/12/28 03:11:58 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node1.sock ID:runtime-node1 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:11:58 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 03:11:58 listen=/run/pheromone/ipc/runtime/runtime-node1.sock mode=0660
+2026/12/28 03:11:58 so=libvoicetask.so sha256=d957834d66e41ecb6f2d04bf4b77f4823fc6cc9e89552a6120f336d497d8547e
+2026/12/28 03:11:58 registered identity={RuntimeIdentity:{SchedulerEpoch:835baaf5-7705-4e1c-bf1a-fb6fc13941d2 ProcessID:362d29e9-f69a-4f25-9f50-6a3034e90456 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/28 03:12:08 start_round=dockerdf3a90718392
+2026/12/28 03:12:08 point=T01 ns=10553558501 session=dockerdf3a90718392-0
+2026/12/28 03:12:08 metric=put ns=12697705 ref=smf-demo/SessionDataA/d8f120bc-c4f0-4769-9141-fd9dfdb2c94e
+2026/12/28 03:12:08 point=T16 ns=10608899460 message=7fcd44ec-de57-43dc-84be-3e431700a99c key=smf-demo/ResultDataB/8e1681cf-52bc-499b-92be-6bf54b05c8b2
+2026/12/28 03:12:08 metric=get ns=7299949 ref=smf-demo/ResultDataB/8e1681cf-52bc-499b-92be-6bf54b05c8b2
+2026/12/28 03:12:08 metric=get ns=6239248 ref=smf-demo/ResultDataB/8e1681cf-52bc-499b-92be-6bf54b05c8b2
+2026/12/28 03:12:08 point=T17 ns=10622544386 session=dockerdf3a90718392-0
+2026/12/28 03:12:08 message=7fcd44ec-de57-43dc-84be-3e431700a99c pid=362d29e9-f69a-4f25-9f50-6a3034e90456 ack=true reason=
+2026/12/28 03:12:08 metric=e2e ns=68981395 session=dockerdf3a90718392-0 ref=yunhe-docker/smf-demo/SessionDataA/d8f120bc-c4f0-4769-9141-fd9dfdb2c94e
+2026/12/28 03:12:08 end_round=dockerdf3a90718392

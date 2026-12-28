@@ -1,0 +1,37 @@
+node1 2026/12/28 03:08:59 point=T02 ns=36976486278 category=task key=smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26
+node1 2026/12/28 03:08:59 point=T03 ns=36976579248 task=efe49af9-e2dd-4969-82ea-3006cc967656 input=smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26 max_hops=2
+node1 2026/12/28 03:08:59 point=T07 ns=36976713844 task=efe49af9-e2dd-4969-82ea-3006cc967656 process=3ef59166-d78a-49c4-85d2-47e0b62ec6d5 score=0.6893939393939394
+node1 2026/12/28 03:08:59 metric=schedule ns=71743 task=efe49af9-e2dd-4969-82ea-3006cc967656 target=3ef59166-d78a-49c4-85d2-47e0b62ec6d5
+node1 2026/12/28 03:08:59 point=T08 ns=36976724283 task=efe49af9-e2dd-4969-82ea-3006cc967656
+node1 2026/12/28 03:08:59 metric=dispatch ns=3764163 task=efe49af9-e2dd-4969-82ea-3006cc967656 state=QUEUED err=<nil>
+node1 2026/12/28 03:08:59 local=ACCEPTED task=efe49af9-e2dd-4969-82ea-3006cc967656 path=[node1]
+node1 2026/12/28 03:08:59 point=T02 ns=36994233593 category=actor key=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53
+node1 2026/12/28 03:08:59 point=T15 ns=36994331954 message=fc848bec-ea78-4855-bd1c-4d0f76b82915 output=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53
+node1 2026/12/28 03:08:59 released=efe49af9-e2dd-4969-82ea-3006cc967656 process=3ef59166-d78a-49c4-85d2-47e0b62ec6d5 state=SUCCEEDED
+node1 2026/12/28 03:08:59 point=T18 ns=36998668377 task=efe49af9-e2dd-4969-82ea-3006cc967656 state=SUCCEEDED code= executor=node1 attempt=
+node1 2026/12/28 03:08:59 callback=fc848bec-ea78-4855-bd1c-4d0f76b82915 output=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53 source={Node:{NodeID:node1 Epoch:b1556f35-95d7-4641-aacb-e3039906d140} RuntimeID:runtime-node1 ProcessID:3ef59166-d78a-49c4-85d2-47e0b62ec6d5} result=<nil>
+pool1 2026/12/28 03:08:59 metric=minio_put ns=8233563 key=smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26 request=a63eaaad-7744-4a9a-b622-92122ca51884 ok=true
+pool1 2026/12/28 03:08:59 committed=true notified=true request=a63eaaad-7744-4a9a-b622-92122ca51884 bucket=yunhe-docker key=smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26 type=SessionDataA source={Node:{NodeID:node1 Epoch:b1556f35-95d7-4641-aacb-e3039906d140} RuntimeID:runtime-node1 ProcessID:3ef59166-d78a-49c4-85d2-47e0b62ec6d5}
+pool1 2026/12/28 03:08:59 metric=minio_get ns=4418995 key=smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26
+pool1 2026/12/28 03:08:59 metric=minio_put ns=6379283 key=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53 request=3871053e-9966-41c2-bf87-7ac9099bfad2 ok=true
+pool1 2026/12/28 03:08:59 committed=true notified=true request=3871053e-9966-41c2-bf87-7ac9099bfad2 bucket=yunhe-docker key=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53 type=ResultDataB source={Node:{NodeID:node1 Epoch:b1556f35-95d7-4641-aacb-e3039906d140} RuntimeID:runtime-node1 ProcessID:3ef59166-d78a-49c4-85d2-47e0b62ec6d5}
+pool1 2026/12/28 03:08:59 metric=minio_get ns=4913936 key=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53
+pool1 2026/12/28 03:08:59 metric=minio_get ns=4520845 key=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53
+runtime1 2026/12/28 03:08:59 point=T01 ns=13775238425 session=docker6f53fff782c9-0
+runtime1 2026/12/28 03:08:59 metric=put ns=12591946 ref=smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26
+runtime1 2026/12/28 03:08:59 point=T09 ns=13790129964 task=efe49af9-e2dd-4969-82ea-3006cc967656 target=3ef59166-d78a-49c4-85d2-47e0b62ec6d5
+runtime1 2026/12/28 03:08:59 metric=load ns=17758 cold=false task=efe49af9-e2dd-4969-82ea-3006cc967656 source=3ef59166-d78a-49c4-85d2-47e0b62ec6d5 target=3ef59166-d78a-49c4-85d2-47e0b62ec6d5
+runtime1 2026/12/28 03:08:59 point=T10 ns=13790197646 input=smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26
+runtime1 2026/12/28 03:08:59 metric=get ns=6118692 ref=smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26
+runtime1 2026/12/28 03:08:59 point=T11 ns=13796366342 session=docker6f53fff782c9-0 input=smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26
+runtime1 2026/12/28 03:08:59 point=T12 ns=13796369522 session=docker6f53fff782c9-0
+runtime1 2026/12/28 03:08:59 point=T16 ns=13805660867 message=fc848bec-ea78-4855-bd1c-4d0f76b82915 key=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53
+runtime1 2026/12/28 03:08:59 metric=put ns=9779275 ref=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53
+runtime1 2026/12/28 03:08:59 point=T13 ns=13806164985 session=docker6f53fff782c9-0 bucket=yunhe-docker output=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53
+runtime1 2026/12/28 03:08:59 point=T14 ns=13806170545 task=efe49af9-e2dd-4969-82ea-3006cc967656
+runtime1 2026/12/28 03:08:59 metric=execution ns=16049779 task=efe49af9-e2dd-4969-82ea-3006cc967656
+runtime1 2026/12/28 03:08:59 metric=get ns=6143979 ref=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53
+runtime1 2026/12/28 03:08:59 metric=get ns=4878129 ref=smf-demo/ResultDataB/4afd5c38-a9d9-441a-92f2-5a8c508f3d53
+runtime1 2026/12/28 03:08:59 point=T17 ns=13817114290 session=docker6f53fff782c9-0
+runtime1 2026/12/28 03:08:59 message=fc848bec-ea78-4855-bd1c-4d0f76b82915 pid=3ef59166-d78a-49c4-85d2-47e0b62ec6d5 ack=true reason=
+runtime1 2026/12/28 03:08:59 metric=e2e ns=41871185 session=docker6f53fff782c9-0 ref=yunhe-docker/smf-demo/SessionDataA/e70132b2-c940-4576-a708-783ca1480c26

@@ -1,0 +1,2 @@
+bucket=yunhe-docker key=smf-demo/SessionDataA/1b600138-15a4-4853-9074-3bfb09d9016d type=SessionDataA session=docker5c429daac403-0 bytes=61 request=b5b7787a-2233-4cfd-bf00-13548dbb6da7 content_match=true
+bucket=yunhe-docker key=smf-demo/ResultDataB/2d5a0aa1-a41d-4b85-a0f1-6a279c2916e9 type=ResultDataB session=docker5c429daac403-0 bytes=60 request=7704a617-3c3b-4810-9bf7-a8281ec91cc5 content_match=true

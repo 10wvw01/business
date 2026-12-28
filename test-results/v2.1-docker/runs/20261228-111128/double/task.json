@@ -1,0 +1,19 @@
+{
+  "session": "dockerdf3a90718392-0",
+  "task": "45be4848-5ddf-4293-862f-f4479f97d978",
+  "message": "7fcd44ec-de57-43dc-84be-3e431700a99c",
+  "path": [
+    "node1",
+    "node2"
+  ],
+  "attempts": [
+    "c38554fb-482b-4069-b479-7f168f4c8fd2"
+  ],
+  "executor": "runtime2",
+  "process": "4c05fa4b-377a-4d8f-89ea-bde4d2d4f617",
+  "origin": "362d29e9-f69a-4f25-9f50-6a3034e90456",
+  "input": "smf-demo/SessionDataA/d8f120bc-c4f0-4769-9141-fd9dfdb2c94e",
+  "output": "smf-demo/ResultDataB/8e1681cf-52bc-499b-92be-6bf54b05c8b2",
+  "e2e_ns": 68981395,
+  "state": "SUCCEEDED"
+}

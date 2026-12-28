@@ -1,0 +1,56 @@
+{
+  "node1": {
+    "process": "9dd93ea5-e050-4f89-a9e0-f7da3505d883",
+    "cpu_m": 400,
+    "memory": 536870912,
+    "stats": [
+      "7061504",
+      "usage_usec",
+      "1078938",
+      "user_usec",
+      "735020",
+      "system_usec",
+      "343918",
+      "core_sched.force_idle_usec",
+      "0",
+      "nr_periods",
+      "444",
+      "nr_throttled",
+      "0",
+      "throttled_usec",
+      "0",
+      "nr_bursts",
+      "0",
+      "burst_usec",
+      "0"
+    ],
+    "sample": "2026/12/28 03:13:11 sample=400 id={SchedulerEpoch:835baaf5-7705-4e1c-bf1a-fb6fc13941d2 ProcessID:9dd93ea5-e050-4f89-a9e0-f7da3505d883 RuntimeID:runtime-node1} groups=[{GroupID:503580 ParentGroupID: Limit:{CPU:400 Memory:536870912 Queue:0} Used:{CPU:9 Memory:7163904 Queue:0}}] slots=32"
+  },
+  "node3": {
+    "process": "3a137958-4cc7-42d8-bc4f-023283d59527",
+    "cpu_m": 1000,
+    "memory": 671088640,
+    "stats": [
+      "7127040",
+      "usage_usec",
+      "1332450",
+      "user_usec",
+      "918116",
+      "system_usec",
+      "414334",
+      "core_sched.force_idle_usec",
+      "0",
+      "nr_periods",
+      "581",
+      "nr_throttled",
+      "0",
+      "throttled_usec",
+      "0",
+      "nr_bursts",
+      "0",
+      "burst_usec",
+      "0"
+    ],
+    "sample": "2026/12/28 03:13:07 sample=500 id={SchedulerEpoch:c024ee0a-e73c-40fe-8895-93f43bebaeab ProcessID:3a137958-4cc7-42d8-bc4f-023283d59527 RuntimeID:runtime-node3} groups=[{GroupID:503501 ParentGroupID: Limit:{CPU:1000 Memory:671088640 Queue:0} Used:{CPU:8 Memory:7487488 Queue:0}}] slots=32"
+  }
+}

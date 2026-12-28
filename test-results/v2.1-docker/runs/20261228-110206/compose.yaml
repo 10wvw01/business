@@ -1,0 +1,148 @@
+x-component: &component
+  image: yunhe-docker:0b3b1b1
+  pull_policy: never
+  networks: [cluster]
+  cgroup: private
+  healthcheck:
+    test: ["CMD", "/bin/busybox", "test", "-f", "/tmp/ready"]
+    interval: 2s
+    timeout: 2s
+    retries: 20
+  stop_grace_period: 12s
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  minio:
+    image: yunhe-minio:0d7408f
+    pull_policy: never
+    networks: [cluster]
+    command: ["server", "/data", "--address", ":9000", "--console-address", ":9001"]
+    env_file: [../../build/v21docker/minio.env]
+    volumes: [objects:/data]
+    healthcheck:
+      test: ["CMD", "/bin/busybox", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:9000/minio/health/live"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+
+  pool1:
+    <<: *component
+    entrypoint: ["/bin/busybox", "sh", "-ec", "/bin/busybox mkdir -p /run/pheromone/ipc/runtime && exec /opt/pheromone/data-pool"]
+    depends_on:
+      minio: {condition: service_healthy}
+    env_file: [../../build/v21docker/pool.env]
+    environment:
+      DATA_POOL_CONFIG_PATH: /etc/pool.json
+    volumes:
+      - ipc1:/run/pheromone/ipc
+      - ../../build/v21docker/app.json:/opt/pheromone/config/app.json:ro
+      - ../../build/v21docker/pool1.json:/etc/pool.json:ro
+  node1:
+    <<: *component
+    entrypoint: ["/opt/pheromone/node-scheduler"]
+    depends_on:
+      pool1: {condition: service_healthy}
+    environment:
+      CLUSTER_CONFIG_PATH: /etc/cluster.json
+    volumes:
+      - ipc1:/run/pheromone/ipc
+      - ../../build/v21docker/app.json:/opt/pheromone/config/app.json:ro
+      - ../../build/v21docker/node1.json:/etc/cluster.json:ro
+  runtime1:
+    <<: *component
+    entrypoint: ["/opt/pheromone/business-runtime"]
+    depends_on:
+      node1: {condition: service_healthy}
+    environment:
+      RUNTIME_ID: runtime-node1
+      QUEUE_BARRIER: "0"
+    cpus: "${CPU1}"
+    mem_limit: "${MEM1}m"
+    volumes:
+      - ipc1:/run/pheromone/ipc
+      - ../../build/v21docker/so:/opt/pheromone/so:ro
+
+  pool2:
+    <<: *component
+    entrypoint: ["/bin/busybox", "sh", "-ec", "/bin/busybox mkdir -p /run/pheromone/ipc/runtime && exec /opt/pheromone/data-pool"]
+    depends_on:
+      minio: {condition: service_healthy}
+    env_file: [../../build/v21docker/pool.env]
+    environment:
+      DATA_POOL_CONFIG_PATH: /etc/pool.json
+    volumes:
+      - ipc2:/run/pheromone/ipc
+      - ../../build/v21docker/app.json:/opt/pheromone/config/app.json:ro
+      - ../../build/v21docker/pool2.json:/etc/pool.json:ro
+  node2:
+    <<: *component
+    entrypoint: ["/opt/pheromone/node-scheduler"]
+    depends_on:
+      pool2: {condition: service_healthy}
+    environment:
+      CLUSTER_CONFIG_PATH: /etc/cluster.json
+    volumes:
+      - ipc2:/run/pheromone/ipc
+      - ../../build/v21docker/app.json:/opt/pheromone/config/app.json:ro
+      - ../../build/v21docker/node2.json:/etc/cluster.json:ro
+  runtime2:
+    <<: *component
+    entrypoint: ["/opt/pheromone/${NODE2_BIN:-business-runtime}"]
+    depends_on:
+      node2: {condition: service_healthy}
+    environment:
+      RUNTIME_ID: runtime-node2
+      QUEUE_BARRIER: "${BARRIER:-0}"
+    cpus: "${CPU2}"
+    mem_limit: "${MEM2}m"
+    volumes:
+      - ipc2:/run/pheromone/ipc
+      - ../../build/v21docker/so:/opt/pheromone/so:ro
+
+  pool3:
+    <<: *component
+    entrypoint: ["/bin/busybox", "sh", "-ec", "/bin/busybox mkdir -p /run/pheromone/ipc/runtime && exec /opt/pheromone/data-pool"]
+    depends_on:
+      minio: {condition: service_healthy}
+    env_file: [../../build/v21docker/pool.env]
+    environment:
+      DATA_POOL_CONFIG_PATH: /etc/pool.json
+    volumes:
+      - ipc3:/run/pheromone/ipc
+      - ../../build/v21docker/app.json:/opt/pheromone/config/app.json:ro
+      - ../../build/v21docker/pool3.json:/etc/pool.json:ro
+  node3:
+    <<: *component
+    entrypoint: ["/opt/pheromone/node-scheduler"]
+    depends_on:
+      pool3: {condition: service_healthy}
+    environment:
+      CLUSTER_CONFIG_PATH: /etc/cluster.json
+    volumes:
+      - ipc3:/run/pheromone/ipc
+      - ../../build/v21docker/app.json:/opt/pheromone/config/app.json:ro
+      - ../../build/v21docker/node3.json:/etc/cluster.json:ro
+  runtime3:
+    <<: *component
+    entrypoint: ["/opt/pheromone/business-runtime"]
+    depends_on:
+      node3: {condition: service_healthy}
+    environment:
+      RUNTIME_ID: runtime-node3
+      QUEUE_BARRIER: "0"
+    cpus: "${CPU3}"
+    mem_limit: "${MEM3}m"
+    volumes:
+      - ipc3:/run/pheromone/ipc
+      - ../../build/v21docker/so:/opt/pheromone/so:ro
+
+networks:
+  cluster:
+    driver: bridge
+    internal: true
+volumes:
+  ipc1:
+  ipc2:
+  ipc3:
+  objects:

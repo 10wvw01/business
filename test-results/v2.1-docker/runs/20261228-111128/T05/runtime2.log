@@ -1,0 +1,15 @@
+2026/12/28 03:12:02 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node2.sock ID:runtime-node2 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:12:02 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 03:12:02 listen=/run/pheromone/ipc/runtime/runtime-node2.sock mode=0660
+2026/12/28 03:12:02 so=libvoicetask.so sha256=d957834d66e41ecb6f2d04bf4b77f4823fc6cc9e89552a6120f336d497d8547e
+2026/12/28 03:12:02 registered identity={RuntimeIdentity:{SchedulerEpoch:9aa3bec7-de1a-4e9a-96d7-4928703171a4 ProcessID:4c05fa4b-377a-4d8f-89ea-bde4d2d4f617 RuntimeID:runtime-node2} Interval:100000000}
+2026/12/28 03:12:08 point=T09 ns=6198078639 task=45be4848-5ddf-4293-862f-f4479f97d978 target=4c05fa4b-377a-4d8f-89ea-bde4d2d4f617
+2026/12/28 03:12:08 metric=load ns=55383 cold=false task=45be4848-5ddf-4293-862f-f4479f97d978 source=362d29e9-f69a-4f25-9f50-6a3034e90456 target=4c05fa4b-377a-4d8f-89ea-bde4d2d4f617
+2026/12/28 03:12:08 point=T10 ns=6198175638 input=smf-demo/SessionDataA/d8f120bc-c4f0-4769-9141-fd9dfdb2c94e
+2026/12/28 03:12:08 metric=get ns=10226467 ref=smf-demo/SessionDataA/d8f120bc-c4f0-4769-9141-fd9dfdb2c94e
+2026/12/28 03:12:08 point=T11 ns=6208665410 session=dockerdf3a90718392-0 input=smf-demo/SessionDataA/d8f120bc-c4f0-4769-9141-fd9dfdb2c94e
+2026/12/28 03:12:08 point=T12 ns=6208669070 session=dockerdf3a90718392-0
+2026/12/28 03:12:08 metric=put ns=15393006 ref=smf-demo/ResultDataB/8e1681cf-52bc-499b-92be-6bf54b05c8b2
+2026/12/28 03:12:08 point=T13 ns=6224675874 session=dockerdf3a90718392-0 bucket=yunhe-docker output=smf-demo/ResultDataB/8e1681cf-52bc-499b-92be-6bf54b05c8b2
+2026/12/28 03:12:08 point=T14 ns=6224850676 task=45be4848-5ddf-4293-862f-f4479f97d978
+2026/12/28 03:12:08 metric=execution ns=27045028 task=45be4848-5ddf-4293-862f-f4479f97d978

@@ -1,0 +1,72 @@
+// Read complete V2.0 envelopes contained in individual captured packets.
+// Compile in the temporary scheduler tree to reuse its generated Protobuf types.
+package main
+
+import (
+	"bytes"
+	"encoding/json"
+	p "github.com/10wvw01/node-scheduler/internal/actor/pb"
+	"google.golang.org/protobuf/encoding/protowire"
+	"google.golang.org/protobuf/proto"
+	"io"
+	"os"
+)
+
+func main() {
+	data, err := io.ReadAll(os.Stdin)
+	if err != nil {
+		panic(err)
+	}
+	marker := []byte("\x0a\x032.0\x12\x24")
+	enc := json.NewEncoder(os.Stdout)
+	for {
+		i := bytes.Index(data, marker)
+		if i < 0 {
+			return
+		}
+		b := data[i:]
+		data = b[len(marker):]
+		size := 0
+		for field := 1; field <= 7; field++ {
+			num, kind, n := protowire.ConsumeField(b[size:])
+			if n < 0 || int(num) != field || kind != protowire.BytesType {
+				size = 0
+				break
+			}
+			size += n
+		}
+		var env p.Envelope
+		if size == 0 || proto.Unmarshal(b[:size], &env) != nil || env.Sender == nil {
+			continue
+		}
+		var body proto.Message
+		switch env.Kind {
+		case "Task.Handoff":
+			body = &p.RemoteTask{}
+		case "HandoffAck":
+			body = &p.HandoffAck{}
+		case "Task.Accepted", "Task.Completed":
+			body = &p.TaskStatus{}
+		case "StatusAck":
+			body = &p.StatusAck{}
+		case "Task.Resolve":
+			body = &p.Resolve{}
+		case "ResolveReply":
+			body = &p.ResolveReply{}
+		case "Task.Callback":
+			body = &p.Callback{}
+		case "MessageAck":
+			body = &p.MessageAck{}
+		case "Resource.Report":
+			body = &p.ResourceReport{}
+		default:
+			continue
+		}
+		if proto.Unmarshal(env.Payload, body) != nil {
+			continue
+		}
+		if err := enc.Encode(map[string]any{"kind": env.Kind, "from": env.Sender, "to": env.TargetId, "epoch": env.TargetEpoch, "request": env.RequestId, "body": body}); err != nil {
+			panic(err)
+		}
+	}
+}

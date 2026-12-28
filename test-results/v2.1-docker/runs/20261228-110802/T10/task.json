@@ -1,0 +1,19 @@
+{
+  "session": "dockerc885d547c06d-0",
+  "task": "910fe147-1232-4f8b-9f51-6bb6aca69c80",
+  "message": "d8252641-4b15-4471-8345-e1b622706114",
+  "path": [
+    "node1",
+    "node2"
+  ],
+  "attempts": [
+    "b28b1019-d15a-479a-8fc1-3063c632abfa"
+  ],
+  "executor": "runtime2",
+  "process": "8ef80dbc-b297-4062-8057-96f542b4eeb4",
+  "origin": "596354f7-5f4b-4c95-9d99-f6c4cd13c1a5",
+  "input": "smf-demo/SessionDataA/d6861a36-2898-43a7-b5e5-e5d398a71515",
+  "output": "smf-demo/ResultDataB/f88da5b1-4888-48c5-9a68-e66a14244713",
+  "e2e_ns": 45378584,
+  "state": "SUCCEEDED"
+}

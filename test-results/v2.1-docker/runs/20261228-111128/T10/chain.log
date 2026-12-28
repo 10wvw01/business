@@ -1,0 +1,42 @@
+node1 2026/12/28 03:13:32 point=T02 ns=103721824053 category=task key=smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a
+node1 2026/12/28 03:13:32 point=T03 ns=103721902585 task=7a598427-ff0a-49a2-9b04-296b02df4154 input=smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a max_hops=2
+node1 2026/12/28 03:13:32 local=EXHAUSTED task=7a598427-ff0a-49a2-9b04-296b02df4154 path=[node1]
+node1 2026/12/28 03:13:32 point=T04 ns=103722025121 task=7a598427-ff0a-49a2-9b04-296b02df4154 attempt=adf03341-fa56-4b58-bca4-53e1742c560c node=node2 score=0.8267543859649122
+node1 2026/12/28 03:13:32 point=T05 ns=103722030351 task=7a598427-ff0a-49a2-9b04-296b02df4154 attempt=adf03341-fa56-4b58-bca4-53e1742c560c node=node2
+node1 2026/12/28 03:13:32 point=T06 ns=103722874095 task=7a598427-ff0a-49a2-9b04-296b02df4154 attempt=adf03341-fa56-4b58-bca4-53e1742c560c node=node2
+node1 2026/12/28 03:13:32 point=T15 ns=103732082298 message=711ebaf0-d76e-47ce-98af-36ad0b174020 output=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a
+node1 2026/12/28 03:13:32 point=T18 ns=103734972161 task=7a598427-ff0a-49a2-9b04-296b02df4154 state=SUCCEEDED code= executor=node2 attempt=adf03341-fa56-4b58-bca4-53e1742c560c
+node2 2026/12/28 03:13:32 taken=7a598427-ff0a-49a2-9b04-296b02df4154 attempt=adf03341-fa56-4b58-bca4-53e1742c560c path=[node1 node2]
+node2 2026/12/28 03:13:32 point=T07 ns=9756234702 task=7a598427-ff0a-49a2-9b04-296b02df4154 process=a961cae2-56a1-408a-97f0-05257ed62f6f score=0.8267543859649122
+node2 2026/12/28 03:13:32 metric=schedule ns=50336 task=7a598427-ff0a-49a2-9b04-296b02df4154 target=a961cae2-56a1-408a-97f0-05257ed62f6f
+node2 2026/12/28 03:13:32 point=T08 ns=9756251700 task=7a598427-ff0a-49a2-9b04-296b02df4154
+node2 2026/12/28 03:13:32 metric=dispatch ns=1080548 task=7a598427-ff0a-49a2-9b04-296b02df4154 state=QUEUED err=<nil>
+node2 2026/12/28 03:13:32 local=ACCEPTED task=7a598427-ff0a-49a2-9b04-296b02df4154 path=[node1 node2]
+node2 2026/12/28 03:13:32 point=T02 ns=9765122838 category=actor key=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a
+node2 2026/12/28 03:13:32 released=7a598427-ff0a-49a2-9b04-296b02df4154 process=a961cae2-56a1-408a-97f0-05257ed62f6f state=SUCCEEDED
+node2 2026/12/28 03:13:32 callback=711ebaf0-d76e-47ce-98af-36ad0b174020 output=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a source={Node:{NodeID:node1 Epoch:835baaf5-7705-4e1c-bf1a-fb6fc13941d2} RuntimeID:runtime-node1 ProcessID:9dd93ea5-e050-4f89-a9e0-f7da3505d883} result=<nil>
+pool1 2026/12/28 03:13:32 metric=minio_put ns=3604210 key=smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a request=c4ca671c-21de-4ee5-85c5-b76dbc8693f5 ok=true
+pool1 2026/12/28 03:13:32 committed=true notified=true request=c4ca671c-21de-4ee5-85c5-b76dbc8693f5 bucket=yunhe-docker key=smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a type=SessionDataA source={Node:{NodeID:node1 Epoch:835baaf5-7705-4e1c-bf1a-fb6fc13941d2} RuntimeID:runtime-node1 ProcessID:9dd93ea5-e050-4f89-a9e0-f7da3505d883}
+pool1 2026/12/28 03:13:32 metric=minio_get ns=1765338 key=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a
+pool1 2026/12/28 03:13:32 metric=minio_get ns=1276260 key=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a
+pool2 2026/12/28 03:13:32 metric=minio_get ns=2405633 key=smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a
+pool2 2026/12/28 03:13:32 metric=minio_put ns=3515829 key=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a request=8b826cbf-377d-4ce0-ba6d-00810ededb50 ok=true
+pool2 2026/12/28 03:13:32 committed=true notified=true request=8b826cbf-377d-4ce0-ba6d-00810ededb50 bucket=yunhe-docker key=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a type=ResultDataB source={Node:{NodeID:node1 Epoch:835baaf5-7705-4e1c-bf1a-fb6fc13941d2} RuntimeID:runtime-node1 ProcessID:9dd93ea5-e050-4f89-a9e0-f7da3505d883}
+runtime1 2026/12/28 03:13:32 point=T01 ns=61295746301 session=docker36db1845434e-0
+runtime1 2026/12/28 03:13:32 metric=put ns=5360508 ref=smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a
+runtime1 2026/12/28 03:13:32 point=T16 ns=61310580455 message=711ebaf0-d76e-47ce-98af-36ad0b174020 key=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a
+runtime1 2026/12/28 03:13:32 metric=get ns=2260927 ref=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a
+runtime1 2026/12/28 03:13:32 metric=get ns=1971498 ref=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a
+runtime1 2026/12/28 03:13:32 point=T17 ns=61314976082 session=docker36db1845434e-0
+runtime1 2026/12/28 03:13:32 message=711ebaf0-d76e-47ce-98af-36ad0b174020 pid=9dd93ea5-e050-4f89-a9e0-f7da3505d883 ack=true reason=
+runtime1 2026/12/28 03:13:32 metric=e2e ns=19225222 session=docker36db1845434e-0 ref=yunhe-docker/smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a
+runtime2 2026/12/28 03:13:32 point=T09 ns=7063620742 task=7a598427-ff0a-49a2-9b04-296b02df4154 target=a961cae2-56a1-408a-97f0-05257ed62f6f
+runtime2 2026/12/28 03:13:32 metric=load ns=13139 cold=false task=7a598427-ff0a-49a2-9b04-296b02df4154 source=9dd93ea5-e050-4f89-a9e0-f7da3505d883 target=a961cae2-56a1-408a-97f0-05257ed62f6f
+runtime2 2026/12/28 03:13:32 point=T10 ns=7063770867 input=smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a
+runtime2 2026/12/28 03:13:32 metric=get ns=3892160 ref=smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a
+runtime2 2026/12/28 03:13:32 point=T11 ns=7067713422 session=docker36db1845434e-0 input=smf-demo/SessionDataA/d6ad9bc7-4e85-4961-8ee7-edc4077cf03a
+runtime2 2026/12/28 03:13:32 point=T12 ns=7067721370 session=docker36db1845434e-0
+runtime2 2026/12/28 03:13:32 metric=put ns=4745593 ref=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a
+runtime2 2026/12/28 03:13:32 point=T13 ns=7072489441 session=docker36db1845434e-0 bucket=yunhe-docker output=smf-demo/ResultDataB/e81224b5-f359-4c01-a630-08c53eaf195a
+runtime2 2026/12/28 03:13:32 point=T14 ns=7072494379 task=7a598427-ff0a-49a2-9b04-296b02df4154
+runtime2 2026/12/28 03:13:32 metric=execution ns=8892016 task=7a598427-ff0a-49a2-9b04-296b02df4154

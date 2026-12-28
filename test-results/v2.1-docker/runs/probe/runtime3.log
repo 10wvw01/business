@@ -1,0 +1,15 @@
+2026/12/28 03:05:07 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node3.sock ID:runtime-node3 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:05:07 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 03:05:07 listen=/run/pheromone/ipc/runtime/runtime-node3.sock mode=0660
+2026/12/28 03:05:07 so=libvoicetask.so sha256=ebf0198f4bc2e43e0e64014b9f89559ba1a6f16a90fed240907ea8d55881e88a
+2026/12/28 03:05:07 registered identity={RuntimeIdentity:{SchedulerEpoch:9f94941c-b081-4a05-aa9d-e9c253abb99a ProcessID:2fbf8b21-390a-4496-be2d-751e2f6971db RuntimeID:runtime-node3} Interval:100000000}
+2026/12/28 03:05:53 point=T09 ns=45795773561 task=277f5d82-fdc7-446e-968f-7d92dd64d070 target=2fbf8b21-390a-4496-be2d-751e2f6971db
+2026/12/28 03:05:53 metric=load ns=20208 cold=false task=277f5d82-fdc7-446e-968f-7d92dd64d070 source=5fb18329-77ae-48ed-80de-80bb96f558a3 target=2fbf8b21-390a-4496-be2d-751e2f6971db
+2026/12/28 03:05:53 point=T10 ns=45795845303 input=smf-demo/SessionDataA/0d92a056-74f4-4495-b296-ca22f5a20f8c
+2026/12/28 03:05:53 metric=get ns=4167271 ref=smf-demo/SessionDataA/0d92a056-74f4-4495-b296-ca22f5a20f8c
+2026/12/28 03:05:53 point=T11 ns=45800061980 session=probe-0 input=smf-demo/SessionDataA/0d92a056-74f4-4495-b296-ca22f5a20f8c
+2026/12/28 03:05:53 point=T12 ns=45800065249 session=probe-0
+2026/12/28 03:05:53 metric=put ns=5253140 ref=smf-demo/ResultDataB/cc3b6de0-f0e3-49ca-8901-a719dc741a35
+2026/12/28 03:05:53 point=T13 ns=45805337398 session=probe-0 bucket=yunhe-docker output=smf-demo/ResultDataB/cc3b6de0-f0e3-49ca-8901-a719dc741a35
+2026/12/28 03:05:53 point=T14 ns=45805341307 task=277f5d82-fdc7-446e-968f-7d92dd64d070
+2026/12/28 03:05:53 metric=execution ns=9583925 task=277f5d82-fdc7-446e-968f-7d92dd64d070

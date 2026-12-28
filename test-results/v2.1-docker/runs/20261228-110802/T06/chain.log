@@ -1,0 +1,42 @@
+node1 2026/12/28 03:09:09 point=T02 ns=47467841433 category=task key=smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5
+node1 2026/12/28 03:09:09 point=T03 ns=47467923974 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e input=smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5 max_hops=2
+node1 2026/12/28 03:09:09 local=EXHAUSTED task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e path=[node1]
+node1 2026/12/28 03:09:09 point=T04 ns=47468025634 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e attempt=7d30c334-c5d3-4332-9f87-e9e9cf0779c8 node=node2 score=0.8267543859649122
+node1 2026/12/28 03:09:09 point=T05 ns=47468031414 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e attempt=7d30c334-c5d3-4332-9f87-e9e9cf0779c8 node=node2
+node1 2026/12/28 03:09:09 point=T06 ns=47470542205 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e attempt=7d30c334-c5d3-4332-9f87-e9e9cf0779c8 node=node2
+node1 2026/12/28 03:09:09 point=T15 ns=47485202237 message=ab9bb42a-1892-45c7-8c08-69b169da4afe output=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97
+node1 2026/12/28 03:09:09 point=T18 ns=47490529161 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e state=SUCCEEDED code= executor=node2 attempt=7d30c334-c5d3-4332-9f87-e9e9cf0779c8
+node2 2026/12/28 03:09:09 taken=0171bcc3-5ea4-494d-bf33-83c9560cfb0e attempt=7d30c334-c5d3-4332-9f87-e9e9cf0779c8 path=[node1 node2]
+node2 2026/12/28 03:09:09 point=T07 ns=36564762905 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e process=629f5551-85db-4e38-94b7-4afaac0c031d score=0.8267543859649122
+node2 2026/12/28 03:09:09 metric=schedule ns=52855 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e target=629f5551-85db-4e38-94b7-4afaac0c031d
+node2 2026/12/28 03:09:09 point=T08 ns=36564778584 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e
+node2 2026/12/28 03:09:09 metric=dispatch ns=1629652 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e state=QUEUED err=<nil>
+node2 2026/12/28 03:09:09 local=ACCEPTED task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e path=[node1 node2]
+node2 2026/12/28 03:09:09 point=T02 ns=36579513179 category=actor key=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97
+node2 2026/12/28 03:09:09 released=0171bcc3-5ea4-494d-bf33-83c9560cfb0e process=629f5551-85db-4e38-94b7-4afaac0c031d state=SUCCEEDED
+node2 2026/12/28 03:09:09 callback=ab9bb42a-1892-45c7-8c08-69b169da4afe output=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97 source={Node:{NodeID:node1 Epoch:b1556f35-95d7-4641-aacb-e3039906d140} RuntimeID:runtime-node1 ProcessID:596354f7-5f4b-4c95-9d99-f6c4cd13c1a5} result=<nil>
+pool1 2026/12/28 03:09:09 metric=minio_put ns=7470243 key=smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5 request=b9320e98-b800-4de0-9aac-12644bacc370 ok=true
+pool1 2026/12/28 03:09:09 committed=true notified=true request=b9320e98-b800-4de0-9aac-12644bacc370 bucket=yunhe-docker key=smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5 type=SessionDataA source={Node:{NodeID:node1 Epoch:b1556f35-95d7-4641-aacb-e3039906d140} RuntimeID:runtime-node1 ProcessID:596354f7-5f4b-4c95-9d99-f6c4cd13c1a5}
+pool1 2026/12/28 03:09:09 metric=minio_get ns=5991724 key=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97
+pool1 2026/12/28 03:09:09 metric=minio_get ns=2944008 key=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97
+pool2 2026/12/28 03:09:09 metric=minio_get ns=6564024 key=smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5
+pool2 2026/12/28 03:09:09 metric=minio_put ns=4739083 key=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97 request=0986a800-30c3-4873-9802-e1a62e836be9 ok=true
+pool2 2026/12/28 03:09:09 committed=true notified=true request=0986a800-30c3-4873-9802-e1a62e836be9 bucket=yunhe-docker key=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97 type=ResultDataB source={Node:{NodeID:node1 Epoch:b1556f35-95d7-4641-aacb-e3039906d140} RuntimeID:runtime-node1 ProcessID:596354f7-5f4b-4c95-9d99-f6c4cd13c1a5}
+runtime1 2026/12/28 03:09:09 point=T01 ns=6853424159 session=docker4942571c4216-0
+runtime1 2026/12/28 03:09:09 metric=put ns=9774644 ref=smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5
+runtime1 2026/12/28 03:09:09 point=T16 ns=6880687345 message=ab9bb42a-1892-45c7-8c08-69b169da4afe key=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97
+runtime1 2026/12/28 03:09:09 metric=get ns=10101571 ref=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97
+runtime1 2026/12/28 03:09:09 metric=get ns=4181001 ref=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97
+runtime1 2026/12/28 03:09:09 point=T17 ns=6895474516 session=docker4942571c4216-0
+runtime1 2026/12/28 03:09:09 message=ab9bb42a-1892-45c7-8c08-69b169da4afe pid=596354f7-5f4b-4c95-9d99-f6c4cd13c1a5 ack=true reason=
+runtime1 2026/12/28 03:09:09 metric=e2e ns=42045487 session=docker4942571c4216-0 ref=yunhe-docker/smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5
+runtime2 2026/12/28 03:09:09 point=T09 ns=33882986212 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e target=629f5551-85db-4e38-94b7-4afaac0c031d
+runtime2 2026/12/28 03:09:09 metric=load ns=392569 cold=false task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e source=596354f7-5f4b-4c95-9d99-f6c4cd13c1a5 target=629f5551-85db-4e38-94b7-4afaac0c031d
+runtime2 2026/12/28 03:09:09 point=T10 ns=33883395510 input=smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5
+runtime2 2026/12/28 03:09:09 metric=get ns=7896739 ref=smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5
+runtime2 2026/12/28 03:09:09 point=T11 ns=33891333894 session=docker4942571c4216-0 input=smf-demo/SessionDataA/884dfeb6-bd25-4eca-bd9e-ad019e59fbc5
+runtime2 2026/12/28 03:09:09 point=T12 ns=33891338024 session=docker4942571c4216-0
+runtime2 2026/12/28 03:09:09 metric=put ns=5773147 ref=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97
+runtime2 2026/12/28 03:09:09 point=T13 ns=33897133837 session=docker4942571c4216-0 bucket=yunhe-docker output=smf-demo/ResultDataB/5683816f-a4f2-43e4-969f-4a3972319a97
+runtime2 2026/12/28 03:09:09 point=T14 ns=33897139707 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e
+runtime2 2026/12/28 03:09:09 metric=execution ns=14175802 task=0171bcc3-5ea4-494d-bf33-83c9560cfb0e

@@ -1,0 +1,29 @@
+{
+  "node1": {
+    "process": "20123cfc-74df-4e22-8f0d-9632af3bae6b",
+    "cpu_m": 1200,
+    "memory": 536870912,
+    "stats": [
+      "3629056",
+      "usage_usec",
+      "104413",
+      "user_usec",
+      "73399",
+      "system_usec",
+      "31013",
+      "core_sched.force_idle_usec",
+      "0",
+      "nr_periods",
+      "27",
+      "nr_throttled",
+      "0",
+      "throttled_usec",
+      "0",
+      "nr_bursts",
+      "0",
+      "burst_usec",
+      "0"
+    ],
+    "sample": "2026/12/28 03:08:25 sample=1 id={SchedulerEpoch:b1556f35-95d7-4641-aacb-e3039906d140 ProcessID:20123cfc-74df-4e22-8f0d-9632af3bae6b RuntimeID:runtime-node1} groups=[{GroupID:501368 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:4 Memory:2338816 Queue:0}}] slots=32"
+  }
+}

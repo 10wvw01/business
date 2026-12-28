@@ -1,0 +1,22 @@
+/home/ubuntu/codes/yunhe/business/test-results/v2.1-docker/runs/20261228-110206
+time="2026-12-28T11:02:18+08:00" level=warning msg="The \"CPU1\" variable is not set. Defaulting to a blank string."
+error while interpolating services.runtime1.cpus: failed to cast to expected type: strconv.ParseFloat: parsing "": invalid syntax
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "/home/ubuntu/codes/yunhe/business/scripts/v21docker/lab.py", line 72, in setup
+    compose('up','-d','--wait','minio')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/codes/yunhe/business/scripts/v21docker/lab.py", line 17, in compose
+    return run(dc+list(args))
+  File "/home/ubuntu/codes/yunhe/business/scripts/v21docker/lab.py", line 15, in run
+    return sp.check_output(args,text=True,env=env,**kw).strip()
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linuxbrew/.linuxbrew/Cellar/python@3.15/3.15.2/lib/python3.15/subprocess.py", line 587, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/home/linuxbrew/.linuxbrew/Cellar/python@3.15/3.15.2/lib/python3.15/subprocess.py", line 692, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command ['sudo', '-n', 'docker', 'compose', '--project-name', 'yunhe-v21-docker', '-f', '/home/ubuntu/codes/yunhe/business/scripts/v21docker/compose.yaml', 'up', '-d', '--wait', 'minio'] returned non-zero exit status 1.

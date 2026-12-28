@@ -1,0 +1,10 @@
+T06 resource totals match cgroups on all six links, correct epochs and MessageAck OK
+T07 resource totals match cgroups on all six links, correct epochs and MessageAck OK
+T07 ResolveReply matches both attempts 2ec86d5d-da3d-44c9-a0ad-dfb17fba739c 85f75abd-5eba-4c73-87ec-666fb385680a
+single SUCCEEDED node1 d6e5f2fe-08cf-426b-ae8c-97ca1bb78c76 25058223 ns
+double SUCCEEDED node1>node2 45be4848-5ddf-4293-862f-f4479f97d978 68981395 ns
+T05 SUCCEEDED node1 64c704a8-fa29-4142-bbde-89f7d5428ccb 23678215 ns
+T06 SUCCEEDED node1>node2 f2f842c1-659b-463a-a50f-ef26a2d50b56 24981391 ns
+T07 SUCCEEDED node1>node2>node3 fcf423cf-3d14-4243-9db0-a3c704656fa7 37479165 ns
+T09 SUCCEEDED node1>node3 93dcd0fe-3a05-410d-9aa9-42b46ab0529e 19832941 ns
+T10 SUCCEEDED node1>node2 7a598427-ff0a-49a2-9b04-296b02df4154 19225222 ns

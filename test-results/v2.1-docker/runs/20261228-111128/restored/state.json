@@ -1,0 +1,167 @@
+{
+  "runtime1": {
+    "ip": "172.18.0.9",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/503bd86695eb",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:bca72dc996b74f2b8c812def93647daa7a7d4914d39bd4bd64c7f8f490614db5",
+    "id": "d3666b0dd7da68f0f4e51b9f34835699157d1d0ed823c4ded656cdddef2f7e4f",
+    "restarts": 0,
+    "nanoCPUs": 1200000000,
+    "memory": 536870912,
+    "mounts": {
+      "/opt/pheromone/so": "/home/ubuntu/codes/yunhe/business/build/v21docker/so",
+      "/run/pheromone/ipc": "yunhe-v21-docker_ipc1"
+    }
+  },
+  "runtime2": {
+    "ip": "172.18.0.8",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/a38b1bb82583",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:bca72dc996b74f2b8c812def93647daa7a7d4914d39bd4bd64c7f8f490614db5",
+    "id": "c0f252c4bd879d44db1de62b823f9a08a709ffdbfba23cedada9aec3889db581",
+    "restarts": 0,
+    "nanoCPUs": 2000000000,
+    "memory": 939524096,
+    "mounts": {
+      "/run/pheromone/ipc": "yunhe-v21-docker_ipc2",
+      "/opt/pheromone/so": "/home/ubuntu/codes/yunhe/business/build/v21docker/so"
+    }
+  },
+  "runtime3": {
+    "ip": "172.18.0.11",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/66681822b45b",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:bca72dc996b74f2b8c812def93647daa7a7d4914d39bd4bd64c7f8f490614db5",
+    "id": "2b7c72dc3edc37a1c3edcc736373716cc3f3c779d52a2be0881f2ca8c511bd70",
+    "restarts": 0,
+    "nanoCPUs": 1000000000,
+    "memory": 671088640,
+    "mounts": {
+      "/opt/pheromone/so": "/home/ubuntu/codes/yunhe/business/build/v21docker/so",
+      "/run/pheromone/ipc": "yunhe-v21-docker_ipc3"
+    }
+  },
+  "node3": {
+    "ip": "172.18.0.10",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/67456a1840f2",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:bca72dc996b74f2b8c812def93647daa7a7d4914d39bd4bd64c7f8f490614db5",
+    "id": "cb47305e7e527e214a202f76df0e307198d4be3870cfb6a42633f91cc0881337",
+    "restarts": 0,
+    "nanoCPUs": 0,
+    "memory": 0,
+    "mounts": {
+      "/run/pheromone/ipc": "yunhe-v21-docker_ipc3",
+      "/opt/pheromone/config/app.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/app.json",
+      "/etc/cluster.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/node3.json"
+    }
+  },
+  "pool3": {
+    "ip": "172.18.0.6",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/94c1addbaa87",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:bca72dc996b74f2b8c812def93647daa7a7d4914d39bd4bd64c7f8f490614db5",
+    "id": "a15c52a64ab70cba821b90e702d03de0b932dc19d83f0aa6f7506857a3188bb1",
+    "restarts": 0,
+    "nanoCPUs": 0,
+    "memory": 0,
+    "mounts": {
+      "/run/pheromone/ipc": "yunhe-v21-docker_ipc3",
+      "/opt/pheromone/config/app.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/app.json",
+      "/etc/pool.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/pool3.json"
+    }
+  },
+  "node2": {
+    "ip": "172.18.0.7",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/554908b9cb00",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:bca72dc996b74f2b8c812def93647daa7a7d4914d39bd4bd64c7f8f490614db5",
+    "id": "bd5e0c96f35a516b2a42b58746abb38f8fcfacb96bf1c3fbcf898543bff43294",
+    "restarts": 0,
+    "nanoCPUs": 0,
+    "memory": 0,
+    "mounts": {
+      "/opt/pheromone/config/app.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/app.json",
+      "/etc/cluster.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/node2.json",
+      "/run/pheromone/ipc": "yunhe-v21-docker_ipc2"
+    }
+  },
+  "pool2": {
+    "ip": "172.18.0.5",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/0841b78da785",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:bca72dc996b74f2b8c812def93647daa7a7d4914d39bd4bd64c7f8f490614db5",
+    "id": "8d281c2f6e30b23d36cf90874cede6af4f22ec341d087abf8e540e0050fd9323",
+    "restarts": 0,
+    "nanoCPUs": 0,
+    "memory": 0,
+    "mounts": {
+      "/run/pheromone/ipc": "yunhe-v21-docker_ipc2",
+      "/opt/pheromone/config/app.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/app.json",
+      "/etc/pool.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/pool2.json"
+    }
+  },
+  "node1": {
+    "ip": "172.18.0.4",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/e1bf812ce7da",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:bca72dc996b74f2b8c812def93647daa7a7d4914d39bd4bd64c7f8f490614db5",
+    "id": "23c8d45edaadfa74257e1055743142c78e5aa7a205b040ffd131f10bf3c1f986",
+    "restarts": 0,
+    "nanoCPUs": 0,
+    "memory": 0,
+    "mounts": {
+      "/opt/pheromone/config/app.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/app.json",
+      "/etc/cluster.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/node1.json",
+      "/run/pheromone/ipc": "yunhe-v21-docker_ipc1"
+    }
+  },
+  "pool1": {
+    "ip": "172.18.0.3",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/7de1fd157a45",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:bca72dc996b74f2b8c812def93647daa7a7d4914d39bd4bd64c7f8f490614db5",
+    "id": "db9a142c52208616e1020ad483a9300e0d1c4bd943dbe3133961d89a440c1b2a",
+    "restarts": 0,
+    "nanoCPUs": 0,
+    "memory": 0,
+    "mounts": {
+      "/opt/pheromone/config/app.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/app.json",
+      "/etc/pool.json": "/home/ubuntu/codes/yunhe/business/build/v21docker/pool1.json",
+      "/run/pheromone/ipc": "yunhe-v21-docker_ipc1"
+    }
+  },
+  "minio": {
+    "ip": "172.18.0.2",
+    "network": "yunhe-v21-docker_cluster",
+    "namespace": "/var/run/docker/netns/1a8b62868a1a",
+    "status": "running",
+    "health": "healthy",
+    "image": "sha256:14feb1fd06c2b56a45e417e2a8d717f234062a5a8f62b023f47ca9c4f47929c6",
+    "id": "0d6dad51eb2a95641d61b325adec6540c896c66c2cdb2179dc3d5d599480925f",
+    "restarts": 0,
+    "nanoCPUs": 0,
+    "memory": 0,
+    "mounts": {
+      "/data": "yunhe-v21-docker_objects"
+    }
+  }
+}

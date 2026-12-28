@@ -1,0 +1,25 @@
+2026/12/28 03:11:51 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node1.sock ID:runtime-node1 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:11:51 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 03:11:51 listen=/run/pheromone/ipc/runtime/runtime-node1.sock mode=0660
+2026/12/28 03:11:51 so=libvoicetask.so sha256=d957834d66e41ecb6f2d04bf4b77f4823fc6cc9e89552a6120f336d497d8547e
+2026/12/28 03:11:51 registered identity={RuntimeIdentity:{SchedulerEpoch:835baaf5-7705-4e1c-bf1a-fb6fc13941d2 ProcessID:8703b3ee-38c1-448d-8913-1c35fe105a49 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/28 03:11:54 start_round=docker0539312e94c9
+2026/12/28 03:11:54 point=T01 ns=3313045941 session=docker0539312e94c9-0
+2026/12/28 03:11:54 point=T09 ns=3320343540 task=d6e5f2fe-08cf-426b-ae8c-97ca1bb78c76 target=8703b3ee-38c1-448d-8913-1c35fe105a49
+2026/12/28 03:11:54 metric=load ns=18599 cold=false task=d6e5f2fe-08cf-426b-ae8c-97ca1bb78c76 source=8703b3ee-38c1-448d-8913-1c35fe105a49 target=8703b3ee-38c1-448d-8913-1c35fe105a49
+2026/12/28 03:11:54 point=T10 ns=3320400455 input=smf-demo/SessionDataA/9e90cbff-d99b-4d20-b7b0-896be057b6ed
+2026/12/28 03:11:54 metric=put ns=9142069 ref=smf-demo/SessionDataA/9e90cbff-d99b-4d20-b7b0-896be057b6ed
+2026/12/28 03:11:54 metric=get ns=4216826 ref=smf-demo/SessionDataA/9e90cbff-d99b-4d20-b7b0-896be057b6ed
+2026/12/28 03:11:54 point=T11 ns=3324737569 session=docker0539312e94c9-0 input=smf-demo/SessionDataA/9e90cbff-d99b-4d20-b7b0-896be057b6ed
+2026/12/28 03:11:54 point=T12 ns=3324768005 session=docker0539312e94c9-0
+2026/12/28 03:11:54 metric=put ns=7033486 ref=smf-demo/ResultDataB/c71e1272-7b6f-4231-9441-6c705d3d9292
+2026/12/28 03:11:54 point=T13 ns=3331935748 session=docker0539312e94c9-0 bucket=yunhe-docker output=smf-demo/ResultDataB/c71e1272-7b6f-4231-9441-6c705d3d9292
+2026/12/28 03:11:54 point=T14 ns=3332005991 task=d6e5f2fe-08cf-426b-ae8c-97ca1bb78c76
+2026/12/28 03:11:54 metric=execution ns=11682959 task=d6e5f2fe-08cf-426b-ae8c-97ca1bb78c76
+2026/12/28 03:11:54 point=T16 ns=3332295382 message=87628341-0755-4a90-907e-e28f9d252834 key=smf-demo/ResultDataB/c71e1272-7b6f-4231-9441-6c705d3d9292
+2026/12/28 03:11:54 metric=get ns=2990693 ref=smf-demo/ResultDataB/c71e1272-7b6f-4231-9441-6c705d3d9292
+2026/12/28 03:11:54 metric=get ns=2733708 ref=smf-demo/ResultDataB/c71e1272-7b6f-4231-9441-6c705d3d9292
+2026/12/28 03:11:54 point=T17 ns=3338108953 session=docker0539312e94c9-0
+2026/12/28 03:11:54 message=87628341-0755-4a90-907e-e28f9d252834 pid=8703b3ee-38c1-448d-8913-1c35fe105a49 ack=true reason=
+2026/12/28 03:11:54 metric=e2e ns=25058223 session=docker0539312e94c9-0 ref=yunhe-docker/smf-demo/SessionDataA/9e90cbff-d99b-4d20-b7b0-896be057b6ed
+2026/12/28 03:11:54 end_round=docker0539312e94c9

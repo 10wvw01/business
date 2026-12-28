@@ -1,0 +1,13 @@
+2026/12/28 03:11:46 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:11:46 listen=/run/pheromone/ipc/datapool.sock mode=0660
+2026/12/28 03:11:54 metric=minio_put ns=5222054 key=smf-demo/SessionDataA/9e90cbff-d99b-4d20-b7b0-896be057b6ed request=e6b9c931-d5fb-4748-8f6a-342139a3ad9f ok=true
+2026/12/28 03:11:54 committed=true notified=true request=e6b9c931-d5fb-4748-8f6a-342139a3ad9f bucket=yunhe-docker key=smf-demo/SessionDataA/9e90cbff-d99b-4d20-b7b0-896be057b6ed type=SessionDataA source={Node:{NodeID:node1 Epoch:835baaf5-7705-4e1c-bf1a-fb6fc13941d2} RuntimeID:runtime-node1 ProcessID:8703b3ee-38c1-448d-8913-1c35fe105a49}
+2026/12/28 03:11:54 metric=minio_get ns=2538059 key=smf-demo/SessionDataA/9e90cbff-d99b-4d20-b7b0-896be057b6ed
+2026/12/28 03:11:54 metric=minio_put ns=5626890 key=smf-demo/ResultDataB/c71e1272-7b6f-4231-9441-6c705d3d9292 request=a64ad1af-e2c4-4ac8-9dc7-b60cb810130f ok=true
+2026/12/28 03:11:54 committed=true notified=true request=a64ad1af-e2c4-4ac8-9dc7-b60cb810130f bucket=yunhe-docker key=smf-demo/ResultDataB/c71e1272-7b6f-4231-9441-6c705d3d9292 type=ResultDataB source={Node:{NodeID:node1 Epoch:835baaf5-7705-4e1c-bf1a-fb6fc13941d2} RuntimeID:runtime-node1 ProcessID:8703b3ee-38c1-448d-8913-1c35fe105a49}
+2026/12/28 03:11:54 metric=minio_get ns=2134919 key=smf-demo/ResultDataB/c71e1272-7b6f-4231-9441-6c705d3d9292
+2026/12/28 03:11:54 metric=minio_get ns=2272336 key=smf-demo/ResultDataB/c71e1272-7b6f-4231-9441-6c705d3d9292
+2026/12/28 03:12:08 metric=minio_put ns=9198734 key=smf-demo/SessionDataA/d8f120bc-c4f0-4769-9141-fd9dfdb2c94e request=6e35cfac-2580-4931-a99f-0a91d07889f4 ok=true
+2026/12/28 03:12:08 committed=true notified=true request=6e35cfac-2580-4931-a99f-0a91d07889f4 bucket=yunhe-docker key=smf-demo/SessionDataA/d8f120bc-c4f0-4769-9141-fd9dfdb2c94e type=SessionDataA source={Node:{NodeID:node1 Epoch:835baaf5-7705-4e1c-bf1a-fb6fc13941d2} RuntimeID:runtime-node1 ProcessID:362d29e9-f69a-4f25-9f50-6a3034e90456}
+2026/12/28 03:12:08 metric=minio_get ns=5861726 key=smf-demo/ResultDataB/8e1681cf-52bc-499b-92be-6bf54b05c8b2
+2026/12/28 03:12:08 metric=minio_get ns=5637730 key=smf-demo/ResultDataB/8e1681cf-52bc-499b-92be-6bf54b05c8b2

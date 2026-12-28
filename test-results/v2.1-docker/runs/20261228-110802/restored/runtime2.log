@@ -1,0 +1,20 @@
+2026/12/28 03:09:24 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node2.sock ID:runtime-node2 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:09:24 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 03:09:24 listen=/run/pheromone/ipc/runtime/runtime-node2.sock mode=0660
+2026/12/28 03:09:24 so=libvoicetask.so sha256=e6daba2b2810762b3beb00e18f585fb3516e3117b1df1bbaa1d3c8d572ac043c
+2026/12/28 03:09:24 registered identity={RuntimeIdentity:{SchedulerEpoch:cd2effdb-b931-46fe-83de-c60269cb30d5 ProcessID:c7bd6a81-a498-4f53-981a-585c628c86d9 RuntimeID:runtime-node2} Interval:100000000}
+2026/12/28 03:09:53 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node2.sock ID:runtime-node2 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:09:53 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 03:09:53 listen=/run/pheromone/ipc/runtime/runtime-node2.sock mode=0660
+2026/12/28 03:09:53 so=libvoicetask.so sha256=e6daba2b2810762b3beb00e18f585fb3516e3117b1df1bbaa1d3c8d572ac043c
+2026/12/28 03:09:53 registered identity={RuntimeIdentity:{SchedulerEpoch:224340e5-e9d8-4cc3-a170-e96eeb32cfb9 ProcessID:8ef80dbc-b297-4062-8057-96f542b4eeb4 RuntimeID:runtime-node2} Interval:100000000}
+2026/12/28 03:10:00 point=T09 ns=7052620656 task=910fe147-1232-4f8b-9f51-6bb6aca69c80 target=8ef80dbc-b297-4062-8057-96f542b4eeb4
+2026/12/28 03:10:00 metric=load ns=22938 cold=false task=910fe147-1232-4f8b-9f51-6bb6aca69c80 source=596354f7-5f4b-4c95-9d99-f6c4cd13c1a5 target=8ef80dbc-b297-4062-8057-96f542b4eeb4
+2026/12/28 03:10:00 point=T10 ns=7052678911 input=smf-demo/SessionDataA/d6861a36-2898-43a7-b5e5-e5d398a71515
+2026/12/28 03:10:00 metric=get ns=8439073 ref=smf-demo/SessionDataA/d6861a36-2898-43a7-b5e5-e5d398a71515
+2026/12/28 03:10:00 point=T11 ns=7061168457 session=dockerc885d547c06d-0 input=smf-demo/SessionDataA/d6861a36-2898-43a7-b5e5-e5d398a71515
+2026/12/28 03:10:00 point=T12 ns=7061177416 session=dockerc885d547c06d-0
+2026/12/28 03:10:00 metric=put ns=7802128 ref=smf-demo/ResultDataB/f88da5b1-4888-48c5-9a68-e66a14244713
+2026/12/28 03:10:00 point=T13 ns=7068998652 session=dockerc885d547c06d-0 bucket=yunhe-docker output=smf-demo/ResultDataB/f88da5b1-4888-48c5-9a68-e66a14244713
+2026/12/28 03:10:00 point=T14 ns=7069003482 task=910fe147-1232-4f8b-9f51-6bb6aca69c80
+2026/12/28 03:10:00 metric=execution ns=16433240 task=910fe147-1232-4f8b-9f51-6bb6aca69c80

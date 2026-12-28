@@ -1,0 +1,15 @@
+2026/12/28 03:08:49 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node3.sock ID:runtime-node3 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/28 03:08:49 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/28 03:08:49 listen=/run/pheromone/ipc/runtime/runtime-node3.sock mode=0660
+2026/12/28 03:08:49 so=libvoicetask.so sha256=e6daba2b2810762b3beb00e18f585fb3516e3117b1df1bbaa1d3c8d572ac043c
+2026/12/28 03:08:49 registered identity={RuntimeIdentity:{SchedulerEpoch:944b62d7-e047-46d7-aeb7-24515a0d5b09 ProcessID:0c6e0706-50b3-4330-bbc5-0ce51bea5ef8 RuntimeID:runtime-node3} Interval:100000000}
+2026/12/28 03:09:20 point=T09 ns=30271090266 task=f743787b-538c-49f8-843d-8c7e0a2de838 target=0c6e0706-50b3-4330-bbc5-0ce51bea5ef8
+2026/12/28 03:09:20 metric=load ns=207969 cold=false task=f743787b-538c-49f8-843d-8c7e0a2de838 source=596354f7-5f4b-4c95-9d99-f6c4cd13c1a5 target=0c6e0706-50b3-4330-bbc5-0ce51bea5ef8
+2026/12/28 03:09:20 point=T10 ns=30271693584 input=smf-demo/SessionDataA/f2690d19-5e9a-4765-af00-2d59cc071a78
+2026/12/28 03:09:20 metric=get ns=12515413 ref=smf-demo/SessionDataA/f2690d19-5e9a-4765-af00-2d59cc071a78
+2026/12/28 03:09:20 point=T11 ns=30284535074 session=docker480a1ef76315-0 input=smf-demo/SessionDataA/f2690d19-5e9a-4765-af00-2d59cc071a78
+2026/12/28 03:09:20 point=T12 ns=30284545723 session=docker480a1ef76315-0
+2026/12/28 03:09:20 metric=put ns=8205887 ref=smf-demo/ResultDataB/117e42c3-ea8d-40f7-b89f-3d1a862c39de
+2026/12/28 03:09:20 point=T13 ns=30292771477 session=docker480a1ef76315-0 bucket=yunhe-docker output=smf-demo/ResultDataB/117e42c3-ea8d-40f7-b89f-3d1a862c39de
+2026/12/28 03:09:20 point=T14 ns=30292776127 task=f743787b-538c-49f8-843d-8c7e0a2de838
+2026/12/28 03:09:20 metric=execution ns=21700559 task=f743787b-538c-49f8-843d-8c7e0a2de838

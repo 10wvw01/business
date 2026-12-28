@@ -1,0 +1,118 @@
+[
+    {
+        "Name": "yunhe-v21-docker_cluster",
+        "Id": "ad14ac78bf38f9672c3c9175345e6cddf0842b151749c48650feb4fcf47cb603",
+        "Created": "2026-12-28T11:04:56.854733718+08:00",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "IPRange": "",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.config-hash": "ab7e22c6bb03cddd9360607c08e594b5cc96846c12d057fee4723413c7c61d85",
+            "com.docker.compose.network": "cluster",
+            "com.docker.compose.project": "yunhe-v21-docker",
+            "com.docker.compose.version": "2.40.3"
+        },
+        "Containers": {
+            "0d6dad51eb2a95641d61b325adec6540c896c66c2cdb2179dc3d5d599480925f": {
+                "Name": "yunhe-v21-docker-minio-1",
+                "EndpointID": "0a620cbe8d3508e5781313e1a9ff87c9f6bb7c900580cf5aec323f34bb6bcd1f",
+                "MacAddress": "86:31:3b:bd:79:8f",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            },
+            "10d16574aa414b2bc372567f215c76b6d6b30f8a87cf533ee9fc5d790a6fa0dd": {
+                "Name": "yunhe-v21-docker-pool3-1",
+                "EndpointID": "e57ed801505e958e9d96d8e75f6e8890a3a123b3e5feee6bc1aa9b314002c48e",
+                "MacAddress": "f6:26:75:31:c6:ec",
+                "IPv4Address": "172.18.0.4/16",
+                "IPv6Address": ""
+            },
+            "26fb018b57ed584f617077f88d8147c17b3916d83bda631a55e2f52348ca30c9": {
+                "Name": "yunhe-v21-docker-pool2-1",
+                "EndpointID": "daf98050dd64ed81e6ae9f3e1bf631a0ef672c07fcf197a8a1e85b5e7779229b",
+                "MacAddress": "b6:90:51:49:0c:91",
+                "IPv4Address": "172.18.0.3/16",
+                "IPv6Address": ""
+            },
+            "2e74f40f8d9d274383e8603d3f4bd2ea4033df11d915f92dff218f1f6e1de160": {
+                "Name": "yunhe-v21-docker-node1-1",
+                "EndpointID": "dd6dbbdca1bbce252e8dc0ac449cc71e6f3237e6b27f0ae7185bc910e5db28af",
+                "MacAddress": "86:1b:80:fa:ad:cf",
+                "IPv4Address": "172.18.0.8/16",
+                "IPv6Address": ""
+            },
+            "302b3471afe0d6a8159a52153da41494330e9c4d27d01214263fda7b18085977": {
+                "Name": "yunhe-v21-docker-node2-1",
+                "EndpointID": "64960f403e0645287ad0e47e83acc56cf5c1ef63a7be2cbd063c86ac0a51d665",
+                "MacAddress": "d2:d7:d7:4c:b6:7c",
+                "IPv4Address": "172.18.0.6/16",
+                "IPv6Address": ""
+            },
+            "5ddcd10ff879be943a92164124e60c4dcdb3e5a60ecfbcf55d699487981fb324": {
+                "Name": "yunhe-v21-docker-node3-1",
+                "EndpointID": "2f10277a2f5f8f9c04894edea8390f49cdaaa65ed593b99e42ef84d00532c7f1",
+                "MacAddress": "d6:b3:27:80:0b:bd",
+                "IPv4Address": "172.18.0.7/16",
+                "IPv6Address": ""
+            },
+            "66d391b4a3fc4dcd020821364e8e502a6ec26cdd236c9b75da7f3bdb84395fc8": {
+                "Name": "yunhe-v21-docker-runtime2-1",
+                "EndpointID": "85feb5447c7fc14b97eb6415396ea9c4db683236219620ed33e5bc82326368fc",
+                "MacAddress": "fa:4a:d4:69:5e:40",
+                "IPv4Address": "172.18.0.11/16",
+                "IPv6Address": ""
+            },
+            "6c2b00cf0532f241b777b1d6777173244beafc3030940214e7ea716556774e93": {
+                "Name": "yunhe-v21-docker-runtime1-1",
+                "EndpointID": "8043ae49b7847c64f147de80a988da972b65f09116cbef2bde5173cb0eec51e4",
+                "MacAddress": "2a:1c:9b:26:10:22",
+                "IPv4Address": "172.18.0.9/16",
+                "IPv6Address": ""
+            },
+            "b55f2e919b9d0b72b2034af1fffb4f49c28a02a97d68956ede0434d6139ae6cf": {
+                "Name": "yunhe-v21-docker-pool1-1",
+                "EndpointID": "aff0fa20de61591ba7788a72f13afdb7b30bc96048d84a6010bc7559ecab566d",
+                "MacAddress": "3a:65:16:c7:5c:37",
+                "IPv4Address": "172.18.0.5/16",
+                "IPv6Address": ""
+            },
+            "e11e531221c2c8c993810962580b89b590ca886bd9d1be745f9b05e5c690553f": {
+                "Name": "yunhe-v21-docker-runtime3-1",
+                "EndpointID": "ffaf499c6e2ed276cfa9c130f6e3335db3e6f5e49bd56f265bb70d4a0168a57a",
+                "MacAddress": "72:b1:e1:c6:a7:ac",
+                "IPv4Address": "172.18.0.10/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.18.0.0/16": {
+                        "IPsInUse": 13,
+                        "DynamicIPsAvailable": 65523
+                    }
+                }
+            }
+        }
+    }
+]
