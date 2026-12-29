@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"log"
+	"os"
 	"time"
 
 	api "github.com/10wvw01/node-scheduler/pkg/taskapi"
@@ -28,6 +29,10 @@ func (a *Actor) OnMessage(m api.Message) {
 }
 
 func (a *Actor) Completed(m api.Message, at time.Time) {
+	if os.Getenv("KAFKA_EXPERIMENT_TRACE") != "1" {
+		log.Printf("callback_complete refs=%d", len(m.Objs))
+		return
+	}
 	payload, err := json.Marshal(m.Msg)
 	if err != nil { log.Printf("callback encode error=%v", err); return }
 	refs, _ := json.Marshal(m.Objs)

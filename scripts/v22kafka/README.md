@@ -12,3 +12,5 @@ python3 scripts/v22kafka/lab.py down
 
 Kafka 原生为 consumer 主动 Fetch，不是 broker 主动推送。此处由 consumer adapter 向 Actor mailbox 投递。
 单 broker 不提供高可用。MinIO 与 Kafka 写入不原子，Kafka offset 与内存任务 staging 不原子；故障恢复不能宣称 exactly-once。现有 V2.1 Docker 故障验收脚本保留作历史参考，需要针对新语义重新设计，不应直接执行。
+
+实验通过 Kafka key 关联首对象写入日志；仅实验设置 KAFKA_EXPERIMENT_TRACE=1 输出完整回调 JSON。可用 KAFKA_IMAGE / MINIO_IMAGE 覆盖镜像，RUN_RACE=1 启用 race 测试。首次运行会下载新增模块并在本地生成校验和；提交的 go.sum 尚需在可联网 Go 1.24.13 环境执行 go mod tidy 验证。

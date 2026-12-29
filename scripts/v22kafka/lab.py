@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import re
 import secrets
+import shutil
 import subprocess as sp
 import sys
 import tempfile
@@ -45,14 +46,20 @@ def build():
     with tempfile.TemporaryDirectory() as temp:
         sp.run(["go", "work", "init", *map(str, modules)], cwd=temp, env=env, check=True)
         env["GOWORK"] = str(Path(temp) / "go.work")
+        sp.run(["go", "mod", "download"], cwd=BASE, env=env, check=True)
         for path in modules:
             sp.run(["go", "test", "-count=1", "./..."], cwd=path, env=env, check=True)
             sp.run(["go", "vet", "./..."], cwd=path, env=env, check=True)
+            if os.getenv("RUN_RACE") == "1":
+                sp.run(["go", "test", "-race", "-count=1", "./..."], cwd=path, env=env, check=True)
         sp.run(["bash", "scripts/build.sh", "all"], cwd=BASE, env=env, check=True)
         sp.run(["go", "build", "-o", str(WORK / "objects"), "./scripts/v21docker/objects.go"], cwd=BASE, env=env, check=True)
     # Reuse the repository's offline image packer, with the freshly built binaries.
     import runpy
     os.chdir(BASE)
+    so = WORK/"so"
+    so.mkdir(exist_ok=True)
+    shutil.copy2(BASE/"build/libvoicetask.so", so/"libvoicetask.so")
     pack = runpy.run_path("scripts/pack-images.py")["pack"]
     libs = [("/usr/bin/busybox","bin/busybox"),("/lib64/ld-linux-x86-64.so.2","lib64/ld-linux-x86-64.so.2"),("/lib/x86_64-linux-gnu/libc.so.6","lib/x86_64-linux-gnu/libc.so.6")]
     pack("yunhe-v22:kafka", libs+[("build/"+x,"opt/pheromone/"+x) for x in ("business-runtime","data-pool","node-scheduler")], ["/opt/pheromone/node-scheduler"])
@@ -71,7 +78,7 @@ def setup():
     common = {"KAFKA_BROKERS":"kafka:9092"}
     health = {"test":["CMD","/bin/busybox","test","-f","/tmp/ready"],"interval":"2s","timeout":"2s","retries":45}
     cfg = {"services":{
-        "kafka":{"image":"apache/kafka:3.9.1","environment":{
+        "kafka":{"image":os.getenv("KAFKA_IMAGE","apache/kafka:3.9.1"),"environment":{
             "KAFKA_NODE_ID":"1","KAFKA_PROCESS_ROLES":"broker,controller",
             "KAFKA_LISTENERS":"PLAINTEXT://:9092,CONTROLLER://:9093",
             "KAFKA_ADVERTISED_LISTENERS":"PLAINTEXT://kafka:9092",
@@ -87,7 +94,7 @@ def setup():
             "KAFKA_LOG_DIRS":"/tmp/kraft-combined-logs",
             "KAFKA_HEAP_OPTS":"-Xms256m -Xmx512m"
         },"volumes":["kafka-data:/tmp/kraft-combined-logs"]},
-        "minio":{"image":os.getenv("MINIO_IMAGE","minio/minio:RELEASE.2025-04-22T22-12-26Z"),"command":["server","/data"],"environment":keys,"volumes":["objects:/data"],"ports":["127.0.0.1:19000:9000"]}
+        "minio":{"image":os.getenv("MINIO_IMAGE","quay.io/minio/minio:RELEASE.2025-04-22T22-12-26Z"),"command":["server","/data"],"environment":keys,"volumes":["objects:/data"],"ports":["127.0.0.1:19000:9000"]}
     },"volumes":{"objects":{},"kafka-data":{}}}
     for i in range(1,4):
         node=f"node{i}"
@@ -100,7 +107,7 @@ def setup():
         event={**common,"KAFKA_EVENT_TOPIC":f"pool-events-{node}"}
         cfg["services"][f"pool{i}"]={**root,"entrypoint":["/bin/busybox","sh","-ec","/bin/busybox mkdir -p /run/pheromone/ipc/runtime && exec /opt/pheromone/data-pool"],"environment":{**event,"DATA_POOL_CONFIG_PATH":"/etc/pool.json","MINIO_ACCESS_KEY":keys["MINIO_ROOT_USER"],"MINIO_SECRET_KEY":keys["MINIO_ROOT_PASSWORD"]},"volumes":[ipc,app,f"{WORK/f'pool{i}.json'}:/etc/pool.json:ro"]}
         cfg["services"][node]={**root,"entrypoint":["/opt/pheromone/node-scheduler"],"depends_on":{f"pool{i}":{"condition":"service_healthy"}},"environment":{**event,"CLUSTER_CONFIG_PATH":"/etc/cluster.json"},"volumes":[ipc,app,f"{WORK/f'{node}.json'}:/etc/cluster.json:ro"]}
-        cfg["services"][f"runtime{i}"]={**root,"entrypoint":["/opt/pheromone/business-runtime"],"depends_on":{node:{"condition":"service_healthy"}},"environment":{**common,"KAFKA_INPUT_TOPIC":f"business-input-{node}","KAFKA_INPUT_GROUP":f"business-ingress-{node}","RUNTIME_ID":f"runtime-{node}"},"cpus":0.4 if i==1 else 1.2,"mem_limit":"512m","volumes":[ipc,f"{BASE/'build'}:/opt/pheromone/so:ro"]}
+        cfg["services"][f"runtime{i}"]={**root,"entrypoint":["/opt/pheromone/business-runtime"],"depends_on":{node:{"condition":"service_healthy"}},"environment":{**common,"KAFKA_INPUT_TOPIC":f"business-input-{node}","KAFKA_INPUT_GROUP":f"business-ingress-{node}","RUNTIME_ID":f"runtime-{node}","KAFKA_EXPERIMENT_TRACE":"1"},"cpus":0.4 if i==1 else 1.2,"mem_limit":"512m","volumes":[ipc,f"{WORK/'so'}:/opt/pheromone/so:ro"]}
     # Keep the generated compose file private because it contains lab credentials.
     save(COMPOSE,cfg)
     COMPOSE.chmod(0o600)
@@ -124,7 +131,7 @@ def test():
     until(lambda: "report node=node2" in compose("logs","--no-color","node1"))
     session="kafka-"+secrets.token_hex(8)
     data={"object_type":"SessionDataA","data":{"SessionID":session,"Payload":base64.b64encode(b"pheromone").decode()}}
-    kafka("kafka-console-producer.sh","--topic","business-input-node1",input=json.dumps(data)+"\n")
+    kafka("kafka-console-producer.sh","--topic","business-input-node1","--property","parse.key=true",input=session+"\t"+json.dumps(data)+"\n")
     def complete():
         logs=compose("logs","--no-color","runtime1")
         for line in logs.splitlines():
@@ -135,20 +142,23 @@ def test():
                     if len(refs)==1:
                         return refs[0]["object_key"]
     output=until(complete,60)
-    logs=compose("logs","--no-color","runtime1")
-    # Unique session is reflected by TaskA trace and output. The isolated run
-    # sends exactly one input; take the last successfully written initial ref.
-    refs=re.findall(r"kafka ingress stored .*?ref=yunhe-v22/(\S+)",logs)
-    if not refs:
-        raise RuntimeError("no initial object")
-    input_key=refs[-1]
+    def ingress_ref():
+        logs=compose("logs","--no-color","runtime1")
+        refs=re.findall(r"kafka ingress stored key="+re.escape(session)+r" .*?ref=yunhe-v22/(\S+)",logs)
+        if len(refs)>1:
+            raise RuntimeError("duplicate initial storage")
+        return refs[0] if refs else None
+    input_key=until(ingress_ref,30)
     result=run([WORK/"objects",session,input_key,output],env=env)
     (WORK/"objects.log").write_text(result+"\n")
     for s in ["kafka",*[f"{p}{i}" for i in range(1,4) for p in ("pool","node","runtime")]]:
         (WORK/f"{s}.log").write_text(compose("logs","--no-color",s)+"\n")
     # A 0.4 CPU source cannot satisfy the sample TaskA 0.5 CPU demand.
-    if not any(session in (WORK/f"runtime{i}.log").read_text() and "T11" in (WORK/f"runtime{i}.log").read_text() for i in (2,3)):
+    if not any(any("T11" in line and f"session={session}" in line for line in (WORK/f"runtime{i}.log").read_text().splitlines()) for i in (2,3)):
         raise RuntimeError("remote execution not evidenced")
+    for i in range(1,4):
+        for group in (f"business-ingress-node{i}",f"scheduler-smf-demo-node{i}"):
+            (WORK/f"offsets-{group}.log").write_text(kafka("kafka-consumer-groups.sh","--describe","--group",group)+"\n")
     save(WORK/"result.json",{"status":"PASS","session":session,"input":input_key,"output":output,"kafka_brokers":1})
     print(result)
 
@@ -157,6 +167,8 @@ if __name__=="__main__":
     if action=="down":
         compose("down","--remove-orphans")
     elif action=="test":
+        if (WORK/"result.json").exists():
+            (WORK/"result.json").unlink()
         build()
         test()
     else:

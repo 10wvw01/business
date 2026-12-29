@@ -6,8 +6,8 @@ toolchain go1.24.13
 
 require (
 	github.com/segmentio/kafka-go v0.4.49
-	github.com/10wvw01/data-pool v0.0.0-20261229152047-2455f55b350d
-	github.com/10wvw01/node-scheduler v0.0.0-20261229151943-04deb9525e98
+	github.com/10wvw01/data-pool v0.0.0-20261229152921-cdd6cb807a3d
+	github.com/10wvw01/node-scheduler v0.0.0-20261229152657-698b8576dcac
 	github.com/10wvw01/node-scheduler/common v0.0.0-20261228003322-069afaae12c7
 )
 
