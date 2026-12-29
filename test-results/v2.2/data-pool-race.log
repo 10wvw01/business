@@ -1,0 +1,5 @@
+go test -race -count=1 ./...
+?   	github.com/10wvw01/data-pool/cmd/data-pool	[no test files]
+ok  	github.com/10wvw01/data-pool/pkg/datapool	1.171s
+ok  	github.com/10wvw01/data-pool/pkg/datasdk	1.074s
+exit=0

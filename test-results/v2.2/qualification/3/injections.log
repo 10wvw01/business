@@ -1,0 +1,601 @@
+2026-12-30T00:41:51+08:00 start python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py duplicates
+START duplicates1798562511 1798562511
+replay topic=business-input-node2 offset=18 key="duplicates1798562511-original" value={"data":{"Payload":"cGhlcm9tb25l","SessionID":"duplicates1798562511-original"},"object_type":"SessionDataA"}
+injected duplicates
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+
+END duplicates1798562511 1798562523894052810
+2026-12-30T00:42:03+08:00 rc=0 python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py duplicates
+2026-12-30T00:42:03+08:00 start python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py duplicate_event
+START duplicate_event1798562524 1798562524
+replay topic=pool-events-node1 offset=5530 key="44b771d1-2ba8-467b-b708-0d4cbb82c4bd" value={"version":"1","request_id":"44b771d1-2ba8-467b-b708-0d4cbb82c4bd","config_digest":"5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0","event":{"app_name":"smf-demo","category":"task","type":"data-a-ready","objs":[{"bucket":"yunhe-v22","object_key":"smf-demo/SessionDataA/fe834b41-0bd2-4558-bbe8-3a73d61210c4","type":"SessionDataA"}],"source":{"node":{"node_id":"node1","epoch":"ad8f89aa-680c-43ef-b6ad-1c1e63222565"},"runtime_id":"runtime-node1","process_id":"6c12e0e8-9be7-4549-b1fe-774908b7b366"}}}
+injected duplicate_event
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+
+END duplicate_event1798562524 1798562535965780646
+2026-12-30T00:42:15+08:00 rc=0 python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py duplicate_event
+2026-12-30T00:42:15+08:00 start python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py broker
+START broker1798562536 1798562536
+1798562536085717812 kill kafka
+yunhe-qualification-kafka-1
+
+1798562548386356610 start kafka
+yunhe-qualification-kafka-1
+
+Traceback (most recent call last):
+  File "/home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py", line 194, in <module>
+    globals()[case]()
+  File "/home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py", line 67, in broker
+    inject(prefix + "-restored", 1, True)
+  File "/home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py", line 33, in inject
+    waitlog(f"runtime{n}", r'callback_complete payload=.*"' + k + '"')
+  File "/home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py", line 25, in waitlog
+    raise TimeoutError((s, regex))
+TimeoutError: ('runtime1', 'callback_complete payload=.*"broker1798562536-restored"')
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+
+END broker1798562536 1798562640667358959
+2026-12-30T00:44:00+08:00 rc=0 python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py broker
+2026-12-30T00:44:00+08:00 start python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py storage
+START storage1798562640 1798562640
+1798562640926325870 stop minio
+yunhe-qualification-minio-1
+
+1798562649294619785 start minio
+yunhe-qualification-minio-1
+
+injected storage
+1798562649906585199 start runtime1
+yunhe-qualification-runtime1-1
+
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime1-1  Starting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+
+END storage1798562640 1798562659376149808
+2026-12-30T00:44:19+08:00 rc=0 python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py storage
+2026-12-30T00:44:19+08:00 start python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py runtime
+START runtime1798562659 1798562659
+1798562659527413059 kill runtime1
+yunhe-qualification-runtime1-1
+
+1798562666730917515 start runtime1
+yunhe-qualification-runtime1-1
+
+injected runtime
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+
+END runtime1798562659 1798562689562466412
+2026-12-30T00:44:49+08:00 rc=0 python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py runtime
+2026-12-30T00:44:49+08:00 start python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py pool
+START pool1798562689 1798562689
+1798562689737885752 kill pool1
+yunhe-qualification-pool1-1
+
+1798562696969283351 start pool1
+yunhe-qualification-pool1-1
+
+injected pool
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+
+END pool1798562689 1798562704002042544
+2026-12-30T00:45:04+08:00 rc=0 python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py pool
+2026-12-30T00:45:04+08:00 start python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py scheduler
+START scheduler1798562704 1798562704
+1798562704166471765 kill node1
+yunhe-qualification-node1-1
+
+1798562711397695671 start node1
+yunhe-qualification-node1-1
+
+injected scheduler
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+
+END scheduler1798562704 1798562735371784946
+2026-12-30T00:45:35+08:00 rc=0 python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py scheduler
+2026-12-30T00:45:35+08:00 start python3 /home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py partition
+START partition1798562735 1798562735
+
+
+injected partition
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+
+END partition1798562735 1798562769805852778
+START interrupted1798563412 1798563412
+1798563412722011702 pause minio
+yunhe-qualification-minio-1
+
+replay topic=pool-events-node2 offset=1759 key="dc394a70-fe1d-411c-a615-3abf72d4282e" value={"version":"1","request_id":"dc394a70-fe1d-411c-a615-3abf72d4282e","config_digest":"5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0","event":{"app_name":"smf-demo","category":"task","type":"data-a-ready","objs":[{"bucket":"yunhe-v22","object_key":"smf-demo/SessionDataA/3356bddf-fe59-4e1e-ad17-1854cee39eca","type":"SessionDataA"}],"source":{"node":{"node_id":"node2","epoch":"62ec23d8-b04a-4322-a96c-f4418f5e0c14"},"runtime_id":"runtime-node2","process_id":"0a8ebb20-db0b-4d49-96bc-1e858778a347"}}}
+1798563412888296273 kill runtime2 node2 pool2
+yunhe-qualification-runtime2-1
+yunhe-qualification-node2-1
+yunhe-qualification-pool2-1
+
+1798563413244119187 unpause minio
+yunhe-qualification-minio-1
+
+injected interrupted
+1798563425986667944 start runtime2
+yunhe-qualification-runtime2-1
+
+1798563426532107418 start pool2
+yunhe-qualification-pool2-1
+
+1798563427000633357 start node2
+yunhe-qualification-node2-1
+
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+
+END interrupted1798563412 1798563433467084933
+START commit1798563433 1798563433
+1798563443193171562 stop runtime1 node1
+yunhe-qualification-runtime1-1
+yunhe-qualification-node1-1
+
+1798563443486593727 start node1
+yunhe-qualification-node1-1
+
+replay topic=pool-events-node1 offset=5546 key="a1f17a80-f68c-4403-8667-846d9d453e39" value={"version":"1","request_id":"a1f17a80-f68c-4403-8667-846d9d453e39","config_digest":"5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0","event":{"app_name":"smf-demo","category":"task","type":"data-a-ready","objs":[{"bucket":"yunhe-v22","object_key":"smf-demo/SessionDataA/652b3baf-1b6f-491e-9bb2-4ecda144aa78","type":"SessionDataA"}],"source":{"node":{"node_id":"node1","epoch":"f63e0d4e-9df2-4276-96cc-16b68413e2c1"},"runtime_id":"runtime-node1","process_id":"9666656c-e335-492a-88ed-04c1f5936d81"}}}
+1798563449835378159 pause kafka
+yunhe-qualification-kafka-1
+
+1798563449895038797 start runtime1
+yunhe-qualification-runtime1-1
+
+1798563453820410638 unpause kafka
+yunhe-qualification-kafka-1
+
+injected commit
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+
+END commit1798563433 1798563472487665581
+START gap1798563472 1798563472
+1798563472625556566 pause pool1
+yunhe-qualification-pool1-1
+
+1798563472783257657 pause kafka
+yunhe-qualification-kafka-1
+
+1798563472866835601 unpause pool1
+yunhe-qualification-pool1-1
+
+1798563472962028305 kill pool1
+yunhe-qualification-pool1-1
+
+1798563477189040468 unpause kafka
+yunhe-qualification-kafka-1
+
+1798563477242774509 start pool1
+yunhe-qualification-pool1-1
+
+injected gap
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-runtime3-1  Running
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-runtime2-1  Running
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+
+Traceback (most recent call last):
+  File "/home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py", line 201, in <module>
+    recover()
+  File "/home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py", line 170, in recover
+    inject(prefix + "-probe", 1, True)
+  File "/home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py", line 33, in inject
+    waitlog(f"runtime{n}", r'callback_complete payload=.*"' + k + '"')
+  File "/home/ubuntu/codes/yunhe/business/scripts/qualification/resilience.py", line 25, in waitlog
+    raise TimeoutError((s, regex))
+TimeoutError: ('runtime1', 'callback_complete payload=.*"gap1798563472-probe"')
+END gap1798563472 1798563554232892692

@@ -1,0 +1,7 @@
+runtime3-1  | 2026/12/29 16:32:17 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node3.sock ID:runtime-node3 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+runtime3-1  | 2026/12/29 16:32:17 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+runtime3-1  | 2026/12/29 16:32:17 listen=/run/pheromone/ipc/runtime/runtime-node3.sock mode=0660
+runtime3-1  | [2m4:32PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mVd5UDWiinnG4piJi36UEDh [2mid=[0mVd5UDWiinnG4piJi36UEDh
+runtime3-1  | 2026/12/29 16:32:17 kafka ingress subscribed topic=business-input-node3 group=business-ingress-node3
+runtime3-1  | 2026/12/29 16:32:18 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+runtime3-1  | 2026/12/29 16:32:18 registered identity={RuntimeIdentity:{SchedulerEpoch:9efe3f55-4bd3-4c8c-8053-d5282b44a4f0 ProcessID:9095abcd-bcb2-404a-bd13-d56f557970c2 RuntimeID:runtime-node3} Interval:100000000}

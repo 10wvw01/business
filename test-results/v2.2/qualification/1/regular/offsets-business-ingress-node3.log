@@ -1,0 +1,2 @@
+GROUP                  TOPIC                PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                                        HOST            CLIENT-ID
+business-ingress-node3 business-input-node3 0          -               0               -               business-runtime@5a2aac910745 (github.com/segmentio/kafka-go)-5ec1b0f3-3446-4d01-b445-6b4484b31db7 /172.19.0.10    business-runtime@5a2aac910745 (github.com/segmentio/kafka-go)

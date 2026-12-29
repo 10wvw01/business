@@ -1,0 +1,17 @@
+runtime2-1  | 2026/12/29 16:29:22 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node2.sock ID:runtime-node2 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+runtime2-1  | 2026/12/29 16:29:22 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+runtime2-1  | 2026/12/29 16:29:22 listen=/run/pheromone/ipc/runtime/runtime-node2.sock mode=0660
+runtime2-1  | [2m4:29PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0m5EKsAAbaKKU2MQBkXxAMtU [2mid=[0m5EKsAAbaKKU2MQBkXxAMtU
+runtime2-1  | 2026/12/29 16:29:22 kafka ingress subscribed topic=business-input-node2 group=business-ingress-node2
+runtime2-1  | 2026/12/29 16:29:22 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+runtime2-1  | 2026/12/29 16:29:22 registered identity={RuntimeIdentity:{SchedulerEpoch:dbc85e04-953e-4208-ae16-ac4f9c7cb0da ProcessID:34cb5e2a-850f-416a-a2cd-583fefa63d3e RuntimeID:runtime-node2} Interval:100000000}
+runtime2-1  | 2026/12/29 16:29:30 point=T09 ns=7855863825 unix_ns=1798561770239905768 task=b3a4c822-71da-47bc-a585-f51cfd5d2e68 target=34cb5e2a-850f-416a-a2cd-583fefa63d3e
+runtime2-1  | 2026/12/29 16:29:30 metric=load ns=22651 cold=false task=b3a4c822-71da-47bc-a585-f51cfd5d2e68 source=cde0aa66-9974-44bd-a6a9-c738d053eb98 target=34cb5e2a-850f-416a-a2cd-583fefa63d3e
+runtime2-1  | 2026/12/29 16:29:30 point=T10 ns=7855954271 unix_ns=1798561770239997054 input=smf-demo/SessionDataA/4a0ba186-be82-4b74-9d6c-565d18013972
+runtime2-1  | 2026/12/29 16:29:30 metric=get ns=4444939 ref=smf-demo/SessionDataA/4a0ba186-be82-4b74-9d6c-565d18013972
+runtime2-1  | 2026/12/29 16:29:30 point=T11 ns=7860435712 unix_ns=1798561770244477196 session=kafka-f496b5144fd48338 input=smf-demo/SessionDataA/4a0ba186-be82-4b74-9d6c-565d18013972
+runtime2-1  | 2026/12/29 16:29:30 point=T12 ns=7860510906 unix_ns=1798561770244552390 session=kafka-f496b5144fd48338
+runtime2-1  | 2026/12/29 16:29:30 metric=put ns=20184148 ref=smf-demo/ResultDataB/e427f7ce-b1bd-4ebf-abd2-fb564a7a3d50
+runtime2-1  | 2026/12/29 16:29:30 point=T13 ns=7880726519 unix_ns=1798561770264772484 session=kafka-f496b5144fd48338 bucket=yunhe-v22 output=smf-demo/ResultDataB/e427f7ce-b1bd-4ebf-abd2-fb564a7a3d50
+runtime2-1  | 2026/12/29 16:29:30 point=T14 ns=7880734733 unix_ns=1798561770264776217 task=b3a4c822-71da-47bc-a585-f51cfd5d2e68
+runtime2-1  | 2026/12/29 16:29:30 metric=execution ns=24899368 task=b3a4c822-71da-47bc-a585-f51cfd5d2e68

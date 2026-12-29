@@ -1,0 +1,11 @@
+{
+  "endpoint": "minio:9000",
+  "use_tls": false,
+  "bucket": "yunhe-v22",
+  "prefix": "smf-demo/",
+  "ttl_seconds": 3600,
+  "cleanup_enabled": false,
+  "scan_interval_seconds": 60,
+  "delete_grace_seconds": 30,
+  "event_ack_timeout_ms": 500
+}

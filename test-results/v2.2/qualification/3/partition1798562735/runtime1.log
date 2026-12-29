@@ -1,0 +1,16 @@
+2026/12/29 16:45:48 point=ingress ns=81629702098 unix_ns=1798562748631469259 session="partition1798562735-isolated"
+2026/12/29 16:45:48 metric=put ns=12207012 ref=smf-demo/SessionDataA/9babdaa6-59e4-4153-a5f6-8d671519afd3
+2026/12/29 16:45:48 kafka ingress stored key="partition1798562735-isolated" partition=0 offset=5542 ref=yunhe-v22/smf-demo/SessionDataA/9babdaa6-59e4-4153-a5f6-8d671519afd3
+2026/12/29 16:45:48 point=T16 ns=81668971308 unix_ns=1798562748670737983 message=ee169262-1063-45f3-9dea-bc9cccf4cddd key=smf-demo/ResultDataB/fe7278e9-42fc-4d64-9c6b-c06965af0090
+2026/12/29 16:45:48 metric=get ns=5996227 ref=smf-demo/ResultDataB/fe7278e9-42fc-4d64-9c6b-c06965af0090
+2026/12/29 16:45:48 business callback received refs=1
+2026/12/29 16:45:48 callback_complete payload={"SessionID":"partition1798562735-isolated","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/fe7278e9-42fc-4d64-9c6b-c06965af0090","type":"ResultDataB"}] at_unix_ns=1798562748676802565
+2026/12/29 16:45:48 message=ee169262-1063-45f3-9dea-bc9cccf4cddd pid=9666656c-e335-492a-88ed-04c1f5936d81 ack=true reason=
+2026/12/29 16:46:08 point=ingress ns=101816802488 unix_ns=1798562768818569672 session="partition1798562735-probe"
+2026/12/29 16:46:08 metric=put ns=13203393 ref=smf-demo/SessionDataA/934a7e0e-04af-4b91-8ca1-8cef02b58974
+2026/12/29 16:46:08 kafka ingress stored key="partition1798562735-probe" partition=0 offset=5543 ref=yunhe-v22/smf-demo/SessionDataA/934a7e0e-04af-4b91-8ca1-8cef02b58974
+2026/12/29 16:46:08 point=T16 ns=101863580752 unix_ns=1798562768865348113 message=418dd990-512b-4eb9-8932-b9e2f0de4d17 key=smf-demo/ResultDataB/9173f9c8-e6d8-4329-a2ae-28c6aa418b08
+2026/12/29 16:46:08 metric=get ns=4058510 ref=smf-demo/ResultDataB/9173f9c8-e6d8-4329-a2ae-28c6aa418b08
+2026/12/29 16:46:08 business callback received refs=1
+2026/12/29 16:46:08 callback_complete payload={"SessionID":"partition1798562735-probe","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/9173f9c8-e6d8-4329-a2ae-28c6aa418b08","type":"ResultDataB"}] at_unix_ns=1798562768869468070
+2026/12/29 16:46:08 message=418dd990-512b-4eb9-8932-b9e2f0de4d17 pid=9666656c-e335-492a-88ed-04c1f5936d81 ack=true reason=

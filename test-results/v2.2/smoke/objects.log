@@ -1,0 +1,2 @@
+bucket=yunhe-v22 key=smf-demo/SessionDataA/d66199eb-93c7-496e-bc2c-54de9b818d38 type=SessionDataA session=kafka-92608ded25cb7304 bytes=66 request=5a3c3d63-c5b9-4dcb-96ad-2211dee9986f content_match=true
+bucket=yunhe-v22 key=smf-demo/ResultDataB/89a0c2cc-e0ed-4390-8647-066f77198dac type=ResultDataB session=kafka-92608ded25cb7304 bytes=62 request=659f7eb4-388b-470e-84f3-239333433051 content_match=true

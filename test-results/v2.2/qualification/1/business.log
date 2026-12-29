@@ -1,0 +1,24 @@
++ go version
+go version go1.24.13 linux/amd64
++ go mod tidy -diff
++ go mod verify
+all modules verified
++ go test -count=1 ./...
+ok  	github.com/10wvw01/business/business	0.010s
+?   	github.com/10wvw01/business/cmd/business-runtime	[no test files]
+?   	github.com/10wvw01/business/example	[no test files]
+ok  	github.com/10wvw01/business/example/plugin	0.003s
+?   	github.com/10wvw01/business/scripts/v21docker	[no test files]
+?   	github.com/10wvw01/business/scripts/v22kafka	[no test files]
+?   	github.com/10wvw01/business/scripts/v22kafka/audit	[no test files]
+ok  	github.com/10wvw01/business/tests/integration	1.137s
++ go vet ./...
++ go test -race -count=1 ./...
+ok  	github.com/10wvw01/business/business	1.033s
+?   	github.com/10wvw01/business/cmd/business-runtime	[no test files]
+?   	github.com/10wvw01/business/example	[no test files]
+ok  	github.com/10wvw01/business/example/plugin	1.016s
+?   	github.com/10wvw01/business/scripts/v21docker	[no test files]
+?   	github.com/10wvw01/business/scripts/v22kafka	[no test files]
+?   	github.com/10wvw01/business/scripts/v22kafka/audit	[no test files]
+ok  	github.com/10wvw01/business/tests/integration	1.977s

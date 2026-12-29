@@ -1,0 +1,182 @@
+ok  	github.com/10wvw01/business/tests/integration	0.024s
+build/yunhe-v22.tar d006725ab65c744d1f2455fbeed95441f65742eb05fc73a0de22fc46a1cd7873
+Loaded image: yunhe-v22:kafka
+ Network yunhe-qualification_default  Creating
+ Network yunhe-qualification_default  Created
+ Volume yunhe-qualification_objects  Creating
+ Volume yunhe-qualification_objects  Created
+ Volume yunhe-qualification_kafka-data  Creating
+ Volume yunhe-qualification_kafka-data  Created
+ Container yunhe-qualification-minio-1  Creating
+ Container yunhe-qualification-init-volume-1  Creating
+ Container yunhe-qualification-minio-1  Created
+ Container yunhe-qualification-init-volume-1  Created
+ Container yunhe-qualification-kafka-1  Creating
+ Container yunhe-qualification-kafka-1  Created
+ Container yunhe-qualification-minio-1  Starting
+ Container yunhe-qualification-init-volume-1  Starting
+ Container yunhe-qualification-minio-1  Started
+ Container yunhe-qualification-init-volume-1  Started
+ Container yunhe-qualification-init-volume-1  Waiting
+ Container yunhe-qualification-init-volume-1  Exited
+ Container yunhe-qualification-kafka-1  Starting
+ Container yunhe-qualification-kafka-1  Started
+[2026-12-29 16:28:58,085] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.19.0.3:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:28:58,189] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.19.0.3:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:28:58,292] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.19.0.3:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:28:58,495] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.19.0.3:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:28:58,898] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.19.0.3:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:28:59,603] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.19.0.3:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:29:00,610] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.19.0.3:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:29:01,518] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.19.0.3:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+ Volume yunhe-qualification_ipc3  Creating
+ Volume yunhe-qualification_ipc3  Created
+ Volume yunhe-qualification_ipc2  Creating
+ Volume yunhe-qualification_ipc2  Created
+ Volume yunhe-qualification_ipc1  Creating
+ Volume yunhe-qualification_ipc1  Created
+ Container yunhe-qualification-pool2-1  Creating
+ Container yunhe-qualification-pool1-1  Creating
+ Container yunhe-qualification-pool3-1  Creating
+ Container yunhe-qualification-pool2-1  Created
+ Container yunhe-qualification-node2-1  Creating
+ Container yunhe-qualification-pool3-1  Created
+ Container yunhe-qualification-node3-1  Creating
+ Container yunhe-qualification-pool1-1  Created
+ Container yunhe-qualification-node1-1  Creating
+ Container yunhe-qualification-node2-1  Created
+ Container yunhe-qualification-runtime2-1  Creating
+ Container yunhe-qualification-node1-1  Created
+ Container yunhe-qualification-runtime1-1  Creating
+ Container yunhe-qualification-node3-1  Created
+ Container yunhe-qualification-runtime3-1  Creating
+ Container yunhe-qualification-runtime2-1  Created
+ Container yunhe-qualification-runtime1-1  Created
+ Container yunhe-qualification-runtime3-1  Created
+ Container yunhe-qualification-pool2-1  Starting
+ Container yunhe-qualification-pool1-1  Starting
+ Container yunhe-qualification-pool3-1  Starting
+ Container yunhe-qualification-pool1-1  Started
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool3-1  Started
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Starting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Starting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Starting
+ Container yunhe-qualification-node1-1  Started
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-node3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node2-1  Started
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime1-1  Starting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Starting
+ Container yunhe-qualification-runtime1-1  Started
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-runtime2-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+bucket=yunhe-v22 key=smf-demo/SessionDataA/4a0ba186-be82-4b74-9d6c-565d18013972 type=SessionDataA session=kafka-f496b5144fd48338 bytes=66 request=69b1d7c4-7ffb-442b-910b-fdcddf8df38b content_match=true
+bucket=yunhe-v22 key=smf-demo/ResultDataB/e427f7ce-b1bd-4ebf-abd2-fb564a7a3d50 type=ResultDataB session=kafka-f496b5144fd48338 bytes=62 request=82b25f34-2117-4d9b-af4a-65654745f9ab content_match=true
+ok  	github.com/10wvw01/business/tests/integration	0.027s
+build/yunhe-v22.tar d2eee2b1bcd9ff3ff6f3f7ba65ecff0e4024b758c7be78eae1292fac08a27a8b
+Loaded image: yunhe-v22:kafka
+ Container yunhe-qualification-kafka-1  Running
+ Container yunhe-qualification-minio-1  Running
+ Container yunhe-qualification-init-volume-1  Starting
+ Container yunhe-qualification-init-volume-1  Started
+ Container yunhe-qualification-init-volume-1  Waiting
+ Container yunhe-qualification-init-volume-1  Exited
+ Container yunhe-qualification-pool1-1  Recreate
+ Container yunhe-qualification-pool3-1  Recreate
+ Container yunhe-qualification-pool2-1  Recreate
+ Container yunhe-qualification-pool3-1  Recreated
+ Container yunhe-qualification-node3-1  Recreate
+ Container yunhe-qualification-pool2-1  Recreated
+ Container yunhe-qualification-node2-1  Recreate
+ Container yunhe-qualification-pool1-1  Recreated
+ Container yunhe-qualification-node1-1  Recreate
+ Container yunhe-qualification-node1-1  Recreated
+ Container yunhe-qualification-runtime1-1  Recreate
+ Container yunhe-qualification-node2-1  Recreated
+ Container yunhe-qualification-runtime2-1  Recreate
+ Container yunhe-qualification-node3-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreate
+ Container yunhe-qualification-runtime1-1  Recreated
+ Container yunhe-qualification-runtime2-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreated
+ Container yunhe-qualification-pool2-1  Starting
+ Container yunhe-qualification-pool1-1  Starting
+ Container yunhe-qualification-pool3-1  Starting
+ Container yunhe-qualification-pool3-1  Started
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool1-1  Started
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Starting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Starting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Starting
+ Container yunhe-qualification-node3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node1-1  Started
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-node2-1  Started
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime1-1  Starting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Starting
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-runtime1-1  Started
+ Container yunhe-qualification-runtime2-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+bucket=yunhe-v22 key=smf-demo/SessionDataA/dcb3b4e5-ebf1-4834-b330-897651ab6625 type=SessionDataA session=kafka-fa5536d2b3d30f8a bytes=66 request=4ec8fdc6-c08f-42de-8bd3-01e7e0274330 content_match=true
+bucket=yunhe-v22 key=smf-demo/ResultDataB/b58304d0-647c-4f35-a2d4-a130d636ef6a type=ResultDataB session=kafka-fa5536d2b3d30f8a bytes=62 request=eaa1d7aa-c1b6-46df-8765-805a5834f11f content_match=true

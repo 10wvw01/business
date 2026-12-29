@@ -1,0 +1,61 @@
+node3-1  | 2026/12/29 16:06:18 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+node3-1  | 2026/12/29 16:06:18 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0 scheduler_epoch=f8511034-c65e-4fab-b6ee-471a872f1e0e
+node3-1  | 2026/12/29 16:06:18 node=node3 epoch=f8511034-c65e-4fab-b6ee-471a872f1e0e address=node3:8090
+node3-1  | [2m4:06PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob [2mid=[0m9W7SQBtu6yyhUGD6gQGMob
+node3-1  | [2m4:06PM[0m [92mINF[0m Starting remote with address [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob [2maddress=[0mnode3:8090
+node3-1  | [2m4:06PM[0m [92mINF[0m Started Activator [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob
+node3-1  | [2m4:06PM[0m [92mINF[0m Started EndpointManager [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob
+node3-1  | [2m4:06PM[0m [92mINF[0m Starting Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob [2maddress=[0mnode3:8090
+node3-1  | 2026/12/29 16:06:18 listen=/run/pheromone/ipc/node.sock mode=0660
+node3-1  | 2026/12/29 16:06:18 subscribed kafka topic=pool-events-node3 group=scheduler-smf-demo-node3
+node3-1  | 2026/12/29 16:06:21 manifest_digest=448ad6e01620c7ab6350b2a34463e71f4e191571fefcbe60d9332367fc588be6
+node3-1  | 2026/12/29 16:06:21 runtime={SchedulerEpoch:f8511034-c65e-4fab-b6ee-471a872f1e0e ProcessID:608a00ac-bc1c-44a1-b03a-d1b5a27aa78a RuntimeID:runtime-node3} endpoint=/run/pheromone/ipc/runtime/runtime-node3.sock
+node3-1  | 2026/12/29 16:06:21 sample=1 id={SchedulerEpoch:f8511034-c65e-4fab-b6ee-471a872f1e0e ProcessID:608a00ac-bc1c-44a1-b03a-d1b5a27aa78a RuntimeID:runtime-node3} groups=[{GroupID:7288 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:3 Memory:6991872 Queue:0}}] slots=32
+node3-1  | [2m4:06PM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob [2maddress=[0mnode1:8090
+node3-1  | [2m4:06PM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob [2maddress=[0mnode1:8090
+node3-1  | [2m4:06PM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob [2maddress=[0mnode1:8090 [2mcost=[0m15.172081ms
+node3-1  | 2026/12/29 16:06:23 registered peer=node:{node_id:"node1"  epoch:"368c8997-3b43-4476-b409-e6799bbfbeb4"}  actor_address:"node1:8090"
+node3-1  | [2m4:06PM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob [2maddress=[0mnode2:8090
+node3-1  | [2m4:06PM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob [2maddress=[0mnode2:8090
+node3-1  | [2m4:06PM[0m [92mINF[0m EndpointWriter connected [2mlib=[0mProto.Actor [2msystem=[0m9W7SQBtu6yyhUGD6gQGMob [2maddress=[0mnode2:8090 [2mcost=[0m15.071324ms
+node3-1  | 2026/12/29 16:06:23 registered peer=node:{node_id:"node2"  epoch:"410659e6-6816-47cc-8a28-4b74ef4b87ad"}  actor_address:"node2:8090"
+node3-1  | 2026/12/29 16:06:23 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=6 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:24 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=6 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:24 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=7 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:25 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=7 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:25 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=8 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:26 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=8 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:26 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=9 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:27 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=9 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:27 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=10 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:28 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=10 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:28 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=11 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:29 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=11 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:29 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=12 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:30 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=12 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:30 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=13 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:31 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=13 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:31 sample=100 id={SchedulerEpoch:f8511034-c65e-4fab-b6ee-471a872f1e0e ProcessID:608a00ac-bc1c-44a1-b03a-d1b5a27aa78a RuntimeID:runtime-node3} groups=[{GroupID:7288 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:16 Memory:10698752 Queue:0}}] slots=32
+node3-1  | 2026/12/29 16:06:31 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=14 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:32 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=14 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:32 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=15 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:33 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=15 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:33 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=16 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:34 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=16 available=cpu_m:945  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:34 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=17 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:35 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=17 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:35 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=18 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:36 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=18 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:36 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=19 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:37 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=19 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:37 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=20 available=cpu_m:72  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:38 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=20 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:38 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=21 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:39 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=21 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:39 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=22 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:40 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=22 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:40 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=23 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:41 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=23 available=cpu_m:1100  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:41 sample=200 id={SchedulerEpoch:f8511034-c65e-4fab-b6ee-471a872f1e0e ProcessID:608a00ac-bc1c-44a1-b03a-d1b5a27aa78a RuntimeID:runtime-node3} groups=[{GroupID:7288 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:21 Memory:12374016 Queue:0}}] slots=32
+node3-1  | 2026/12/29 16:06:41 report node=node1 epoch=368c8997-3b43-4476-b409-e6799bbfbeb4 seq=24 available=cpu_m:300  memory_bytes:402653184
+node3-1  | 2026/12/29 16:06:42 report node=node2 epoch=410659e6-6816-47cc-8a28-4b74ef4b87ad seq=24 available=cpu_m:1100  memory_bytes:402653184

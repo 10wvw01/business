@@ -1,0 +1,13 @@
+2026/12/29 16:42:17 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:42:28 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:42:43 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp 172.19.0.3:9092: connect: connection refused
+2026/12/29 16:43:23 point=T09 ns=144939571300 unix_ns=1798562603544386458 task=61c4a3a3-666c-4b2e-bfc1-890df8cdb6bf target=0a8ebb20-db0b-4d49-96bc-1e858778a347
+2026/12/29 16:43:23 metric=load ns=20211 cold=false task=61c4a3a3-666c-4b2e-bfc1-890df8cdb6bf source=6c12e0e8-9be7-4549-b1fe-774908b7b366 target=0a8ebb20-db0b-4d49-96bc-1e858778a347
+2026/12/29 16:43:23 point=T10 ns=144939604795 unix_ns=1798562603544420698 input=smf-demo/SessionDataA/bd091c8d-f368-43ec-88f4-0209cd74bbc9
+2026/12/29 16:43:23 metric=get ns=10640933 ref=smf-demo/SessionDataA/bd091c8d-f368-43ec-88f4-0209cd74bbc9
+2026/12/29 16:43:23 point=T11 ns=144950455056 unix_ns=1798562603555270661 session=broker1798562536-late input=smf-demo/SessionDataA/bd091c8d-f368-43ec-88f4-0209cd74bbc9
+2026/12/29 16:43:23 point=T12 ns=144950497722 unix_ns=1798562603555313014 session=broker1798562536-late
+2026/12/29 16:43:23 metric=put ns=18628620 ref=smf-demo/ResultDataB/2f2f32e5-6a86-4496-9fa4-f89c5e051e1a
+2026/12/29 16:43:23 point=T13 ns=144969207173 unix_ns=1798562603574022344 session=broker1798562536-late bucket=yunhe-v22 output=smf-demo/ResultDataB/2f2f32e5-6a86-4496-9fa4-f89c5e051e1a
+2026/12/29 16:43:23 point=T14 ns=144969215676 unix_ns=1798562603574031214 task=61c4a3a3-666c-4b2e-bfc1-890df8cdb6bf
+2026/12/29 16:43:23 metric=execution ns=29667526 task=61c4a3a3-666c-4b2e-bfc1-890df8cdb6bf

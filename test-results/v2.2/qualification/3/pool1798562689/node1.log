@@ -1,0 +1,199 @@
+2026/12/29 16:44:49 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=184 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:49 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=234 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:49 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:49 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=185 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=235 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:50 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:50 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=186 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=236 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:51 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:51 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=187 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=237 available=cpu_m:874  memory_bytes:402653184
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:52 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:52 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=188 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=238 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:53 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:53 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=189 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=239 available=cpu_m:896  memory_bytes:402653184
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:54 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:54 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=190 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=240 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:55 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:55 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=191 available=cpu_m:1070  memory_bytes:402653184
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=241 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:56 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:56 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:57 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:57 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:57 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:57 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:57 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:57 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:57 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:57 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:57 type=RESOURCE_REPORT err=INVALID_EPOCH
+2026/12/29 16:44:57 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:57 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:7904f7f2-055e-4a89-ad77-fdc67bd7e455 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:57 point=T02 ns=241810998787 unix_ns=1798562697498121873 category=task key=smf-demo/SessionDataA/6b91b2a8-8f96-47eb-8acb-8c6ce3ea8e43
+2026/12/29 16:44:57 point=T03 ns=241811091570 unix_ns=1798562697498215072 task=cf120725-7ec9-4a54-9573-ca2bd8c449fa input=smf-demo/SessionDataA/6b91b2a8-8f96-47eb-8acb-8c6ce3ea8e43 max_hops=2
+2026/12/29 16:44:57 kafka staged request=879e4288-d110-445f-b26c-add562332429 partition=0 offset=5539
+2026/12/29 16:44:57 local=EXHAUSTED task=cf120725-7ec9-4a54-9573-ca2bd8c449fa path=[node1]
+2026/12/29 16:44:57 point=T04 ns=241811238964 unix_ns=1798562697498364600 task=cf120725-7ec9-4a54-9573-ca2bd8c449fa attempt=fde65fdc-ba44-4acb-912d-bcc8bfad2bb4 node=node2 score=0.6893939393939394
+2026/12/29 16:44:57 point=T05 ns=241811244690 unix_ns=1798562697498367776 task=cf120725-7ec9-4a54-9573-ca2bd8c449fa attempt=fde65fdc-ba44-4acb-912d-bcc8bfad2bb4 node=node2
+2026/12/29 16:44:57 point=T06 ns=241813845327 unix_ns=1798562697500968882 task=cf120725-7ec9-4a54-9573-ca2bd8c449fa attempt=fde65fdc-ba44-4acb-912d-bcc8bfad2bb4 node=node2
+2026/12/29 16:44:57 point=T18 ns=241834550718 unix_ns=1798562697521674423 task=cf120725-7ec9-4a54-9573-ca2bd8c449fa state=SUCCEEDED code= executor=node2 attempt=fde65fdc-ba44-4acb-912d-bcc8bfad2bb4
+2026/12/29 16:44:57 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=192 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:57 point=T15 ns=241930033709 unix_ns=1798562697617157326 message=98248298-b002-47b9-a27e-f747facea081 output=smf-demo/ResultDataB/c5862858-7ccc-4eb1-9bd7-7ee628d07d31
+2026/12/29 16:44:57 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=242 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:58 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=193 available=cpu_m:853  memory_bytes:402653184
+2026/12/29 16:44:58 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=243 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:59 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=194 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:59 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=244 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:00 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=195 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:00 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=245 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:01 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=196 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:01 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=246 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:02 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=197 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:02 point=T02 ns=246965633872 unix_ns=1798562702652757564 category=task key=smf-demo/SessionDataA/5bffdf9b-bf00-48e1-83f9-583ed1ba4c20
+2026/12/29 16:45:02 point=T03 ns=246966312165 unix_ns=1798562702653435850 task=205d530c-c775-4c63-8f3a-cf1a6a5ba687 input=smf-demo/SessionDataA/5bffdf9b-bf00-48e1-83f9-583ed1ba4c20 max_hops=2
+2026/12/29 16:45:02 kafka staged request=744fdb5f-532c-4e05-a7c0-5af474f90c6c partition=0 offset=5540
+2026/12/29 16:45:02 local=EXHAUSTED task=205d530c-c775-4c63-8f3a-cf1a6a5ba687 path=[node1]
+2026/12/29 16:45:02 point=T04 ns=246967192110 unix_ns=1798562702654315728 task=205d530c-c775-4c63-8f3a-cf1a6a5ba687 attempt=3a51c70c-b169-4465-8578-b8fdc4c46e24 node=node3 score=0.6893939393939394
+2026/12/29 16:45:02 point=T05 ns=246967202604 unix_ns=1798562702654326117 task=205d530c-c775-4c63-8f3a-cf1a6a5ba687 attempt=3a51c70c-b169-4465-8578-b8fdc4c46e24 node=node3
+2026/12/29 16:45:02 point=T06 ns=246969886675 unix_ns=1798562702657010266 task=205d530c-c775-4c63-8f3a-cf1a6a5ba687 attempt=3a51c70c-b169-4465-8578-b8fdc4c46e24 node=node3
+2026/12/29 16:45:02 point=T18 ns=246996953786 unix_ns=1798562702684077396 task=205d530c-c775-4c63-8f3a-cf1a6a5ba687 state=SUCCEEDED code= executor=node3 attempt=3a51c70c-b169-4465-8578-b8fdc4c46e24
+2026/12/29 16:45:02 point=T15 ns=247081112038 unix_ns=1798562702768235656 message=d4bc4a8c-35ec-4964-8011-233abaf236e6 output=smf-demo/ResultDataB/02279aef-8f5d-4c46-95d9-ed77243bd477
+2026/12/29 16:45:02 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=247 available=cpu_m:1100  memory_bytes:402653184

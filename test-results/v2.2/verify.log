@@ -1,0 +1,13 @@
+bucket=yunhe-v22 key=smf-demo/SessionDataA/3e6a7c18-e159-483a-ad03-28c3ad8d3070 type=SessionDataA session=b1-1-477edd34-050 bytes=58 request=70835c65-5a8e-4f74-9df4-4f3580d5a1ac content_match=true
+bucket=yunhe-v22 key=smf-demo/ResultDataB/9777fa8c-573e-486f-8a16-51c2b2ff9702 type=ResultDataB session=b1-1-477edd34-050 bytes=57 request=84a823c1-dd22-4287-99ad-ab4763051088 content_match=true
+bucket=yunhe-v22 key=smf-demo/SessionDataA/432bfb37-aa26-45cd-af0a-328c8de1a0a9 type=SessionDataA session=b1-2-36b0245c-050 bytes=58 request=c2f9ff37-ba24-4564-8627-8640f7e3492d content_match=true
+bucket=yunhe-v22 key=smf-demo/ResultDataB/a4569271-603f-4fb2-a95c-428875329453 type=ResultDataB session=b1-2-36b0245c-050 bytes=57 request=e8746841-331f-40b2-980c-7f8910a49049 content_match=true
+bucket=yunhe-v22 key=smf-demo/SessionDataA/e5ff6341-fc0f-4788-8129-ad3feaec4661 type=SessionDataA session=b1-3-859d6193-050 bytes=58 request=8f9110d9-7d7b-40bf-a50b-326fb162c3ce content_match=true
+bucket=yunhe-v22 key=smf-demo/ResultDataB/d95daaa0-459d-4b73-9d36-e96a84d492fc type=ResultDataB session=b1-3-859d6193-050 bytes=57 request=52bf5cf4-33f6-4e4d-b79a-a5c4d0236250 content_match=true
+bucket=yunhe-v22 key=smf-demo/SessionDataA/08412cf1-03fe-412a-b4a3-adcf2f6f80cf type=SessionDataA session=b2-1-dc9db732-050 bytes=58 request=d6fecc22-8256-4027-8e65-4f25193d5d82 content_match=true
+bucket=yunhe-v22 key=smf-demo/ResultDataB/1a7f3677-c2e6-49be-b8f2-50abf35c098f type=ResultDataB session=b2-1-dc9db732-050 bytes=57 request=363d4030-99c6-4463-8cbc-94ff463480fb content_match=true
+bucket=yunhe-v22 key=smf-demo/SessionDataA/1ace28af-a094-4cd3-b9c3-989d29de351a type=SessionDataA session=b2-2-0839a84c-050 bytes=58 request=8f516e53-1bf6-4901-871e-94cec54b4611 content_match=true
+bucket=yunhe-v22 key=smf-demo/ResultDataB/408f1372-c3b7-474e-8aa6-f38d9768d236 type=ResultDataB session=b2-2-0839a84c-050 bytes=57 request=62535578-5b41-4aea-a9c3-c7594790c181 content_match=true
+bucket=yunhe-v22 key=smf-demo/SessionDataA/862ed627-873b-446c-8a6f-a87805ce7fed type=SessionDataA session=b2-3-5048c598-050 bytes=58 request=880a370f-9d84-4128-b446-2f82c6f7dd97 content_match=true
+bucket=yunhe-v22 key=smf-demo/ResultDataB/5e449fb2-c44b-4128-ad81-3faa7a02db11 type=ResultDataB session=b2-3-5048c598-050 bytes=57 request=8875a497-116e-4e4d-aae5-efc7bd819123 content_match=true
+matched sessions 3300 input and result events 6600

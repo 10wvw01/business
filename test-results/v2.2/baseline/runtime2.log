@@ -1,0 +1,145 @@
+runtime2-1  | 2026/12/29 16:06:21 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node2.sock ID:runtime-node2 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+runtime2-1  | 2026/12/29 16:06:21 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+runtime2-1  | 2026/12/29 16:06:21 listen=/run/pheromone/ipc/runtime/runtime-node2.sock mode=0660
+runtime2-1  | [2m4:06PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mn4XZRXPs9xBJLNvtxVA7B6 [2mid=[0mn4XZRXPs9xBJLNvtxVA7B6
+runtime2-1  | 2026/12/29 16:06:21 kafka ingress subscribed topic=business-input-node2 group=business-ingress-node2
+runtime2-1  | 2026/12/29 16:06:21 so=libvoicetask.so sha256=f609e286888d3d27548981f8c2542407c6cd458c8939bed4bd2ba9f337c3b658
+runtime2-1  | 2026/12/29 16:06:21 registered identity={RuntimeIdentity:{SchedulerEpoch:410659e6-6816-47cc-8a28-4b74ef4b87ad ProcessID:f836a1ee-d42f-4e3e-944e-d21cd250560f RuntimeID:runtime-node2} Interval:100000000}
+runtime2-1  | 2026/12/29 16:06:34 point=ingress ns=13724179555 unix_ns=1798560394811462970 session="local-1798560394"
+runtime2-1  | 2026/12/29 16:06:34 metric=put ns=72861230 ref=smf-demo/SessionDataA/4b9a7974-e23a-42d8-ad0f-ae7090bb7df4
+runtime2-1  | 2026/12/29 16:06:34 kafka ingress stored key="local-1798560394" partition=0 offset=0 ref=yunhe-v22/smf-demo/SessionDataA/4b9a7974-e23a-42d8-ad0f-ae7090bb7df4
+runtime2-1  | 2026/12/29 16:06:35 point=T09 ns=14127886495 unix_ns=1798560395215169922 task=3e13cac0-0481-4959-985a-81c4d7e5c7ec target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:06:35 metric=load ns=142067 cold=false task=3e13cac0-0481-4959-985a-81c4d7e5c7ec source=f836a1ee-d42f-4e3e-944e-d21cd250560f target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:06:35 point=T10 ns=14128082495 unix_ns=1798560395215366093 input=smf-demo/SessionDataA/4b9a7974-e23a-42d8-ad0f-ae7090bb7df4
+runtime2-1  | 2026/12/29 16:06:35 point=T09 ns=14141709781 unix_ns=1798560395228993090 task=2d0c461b-3600-4b60-a9af-31791effa9e9 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:06:35 metric=load ns=1362125 cold=false task=2d0c461b-3600-4b60-a9af-31791effa9e9 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:06:35 point=T10 ns=14143136910 unix_ns=1798560395230420621 input=smf-demo/SessionDataA/d66199eb-93c7-496e-bc2c-54de9b818d38
+runtime2-1  | 2026/12/29 16:06:35 metric=get ns=20090292 ref=smf-demo/SessionDataA/4b9a7974-e23a-42d8-ad0f-ae7090bb7df4
+runtime2-1  | 2026/12/29 16:06:35 point=T11 ns=14148233797 unix_ns=1798560395235517112 session=local-1798560394 input=smf-demo/SessionDataA/4b9a7974-e23a-42d8-ad0f-ae7090bb7df4
+runtime2-1  | 2026/12/29 16:06:35 point=T12 ns=14148239090 unix_ns=1798560395235522364 session=local-1798560394
+runtime2-1  | 2026/12/29 16:06:35 metric=get ns=8729449 ref=smf-demo/SessionDataA/d66199eb-93c7-496e-bc2c-54de9b818d38
+runtime2-1  | 2026/12/29 16:06:35 point=T11 ns=14151964784 unix_ns=1798560395239248073 session=kafka-92608ded25cb7304 input=smf-demo/SessionDataA/d66199eb-93c7-496e-bc2c-54de9b818d38
+runtime2-1  | 2026/12/29 16:06:35 point=T12 ns=14151970226 unix_ns=1798560395239253491 session=kafka-92608ded25cb7304
+runtime2-1  | 2026/12/29 16:06:35 metric=put ns=24312404 ref=smf-demo/ResultDataB/89a0c2cc-e0ed-4390-8647-066f77198dac
+runtime2-1  | 2026/12/29 16:06:35 point=T13 ns=14176314160 unix_ns=1798560395263597479 session=kafka-92608ded25cb7304 bucket=yunhe-v22 output=smf-demo/ResultDataB/89a0c2cc-e0ed-4390-8647-066f77198dac
+runtime2-1  | 2026/12/29 16:06:35 point=T14 ns=14176322364 unix_ns=1798560395263605914 task=2d0c461b-3600-4b60-a9af-31791effa9e9
+runtime2-1  | 2026/12/29 16:06:35 metric=execution ns=34651679 task=2d0c461b-3600-4b60-a9af-31791effa9e9
+runtime2-1  | 2026/12/29 16:06:35 metric=put ns=31789024 ref=smf-demo/ResultDataB/31c7f6ab-289d-4820-a551-ebadcfbfdf12
+runtime2-1  | 2026/12/29 16:06:35 point=T13 ns=14180060956 unix_ns=1798560395267344253 session=local-1798560394 bucket=yunhe-v22 output=smf-demo/ResultDataB/31c7f6ab-289d-4820-a551-ebadcfbfdf12
+runtime2-1  | 2026/12/29 16:06:35 point=T14 ns=14180067176 unix_ns=1798560395267350603 task=3e13cac0-0481-4959-985a-81c4d7e5c7ec
+runtime2-1  | 2026/12/29 16:06:35 metric=execution ns=52196666 task=3e13cac0-0481-4959-985a-81c4d7e5c7ec
+runtime2-1  | 2026/12/29 16:06:35 point=T16 ns=14295235036 unix_ns=1798560395382518553 message=22fc71f4-ece7-4be3-b106-f8ddbc86b30f key=smf-demo/ResultDataB/31c7f6ab-289d-4820-a551-ebadcfbfdf12
+runtime2-1  | 2026/12/29 16:06:35 metric=get ns=3339803 ref=smf-demo/ResultDataB/31c7f6ab-289d-4820-a551-ebadcfbfdf12
+runtime2-1  | 2026/12/29 16:06:35 business callback received refs=1
+runtime2-1  | 2026/12/29 16:06:35 callback_complete payload={"SessionID":"local-1798560394","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/31c7f6ab-289d-4820-a551-ebadcfbfdf12","type":"ResultDataB"}] at_unix_ns=1798560395386006164
+runtime2-1  | 2026/12/29 16:06:35 message=22fc71f4-ece7-4be3-b106-f8ddbc86b30f pid=f836a1ee-d42f-4e3e-944e-d21cd250560f ack=true reason=
+runtime2-1  | 2026/12/29 16:07:23 point=T09 ns=62433933783 unix_ns=1798560443521217144 task=0af1fe6f-2878-4673-b88c-4e24f6935643 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 metric=load ns=216485 cold=false task=0af1fe6f-2878-4673-b88c-4e24f6935643 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 point=T10 ns=62434339691 unix_ns=1798560443521624212 input=smf-demo/SessionDataA/f51492fd-2a35-4187-9c5f-8b8333718a96
+runtime2-1  | 2026/12/29 16:07:23 metric=get ns=15302116 ref=smf-demo/SessionDataA/f51492fd-2a35-4187-9c5f-8b8333718a96
+runtime2-1  | 2026/12/29 16:07:23 point=T11 ns=62449982557 unix_ns=1798560443537265863 session=fault-279a25-burst1 input=smf-demo/SessionDataA/f51492fd-2a35-4187-9c5f-8b8333718a96
+runtime2-1  | 2026/12/29 16:07:23 point=T12 ns=62449990330 unix_ns=1798560443537273583 session=fault-279a25-burst1
+runtime2-1  | 2026/12/29 16:07:23 metric=put ns=42686570 ref=smf-demo/ResultDataB/fd97f23b-0388-4a5e-9e06-d5f9794e450a
+runtime2-1  | 2026/12/29 16:07:23 point=T13 ns=62492714241 unix_ns=1798560443579997523 session=fault-279a25-burst1 bucket=yunhe-v22 output=smf-demo/ResultDataB/fd97f23b-0388-4a5e-9e06-d5f9794e450a
+runtime2-1  | 2026/12/29 16:07:23 point=T14 ns=62492721915 unix_ns=1798560443580005364 task=0af1fe6f-2878-4673-b88c-4e24f6935643
+runtime2-1  | 2026/12/29 16:07:23 metric=execution ns=58808464 task=0af1fe6f-2878-4673-b88c-4e24f6935643
+runtime2-1  | 2026/12/29 16:07:23 point=T09 ns=62587370056 unix_ns=1798560443674653364 task=639c290c-ce44-4554-b0a7-cb48d17bd66e target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 metric=load ns=20149 cold=false task=639c290c-ce44-4554-b0a7-cb48d17bd66e source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 point=T10 ns=62587404639 unix_ns=1798560443674688305 input=smf-demo/SessionDataA/216a2c9d-75eb-4e34-bd7f-f48275b93587
+runtime2-1  | 2026/12/29 16:07:23 metric=get ns=3224854 ref=smf-demo/SessionDataA/216a2c9d-75eb-4e34-bd7f-f48275b93587
+runtime2-1  | 2026/12/29 16:07:23 point=T11 ns=62590725978 unix_ns=1798560443678009513 session=fault-279a25-burst3 input=smf-demo/SessionDataA/216a2c9d-75eb-4e34-bd7f-f48275b93587
+runtime2-1  | 2026/12/29 16:07:23 point=T12 ns=62590819369 unix_ns=1798560443678102851 session=fault-279a25-burst3
+runtime2-1  | 2026/12/29 16:07:23 point=T09 ns=62612024861 unix_ns=1798560443699308172 task=9f686103-ab90-4518-91db-4b4555ae7b73 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 metric=load ns=435885 cold=false task=9f686103-ab90-4518-91db-4b4555ae7b73 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 point=T10 ns=62612478051 unix_ns=1798560443699761605 input=smf-demo/SessionDataA/62b1fede-01b7-411f-a6fe-2f0b5c188305
+runtime2-1  | 2026/12/29 16:07:23 metric=get ns=12382361 ref=smf-demo/SessionDataA/62b1fede-01b7-411f-a6fe-2f0b5c188305
+runtime2-1  | 2026/12/29 16:07:23 point=T11 ns=62624884656 unix_ns=1798560443712167982 session=fault-279a25-burst5 input=smf-demo/SessionDataA/62b1fede-01b7-411f-a6fe-2f0b5c188305
+runtime2-1  | 2026/12/29 16:07:23 point=T12 ns=62624890630 unix_ns=1798560443712173912 session=fault-279a25-burst5
+runtime2-1  | 2026/12/29 16:07:23 metric=put ns=40089450 ref=smf-demo/ResultDataB/32d51c61-664f-4e38-833b-3698e06ae685
+runtime2-1  | 2026/12/29 16:07:23 point=T13 ns=62631048524 unix_ns=1798560443718331372 session=fault-279a25-burst3 bucket=yunhe-v22 output=smf-demo/ResultDataB/32d51c61-664f-4e38-833b-3698e06ae685
+runtime2-1  | 2026/12/29 16:07:23 point=T14 ns=62631048524 unix_ns=1798560443718331372 task=639c290c-ce44-4554-b0a7-cb48d17bd66e
+runtime2-1  | 2026/12/29 16:07:23 metric=execution ns=43702416 task=639c290c-ce44-4554-b0a7-cb48d17bd66e
+runtime2-1  | 2026/12/29 16:07:23 point=T09 ns=62648697079 unix_ns=1798560443735979927 task=3487180e-268f-4e87-95ee-62b21312a4dc target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 metric=load ns=0 cold=false task=3487180e-268f-4e87-95ee-62b21312a4dc source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 point=T10 ns=62648732710 unix_ns=1798560443736017578 input=smf-demo/SessionDataA/e5b6c54b-c548-4e6a-8d86-19c3fea140da
+runtime2-1  | 2026/12/29 16:07:23 metric=get ns=13261934 ref=smf-demo/SessionDataA/e5b6c54b-c548-4e6a-8d86-19c3fea140da
+runtime2-1  | 2026/12/29 16:07:23 point=T11 ns=62662012744 unix_ns=1798560443749295592 session=fault-279a25-burst7 input=smf-demo/SessionDataA/e5b6c54b-c548-4e6a-8d86-19c3fea140da
+runtime2-1  | 2026/12/29 16:07:23 point=T12 ns=62662023552 unix_ns=1798560443749306400 session=fault-279a25-burst7
+runtime2-1  | 2026/12/29 16:07:23 metric=put ns=38167027 ref=smf-demo/ResultDataB/6e83007d-1bd2-4d58-bdc9-04db4702e364
+runtime2-1  | 2026/12/29 16:07:23 point=T13 ns=62663080077 unix_ns=1798560443750363362 session=fault-279a25-burst5 bucket=yunhe-v22 output=smf-demo/ResultDataB/6e83007d-1bd2-4d58-bdc9-04db4702e364
+runtime2-1  | 2026/12/29 16:07:23 point=T14 ns=62663087036 unix_ns=1798560443750370468 task=9f686103-ab90-4518-91db-4b4555ae7b73
+runtime2-1  | 2026/12/29 16:07:23 metric=execution ns=51080570 task=9f686103-ab90-4518-91db-4b4555ae7b73
+runtime2-1  | 2026/12/29 16:07:23 point=T09 ns=62670437580 unix_ns=1798560443757720428 task=a1f3479f-d2f9-4e53-a3ce-35a3bf6de259 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 metric=load ns=23093 cold=false task=a1f3479f-d2f9-4e53-a3ce-35a3bf6de259 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 point=T10 ns=62670467571 unix_ns=1798560443757750419 input=smf-demo/SessionDataA/e3c50f10-c1d5-4761-9d1f-3a6f5d8716de
+runtime2-1  | 2026/12/29 16:07:23 metric=put ns=20493041 ref=smf-demo/ResultDataB/d5291e79-5b86-4681-94a2-11205138532e
+runtime2-1  | 2026/12/29 16:07:23 point=T13 ns=62682531018 unix_ns=1798560443769814291 session=fault-279a25-burst7 bucket=yunhe-v22 output=smf-demo/ResultDataB/d5291e79-5b86-4681-94a2-11205138532e
+runtime2-1  | 2026/12/29 16:07:23 point=T14 ns=62682538204 unix_ns=1798560443769821613 task=3487180e-268f-4e87-95ee-62b21312a4dc
+runtime2-1  | 2026/12/29 16:07:23 metric=execution ns=33861199 task=3487180e-268f-4e87-95ee-62b21312a4dc
+runtime2-1  | 2026/12/29 16:07:23 metric=get ns=14508245 ref=smf-demo/SessionDataA/e3c50f10-c1d5-4761-9d1f-3a6f5d8716de
+runtime2-1  | 2026/12/29 16:07:23 point=T11 ns=62685027884 unix_ns=1798560443772310732 session=fault-279a25-burst8 input=smf-demo/SessionDataA/e3c50f10-c1d5-4761-9d1f-3a6f5d8716de
+runtime2-1  | 2026/12/29 16:07:23 point=T12 ns=62685040367 unix_ns=1798560443772323215 session=fault-279a25-burst8
+runtime2-1  | 2026/12/29 16:07:23 metric=put ns=25559629 ref=smf-demo/ResultDataB/c1743c79-27f3-44ac-b89b-411304b38f03
+runtime2-1  | 2026/12/29 16:07:23 point=T13 ns=62710610426 unix_ns=1798560443797893274 session=fault-279a25-burst8 bucket=yunhe-v22 output=smf-demo/ResultDataB/c1743c79-27f3-44ac-b89b-411304b38f03
+runtime2-1  | 2026/12/29 16:07:23 point=T14 ns=62710957240 unix_ns=1798560443798240088 task=a1f3479f-d2f9-4e53-a3ce-35a3bf6de259
+runtime2-1  | 2026/12/29 16:07:23 metric=execution ns=40527148 task=a1f3479f-d2f9-4e53-a3ce-35a3bf6de259
+runtime2-1  | 2026/12/29 16:07:23 point=T09 ns=62750203712 unix_ns=1798560443837487015 task=412759c6-fb66-4990-8940-ce95c4dcab1b target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 metric=load ns=16603 cold=false task=412759c6-fb66-4990-8940-ce95c4dcab1b source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 point=T10 ns=62750230573 unix_ns=1798560443837514052 input=smf-demo/SessionDataA/c92281df-24a1-480e-8db1-8154186719af
+runtime2-1  | 2026/12/29 16:07:23 metric=get ns=6492341 ref=smf-demo/SessionDataA/c92281df-24a1-480e-8db1-8154186719af
+runtime2-1  | 2026/12/29 16:07:23 point=T11 ns=62756735706 unix_ns=1798560443844018554 session=fault-279a25-burst9 input=smf-demo/SessionDataA/c92281df-24a1-480e-8db1-8154186719af
+runtime2-1  | 2026/12/29 16:07:23 point=T12 ns=62756771145 unix_ns=1798560443844053993 session=fault-279a25-burst9
+runtime2-1  | 2026/12/29 16:07:23 metric=put ns=28873108 ref=smf-demo/ResultDataB/270604a5-b4ea-43e0-8941-97f89969920d
+runtime2-1  | 2026/12/29 16:07:23 point=T13 ns=62785833779 unix_ns=1798560443873117324 session=fault-279a25-burst9 bucket=yunhe-v22 output=smf-demo/ResultDataB/270604a5-b4ea-43e0-8941-97f89969920d
+runtime2-1  | 2026/12/29 16:07:23 point=T14 ns=62785842692 unix_ns=1798560443873126107 task=412759c6-fb66-4990-8940-ce95c4dcab1b
+runtime2-1  | 2026/12/29 16:07:23 metric=execution ns=35659972 task=412759c6-fb66-4990-8940-ce95c4dcab1b
+runtime2-1  | 2026/12/29 16:07:23 point=T09 ns=62811031352 unix_ns=1798560443898314200 task=d08fd4ed-6da7-4f43-82d4-2f683475279a target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 metric=load ns=24526 cold=false task=d08fd4ed-6da7-4f43-82d4-2f683475279a source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 point=T10 ns=62811064715 unix_ns=1798560443898350025 input=smf-demo/SessionDataA/d483a3c1-bba2-434b-87a7-54db3499eb10
+runtime2-1  | 2026/12/29 16:07:23 metric=get ns=4428611 ref=smf-demo/SessionDataA/d483a3c1-bba2-434b-87a7-54db3499eb10
+runtime2-1  | 2026/12/29 16:07:23 point=T11 ns=62815501967 unix_ns=1798560443902835935 session=fault-279a25-burst11 input=smf-demo/SessionDataA/d483a3c1-bba2-434b-87a7-54db3499eb10
+runtime2-1  | 2026/12/29 16:07:23 point=T12 ns=62815555819 unix_ns=1798560443902838667 session=fault-279a25-burst11
+runtime2-1  | 2026/12/29 16:07:23 metric=put ns=15285561 ref=smf-demo/ResultDataB/5e96d302-e857-4fe2-9992-14f4b42afed4
+runtime2-1  | 2026/12/29 16:07:23 point=T13 ns=62830891115 unix_ns=1798560443918174747 session=fault-279a25-burst11 bucket=yunhe-v22 output=smf-demo/ResultDataB/5e96d302-e857-4fe2-9992-14f4b42afed4
+runtime2-1  | 2026/12/29 16:07:23 point=T14 ns=62830893628 unix_ns=1798560443918176476 task=d08fd4ed-6da7-4f43-82d4-2f683475279a
+runtime2-1  | 2026/12/29 16:07:23 metric=execution ns=19993203 task=d08fd4ed-6da7-4f43-82d4-2f683475279a
+runtime2-1  | 2026/12/29 16:07:23 point=T09 ns=62896744529 unix_ns=1798560443984027873 task=92a124ed-b7db-4a9f-8959-d8ea3db23b8d target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 metric=load ns=15977 cold=false task=92a124ed-b7db-4a9f-8959-d8ea3db23b8d source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:23 point=T10 ns=62896769998 unix_ns=1798560443984053485 input=smf-demo/SessionDataA/dfd639e2-50ab-46b7-909c-1ca6fad4febf
+runtime2-1  | 2026/12/29 16:07:24 point=T09 ns=62914057531 unix_ns=1798560444001340793 task=13207655-5144-4c73-8ce9-c8c0a5b6e49e target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:24 metric=load ns=15484 cold=false task=13207655-5144-4c73-8ce9-c8c0a5b6e49e source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:24 point=T10 ns=62914081178 unix_ns=1798560444001364674 input=smf-demo/SessionDataA/32f82400-f2fd-41c1-930d-2bb682cae0e7
+runtime2-1  | 2026/12/29 16:07:24 metric=get ns=20331459 ref=smf-demo/SessionDataA/dfd639e2-50ab-46b7-909c-1ca6fad4febf
+runtime2-1  | 2026/12/29 16:07:24 point=T11 ns=62917125028 unix_ns=1798560444004408356 session=fault-279a25-burst13 input=smf-demo/SessionDataA/dfd639e2-50ab-46b7-909c-1ca6fad4febf
+runtime2-1  | 2026/12/29 16:07:24 point=T12 ns=62917130905 unix_ns=1798560444004414190 session=fault-279a25-burst13
+runtime2-1  | 2026/12/29 16:07:24 metric=get ns=23422067 ref=smf-demo/SessionDataA/32f82400-f2fd-41c1-930d-2bb682cae0e7
+runtime2-1  | 2026/12/29 16:07:24 point=T11 ns=62937526285 unix_ns=1798560444024809598 session=fault-279a25-burst15 input=smf-demo/SessionDataA/32f82400-f2fd-41c1-930d-2bb682cae0e7
+runtime2-1  | 2026/12/29 16:07:24 point=T12 ns=62937532018 unix_ns=1798560444024815317 session=fault-279a25-burst15
+runtime2-1  | 2026/12/29 16:07:24 metric=put ns=22913603 ref=smf-demo/ResultDataB/413af784-d10a-4042-bc46-b5cf7a953d33
+runtime2-1  | 2026/12/29 16:07:24 point=T13 ns=62940068625 unix_ns=1798560444027351987 session=fault-279a25-burst13 bucket=yunhe-v22 output=smf-demo/ResultDataB/413af784-d10a-4042-bc46-b5cf7a953d33
+runtime2-1  | 2026/12/29 16:07:24 point=T14 ns=62940075879 unix_ns=1798560444027359320 task=92a124ed-b7db-4a9f-8959-d8ea3db23b8d
+runtime2-1  | 2026/12/29 16:07:24 metric=execution ns=43355135 task=92a124ed-b7db-4a9f-8959-d8ea3db23b8d
+runtime2-1  | 2026/12/29 16:07:24 metric=put ns=32250994 ref=smf-demo/ResultDataB/8ae7d013-f773-455b-85cb-bcff946ac6b9
+runtime2-1  | 2026/12/29 16:07:24 point=T13 ns=62969792270 unix_ns=1798560444057075118 session=fault-279a25-burst15 bucket=yunhe-v22 output=smf-demo/ResultDataB/8ae7d013-f773-455b-85cb-bcff946ac6b9
+runtime2-1  | 2026/12/29 16:07:24 point=T14 ns=62969863099 unix_ns=1798560444057145947 task=13207655-5144-4c73-8ce9-c8c0a5b6e49e
+runtime2-1  | 2026/12/29 16:07:24 metric=execution ns=55821222 task=13207655-5144-4c73-8ce9-c8c0a5b6e49e
+runtime2-1  | 2026/12/29 16:07:24 point=T09 ns=63069271968 unix_ns=1798560444156555252 task=7a6fe6a3-fbee-4450-b449-007d87518d27 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:24 metric=load ns=17035 cold=false task=7a6fe6a3-fbee-4450-b449-007d87518d27 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:24 point=T10 ns=63069300150 unix_ns=1798560444156583622 input=smf-demo/SessionDataA/e29548af-04f1-42e3-beae-d2e2160f777f
+runtime2-1  | 2026/12/29 16:07:24 metric=get ns=7210795 ref=smf-demo/SessionDataA/e29548af-04f1-42e3-beae-d2e2160f777f
+runtime2-1  | 2026/12/29 16:07:24 point=T11 ns=63076554218 unix_ns=1798560444163837595 session=fault-279a25-burst18 input=smf-demo/SessionDataA/e29548af-04f1-42e3-beae-d2e2160f777f
+runtime2-1  | 2026/12/29 16:07:24 point=T12 ns=63076561609 unix_ns=1798560444163844877 session=fault-279a25-burst18
+runtime2-1  | 2026/12/29 16:07:24 point=T09 ns=63088475605 unix_ns=1798560444175758969 task=60383937-2ad0-448f-ae7d-2b4de3065a6b target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:24 metric=load ns=17843 cold=false task=60383937-2ad0-448f-ae7d-2b4de3065a6b source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=f836a1ee-d42f-4e3e-944e-d21cd250560f
+runtime2-1  | 2026/12/29 16:07:24 point=T10 ns=63088503689 unix_ns=1798560444175788961 input=smf-demo/SessionDataA/8bbbc43e-8c52-4eed-8e3a-917115e5858f
+runtime2-1  | 2026/12/29 16:07:24 metric=get ns=16739484 ref=smf-demo/SessionDataA/8bbbc43e-8c52-4eed-8e3a-917115e5858f
+runtime2-1  | 2026/12/29 16:07:24 point=T11 ns=63105266440 unix_ns=1798560444192549288 session=fault-279a25-burst20 input=smf-demo/SessionDataA/8bbbc43e-8c52-4eed-8e3a-917115e5858f
+runtime2-1  | 2026/12/29 16:07:24 point=T12 ns=63105275926 unix_ns=1798560444192558945 session=fault-279a25-burst20
+runtime2-1  | 2026/12/29 16:07:24 metric=put ns=30266229 ref=smf-demo/ResultDataB/415b66a8-03b2-4906-982f-1c27c31f0097
+runtime2-1  | 2026/12/29 16:07:24 point=T13 ns=63106839048 unix_ns=1798560444194121896 session=fault-279a25-burst18 bucket=yunhe-v22 output=smf-demo/ResultDataB/415b66a8-03b2-4906-982f-1c27c31f0097
+runtime2-1  | 2026/12/29 16:07:24 point=T14 ns=63106839048 unix_ns=1798560444194121896 task=7a6fe6a3-fbee-4450-b449-007d87518d27
+runtime2-1  | 2026/12/29 16:07:24 metric=execution ns=37609419 task=7a6fe6a3-fbee-4450-b449-007d87518d27
+runtime2-1  | 2026/12/29 16:07:24 metric=put ns=12674311 ref=smf-demo/ResultDataB/2f76fed3-779b-4374-85cb-5d740920a6e1
+runtime2-1  | 2026/12/29 16:07:24 point=T13 ns=63119944959 unix_ns=1798560444207228554 session=fault-279a25-burst20 bucket=yunhe-v22 output=smf-demo/ResultDataB/2f76fed3-779b-4374-85cb-5d740920a6e1
+runtime2-1  | 2026/12/29 16:07:24 point=T14 ns=63119960078 unix_ns=1798560444207243586 task=60383937-2ad0-448f-ae7d-2b4de3065a6b
+runtime2-1  | 2026/12/29 16:07:24 metric=execution ns=31507187 task=60383937-2ad0-448f-ae7d-2b4de3065a6b

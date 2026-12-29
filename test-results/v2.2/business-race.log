@@ -1,0 +1,10 @@
+go test -race -count=1 ./...
+ok  	github.com/10wvw01/business/business	1.084s
+?   	github.com/10wvw01/business/cmd/business-runtime	[no test files]
+?   	github.com/10wvw01/business/example	[no test files]
+ok  	github.com/10wvw01/business/example/plugin	1.017s
+?   	github.com/10wvw01/business/scripts/v21docker	[no test files]
+?   	github.com/10wvw01/business/scripts/v22kafka	[no test files]
+?   	github.com/10wvw01/business/scripts/v22kafka/audit	[no test files]
+ok  	github.com/10wvw01/business/tests/integration	2.525s
+exit=0

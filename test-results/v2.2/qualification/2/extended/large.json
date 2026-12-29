@@ -1,0 +1,1 @@
+{"services": {"runtime3": {"environment": {"KAFKA_INPUT_TOPIC": "qualified-extended", "KAFKA_INPUT_GROUP": "qualified-extended", "MESSAGE_DISPATCH_TIMEOUT": "5s"}}, "node3": {"environment": {"MESSAGE_DISPATCH_TIMEOUT": "5s"}}}}

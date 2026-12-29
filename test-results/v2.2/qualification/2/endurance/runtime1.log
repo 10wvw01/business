@@ -1,0 +1,51 @@
+2026/12/29 16:39:24 point=ingress ns=43575406946 unix_ns=1798562364446797128 session="steady-00000"
+2026/12/29 16:39:24 metric=put ns=15911422 ref=smf-demo/SessionDataA/192b3282-d5bc-435f-b7c0-f4323ec486b6
+2026/12/29 16:39:24 kafka ingress stored key="steady-00000" partition=0 offset=5523 ref=yunhe-v22/smf-demo/SessionDataA/192b3282-d5bc-435f-b7c0-f4323ec486b6
+2026/12/29 16:39:24 point=T16 ns=43613846049 unix_ns=1798562364485236231 message=7d385d6c-1851-44ed-9ae0-ba1077dc3b4e key=smf-demo/ResultDataB/27cb2418-ca3f-4f0b-a5f6-f0c4e78daff1
+2026/12/29 16:39:24 metric=get ns=4025007 ref=smf-demo/ResultDataB/27cb2418-ca3f-4f0b-a5f6-f0c4e78daff1
+2026/12/29 16:39:24 business callback received refs=1
+2026/12/29 16:39:24 callback_complete payload={"SessionID":"steady-00000","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/27cb2418-ca3f-4f0b-a5f6-f0c4e78daff1","type":"ResultDataB"}] at_unix_ns=1798562364489358596
+2026/12/29 16:39:24 message=7d385d6c-1851-44ed-9ae0-ba1077dc3b4e pid=1bda5923-0421-473c-9925-3bca39edb5fc ack=true reason=
+gc 4 @51.814s 0%: 0.041+5.7+0.007 ms clock, 0.083+0.089/1.6/8.9+0.014 ms cpu, 7->7->4 MB, 9 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:39:39 point=ingress ns=58286100352 unix_ns=1798562379157491018 session="steady-00003"
+2026/12/29 16:39:39 metric=put ns=15100969 ref=smf-demo/SessionDataA/765434ab-0fae-49a7-9af8-b57a39fd8895
+2026/12/29 16:39:39 kafka ingress stored key="steady-00003" partition=0 offset=5524 ref=yunhe-v22/smf-demo/SessionDataA/765434ab-0fae-49a7-9af8-b57a39fd8895
+2026/12/29 16:39:39 point=T16 ns=58326718294 unix_ns=1798562379198109256 message=6df1129f-8274-47f2-b619-25d8fe41fe51 key=smf-demo/ResultDataB/4ca19503-0078-4645-944b-481bbadb935e
+2026/12/29 16:39:39 metric=get ns=5561395 ref=smf-demo/ResultDataB/4ca19503-0078-4645-944b-481bbadb935e
+2026/12/29 16:39:39 business callback received refs=1
+2026/12/29 16:39:39 callback_complete payload={"SessionID":"steady-00003","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/4ca19503-0078-4645-944b-481bbadb935e","type":"ResultDataB"}] at_unix_ns=1798562379203717934
+2026/12/29 16:39:39 message=6df1129f-8274-47f2-b619-25d8fe41fe51 pid=1bda5923-0421-473c-9925-3bca39edb5fc ack=true reason=
+gc 5 @71.114s 0%: 0.042+3.6+0.007 ms clock, 0.085+0.081/1.5/3.6+0.014 ms cpu, 7->7->4 MB, 9 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:39:54 point=ingress ns=73287034427 unix_ns=1798562394158425153 session="steady-00006"
+2026/12/29 16:39:54 metric=put ns=7006507 ref=smf-demo/SessionDataA/ffe5e809-6a7d-4cb9-9b59-dcba2db1bfa1
+2026/12/29 16:39:54 kafka ingress stored key="steady-00006" partition=0 offset=5525 ref=yunhe-v22/smf-demo/SessionDataA/ffe5e809-6a7d-4cb9-9b59-dcba2db1bfa1
+2026/12/29 16:39:54 point=T16 ns=73310149015 unix_ns=1798562394181539197 message=86ab6785-b1f7-4ef2-a378-3e9bc7101293 key=smf-demo/ResultDataB/d77cbbb4-3d15-4072-8f84-43d0850b18b3
+2026/12/29 16:39:54 metric=get ns=4700497 ref=smf-demo/ResultDataB/d77cbbb4-3d15-4072-8f84-43d0850b18b3
+2026/12/29 16:39:54 business callback received refs=1
+2026/12/29 16:39:54 callback_complete payload={"SessionID":"steady-00006","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/d77cbbb4-3d15-4072-8f84-43d0850b18b3","type":"ResultDataB"}] at_unix_ns=1798562394186291535
+2026/12/29 16:39:54 message=86ab6785-b1f7-4ef2-a378-3e9bc7101293 pid=1bda5923-0421-473c-9925-3bca39edb5fc ack=true reason=
+2026/12/29 16:40:09 point=ingress ns=88284882505 unix_ns=1798562409156273541 session="steady-00009"
+2026/12/29 16:40:09 metric=put ns=7343876 ref=smf-demo/SessionDataA/f80a54ba-4aba-485c-a0c3-7df270a02746
+2026/12/29 16:40:09 kafka ingress stored key="steady-00009" partition=0 offset=5526 ref=yunhe-v22/smf-demo/SessionDataA/f80a54ba-4aba-485c-a0c3-7df270a02746
+2026/12/29 16:40:09 point=T16 ns=88306683431 unix_ns=1798562409178074318 message=39002b2b-2c7c-4d46-82fb-2ce7d2fac5f0 key=smf-demo/ResultDataB/b8fa36f8-a019-476e-87bb-bfc00dbc55ea
+2026/12/29 16:40:09 metric=get ns=3050449 ref=smf-demo/ResultDataB/b8fa36f8-a019-476e-87bb-bfc00dbc55ea
+2026/12/29 16:40:09 business callback received refs=1
+2026/12/29 16:40:09 callback_complete payload={"SessionID":"steady-00009","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/b8fa36f8-a019-476e-87bb-bfc00dbc55ea","type":"ResultDataB"}] at_unix_ns=1798562409181528910
+2026/12/29 16:40:09 message=39002b2b-2c7c-4d46-82fb-2ce7d2fac5f0 pid=1bda5923-0421-473c-9925-3bca39edb5fc ack=true reason=
+gc 6 @90.214s 0%: 0.043+3.4+0.006 ms clock, 0.086+0.079/0.89/4.5+0.012 ms cpu, 7->7->4 MB, 9 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:40:24 point=ingress ns=103286846654 unix_ns=1798562424158237354 session="steady-00012"
+2026/12/29 16:40:24 metric=put ns=9049070 ref=smf-demo/SessionDataA/b5c94ea2-38fe-40bd-8425-453505b54fa8
+2026/12/29 16:40:24 kafka ingress stored key="steady-00012" partition=0 offset=5527 ref=yunhe-v22/smf-demo/SessionDataA/b5c94ea2-38fe-40bd-8425-453505b54fa8
+2026/12/29 16:40:24 point=T16 ns=103318803931 unix_ns=1798562424190194699 message=33c6b7cc-ca01-43b4-a474-171381cdd90b key=smf-demo/ResultDataB/70625bc5-559c-4eb3-96cd-837c69179c3a
+2026/12/29 16:40:24 metric=get ns=6405673 ref=smf-demo/ResultDataB/70625bc5-559c-4eb3-96cd-837c69179c3a
+2026/12/29 16:40:24 business callback received refs=1
+2026/12/29 16:40:24 callback_complete payload={"SessionID":"steady-00012","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/70625bc5-559c-4eb3-96cd-837c69179c3a","type":"ResultDataB"}] at_unix_ns=1798562424196665813
+2026/12/29 16:40:24 message=33c6b7cc-ca01-43b4-a474-171381cdd90b pid=1bda5923-0421-473c-9925-3bca39edb5fc ack=true reason=
+gc 7 @110.014s 0%: 0.061+4.2+0.006 ms clock, 0.12+0/2.4/4.7+0.013 ms cpu, 7->7->4 MB, 9 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:40:39 point=ingress ns=118286991246 unix_ns=1798562439158381945 session="steady-00015"
+2026/12/29 16:40:39 metric=put ns=13278827 ref=smf-demo/SessionDataA/ccfcd5b3-7bf8-4a7f-9d69-75cef115200f
+2026/12/29 16:40:39 kafka ingress stored key="steady-00015" partition=0 offset=5528 ref=yunhe-v22/smf-demo/SessionDataA/ccfcd5b3-7bf8-4a7f-9d69-75cef115200f
+2026/12/29 16:40:39 point=T16 ns=118319574388 unix_ns=1798562439190965151 message=65807511-f713-4ead-82ef-935fb91bf8ab key=smf-demo/ResultDataB/cf864650-05dd-4ea5-9428-a20078d3415e
+2026/12/29 16:40:39 metric=get ns=7188502 ref=smf-demo/ResultDataB/cf864650-05dd-4ea5-9428-a20078d3415e
+2026/12/29 16:40:39 business callback received refs=1
+2026/12/29 16:40:39 callback_complete payload={"SessionID":"steady-00015","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/cf864650-05dd-4ea5-9428-a20078d3415e","type":"ResultDataB"}] at_unix_ns=1798562439198203139

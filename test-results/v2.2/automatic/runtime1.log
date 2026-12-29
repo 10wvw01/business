@@ -1,0 +1,25 @@
+runtime1-1  | 2026/12/29 16:10:14 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node1.sock ID:runtime-node1 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+runtime1-1  | 2026/12/29 16:10:14 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+runtime1-1  | 2026/12/29 16:10:14 listen=/run/pheromone/ipc/runtime/runtime-node1.sock mode=0660
+runtime1-1  | [2m4:10PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mMP9gELjsnYwxZ4erm7sj4e [2mid=[0mMP9gELjsnYwxZ4erm7sj4e
+runtime1-1  | 2026/12/29 16:10:14 kafka ingress subscribed topic=business-input-node1 group=business-ingress-node1
+runtime1-1  | 2026/12/29 16:10:14 so=libvoicetask.so sha256=1a719ba90e3ca1170604a6d943255b45a711a0fba4db7252458c180b98e09d8e
+runtime1-1  | 2026/12/29 16:10:14 registered identity={RuntimeIdentity:{SchedulerEpoch:d718743e-e2df-452a-a7fb-3862c7826de4 ProcessID:31bc5488-7d99-4f40-881f-c68b84b6fd0c RuntimeID:runtime-node1} Interval:100000000}
+runtime1-1  | 2026/12/29 16:10:34 point=ingress ns=20880041910 unix_ns=1798560634929545694 session="fault-76c6b8-before0"
+runtime1-1  | 2026/12/29 16:10:34 metric=put ns=19667105 ref=smf-demo/SessionDataA/8881fa4e-a46d-4787-a54d-f4b6f6c81d52
+runtime1-1  | 2026/12/29 16:10:34 kafka ingress stored key="fault-76c6b8-before0" partition=0 offset=28 ref=yunhe-v22/smf-demo/SessionDataA/8881fa4e-a46d-4787-a54d-f4b6f6c81d52
+runtime1-1  | 2026/12/29 16:10:35 point=T16 ns=21029927296 unix_ns=1798560635079431171 message=3933554a-8163-4f75-b669-c4fcf2fc3c2c key=smf-demo/ResultDataB/b4aab503-ec1e-4ac6-9078-489b259abe50
+runtime1-1  | 2026/12/29 16:10:35 metric=get ns=4677516 ref=smf-demo/ResultDataB/b4aab503-ec1e-4ac6-9078-489b259abe50
+runtime1-1  | 2026/12/29 16:10:35 business callback received refs=1
+runtime1-1  | 2026/12/29 16:10:35 callback_complete payload={"SessionID":"fault-76c6b8-before0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/b4aab503-ec1e-4ac6-9078-489b259abe50","type":"ResultDataB"}] at_unix_ns=1798560635084191740
+runtime1-1  | 2026/12/29 16:10:35 message=3933554a-8163-4f75-b669-c4fcf2fc3c2c pid=31bc5488-7d99-4f40-881f-c68b84b6fd0c ack=true reason=
+runtime1-1  | 2026/12/29 16:10:37 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp 172.18.0.2:9092: connect: connection refused
+runtime1-1  | 2026/12/29 16:10:47 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+runtime1-1  | 2026/12/29 16:11:32 point=ingress ns=77969695211 unix_ns=1798560692019198454 session="fault-76c6b8-recovered10"
+runtime1-1  | 2026/12/29 16:11:32 metric=put ns=34720371 ref=smf-demo/SessionDataA/0a2741af-7c14-4938-9e87-581abe40f318
+runtime1-1  | 2026/12/29 16:11:32 kafka ingress stored key="fault-76c6b8-recovered10" partition=0 offset=29 ref=yunhe-v22/smf-demo/SessionDataA/0a2741af-7c14-4938-9e87-581abe40f318
+runtime1-1  | 2026/12/29 16:11:32 point=T16 ns=78189511598 unix_ns=1798560692239015511 message=fa6ee37b-039e-4893-9c2b-11c9d75b0143 key=smf-demo/ResultDataB/7ac74bca-5668-4fe6-a376-76957b8911e8
+runtime1-1  | 2026/12/29 16:11:32 metric=get ns=4392251 ref=smf-demo/ResultDataB/7ac74bca-5668-4fe6-a376-76957b8911e8
+runtime1-1  | 2026/12/29 16:11:32 business callback received refs=1
+runtime1-1  | 2026/12/29 16:11:32 callback_complete payload={"SessionID":"fault-76c6b8-recovered10","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/7ac74bca-5668-4fe6-a376-76957b8911e8","type":"ResultDataB"}] at_unix_ns=1798560692243615938
+runtime1-1  | 2026/12/29 16:11:32 message=fa6ee37b-039e-4893-9c2b-11c9d75b0143 pid=31bc5488-7d99-4f40-881f-c68b84b6fd0c ack=true reason=

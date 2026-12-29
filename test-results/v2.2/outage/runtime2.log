@@ -1,0 +1,9 @@
+runtime2-1  | 2026/12/29 16:08:30 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node2.sock ID:runtime-node2 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+runtime2-1  | 2026/12/29 16:08:30 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+runtime2-1  | 2026/12/29 16:08:30 listen=/run/pheromone/ipc/runtime/runtime-node2.sock mode=0660
+runtime2-1  | [2m4:08PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0meWNwKwmoHDbivFdqsfgndK [2mid=[0meWNwKwmoHDbivFdqsfgndK
+runtime2-1  | 2026/12/29 16:08:30 kafka ingress subscribed topic=business-input-node2 group=business-ingress-node2
+runtime2-1  | 2026/12/29 16:08:30 so=libvoicetask.so sha256=f609e286888d3d27548981f8c2542407c6cd458c8939bed4bd2ba9f337c3b658
+runtime2-1  | 2026/12/29 16:08:30 registered identity={RuntimeIdentity:{SchedulerEpoch:7d24354c-90a5-472c-89f0-e6c864261f45 ProcessID:3d6071f7-8bea-431d-b67d-69f71728b8e8 RuntimeID:runtime-node2} Interval:100000000}
+runtime2-1  | 2026/12/29 16:08:56 business ingress stopped: failed to dial: failed to open connection to kafka:9092: dial tcp 172.18.0.2:9092: connect: connection refused
+runtime2-1  | 2026/12/29 16:08:56 failed to dial: failed to open connection to kafka:9092: dial tcp 172.18.0.2:9092: connect: connection refused

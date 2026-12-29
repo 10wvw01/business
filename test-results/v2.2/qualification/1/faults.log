@@ -1,0 +1,151 @@
+['fault-20ad39-burst0', 'fault-20ad39-burst1', 'fault-20ad39-burst2', 'fault-20ad39-burst3', 'fault-20ad39-burst4', 'fault-20ad39-burst5', 'fault-20ad39-burst6', 'fault-20ad39-burst7', 'fault-20ad39-burst8', 'fault-20ad39-burst9', 'fault-20ad39-burst10', 'fault-20ad39-burst11', 'fault-20ad39-burst12', 'fault-20ad39-burst13', 'fault-20ad39-burst14', 'fault-20ad39-burst15', 'fault-20ad39-burst16', 'fault-20ad39-burst17', 'fault-20ad39-burst18', 'fault-20ad39-burst19', 'fault-20ad39-burst20', 'fault-20ad39-burst21', 'fault-20ad39-burst22', 'fault-20ad39-burst23'] 1798561793651484597 1798561793659260997 <nil>
+1798561802124412120 ('stop', 'runtime3', 'node3', 'pool3')
+ Container yunhe-qualification-runtime3-1  Stopping
+ Container yunhe-qualification-runtime3-1  Stopped
+ Container yunhe-qualification-node3-1  Stopping
+ Container yunhe-qualification-node3-1  Stopped
+ Container yunhe-qualification-pool3-1  Stopping
+ Container yunhe-qualification-pool3-1  Stopped
+
+1798561813935926623 ('ps', '-a')
+NAME                                IMAGE                                                                                      COMMAND                  SERVICE       CREATED              STATUS                          PORTS
+yunhe-qualification-init-volume-1   apache/kafka:3.9.1                                                                         "chown 1000:1000 /vo…"   init-volume   About a minute ago   Exited (0) About a minute ago   
+yunhe-qualification-kafka-1         apache/kafka:3.9.1                                                                         "/__cacert_entrypoin…"   kafka         About a minute ago   Up About a minute               9092/tcp, 127.0.0.1:19092->19092/tcp
+yunhe-qualification-minio-1         chainguard/minio@sha256:e8f093ed06f689c29bc6eb714971b0ccbf9134b564a8dea129df3d7acfad55ab   "/usr/bin/minio serv…"   minio         About a minute ago   Up About a minute               127.0.0.1:19000->9000/tcp
+yunhe-qualification-node1-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node1         59 seconds ago       Up 54 seconds (healthy)         
+yunhe-qualification-node2-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node2         59 seconds ago       Up 54 seconds (healthy)         
+yunhe-qualification-node3-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node3         59 seconds ago       Exited (0) 11 seconds ago       
+yunhe-qualification-pool1-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool1         59 seconds ago       Up 57 seconds (healthy)         
+yunhe-qualification-pool2-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool2         59 seconds ago       Up 57 seconds (healthy)         
+yunhe-qualification-pool3-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool3         59 seconds ago       Exited (0) 11 seconds ago       
+yunhe-qualification-runtime1-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime1      58 seconds ago       Up 52 seconds (healthy)         
+yunhe-qualification-runtime2-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime2      58 seconds ago       Up 52 seconds (healthy)         
+yunhe-qualification-runtime3-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime3      58 seconds ago       Exited (0) 11 seconds ago
+['fault-20ad39-survivor0'] 1798561814132147901 1798561814141191559 <nil>
+runtime1-1  | 2026/12/29 16:30:14 callback_complete payload={"SessionID":"fault-20ad39-survivor0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/33b8cfd0-9566-417c-9234-3087f3d7f1b7","type":"ResultDataB"}] at_unix_ns=1798561814185509679
+1798561814336255098 ('stop', 'runtime2', 'node2', 'pool2')
+ Container yunhe-qualification-runtime2-1  Stopping
+ Container yunhe-qualification-runtime2-1  Stopped
+ Container yunhe-qualification-node2-1  Stopping
+ Container yunhe-qualification-node2-1  Stopped
+ Container yunhe-qualification-pool2-1  Stopping
+ Container yunhe-qualification-pool2-1  Stopped
+
+1798561826026670372 ('ps', '-a')
+NAME                                IMAGE                                                                                      COMMAND                  SERVICE       CREATED              STATUS                          PORTS
+yunhe-qualification-init-volume-1   apache/kafka:3.9.1                                                                         "chown 1000:1000 /vo…"   init-volume   About a minute ago   Exited (0) About a minute ago   
+yunhe-qualification-kafka-1         apache/kafka:3.9.1                                                                         "/__cacert_entrypoin…"   kafka         About a minute ago   Up About a minute               9092/tcp, 127.0.0.1:19092->19092/tcp
+yunhe-qualification-minio-1         chainguard/minio@sha256:e8f093ed06f689c29bc6eb714971b0ccbf9134b564a8dea129df3d7acfad55ab   "/usr/bin/minio serv…"   minio         About a minute ago   Up About a minute               127.0.0.1:19000->9000/tcp
+yunhe-qualification-node1-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node1         About a minute ago   Up About a minute (healthy)     
+yunhe-qualification-node2-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node2         About a minute ago   Exited (0) 11 seconds ago       
+yunhe-qualification-node3-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node3         About a minute ago   Exited (0) 23 seconds ago       
+yunhe-qualification-pool1-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool1         About a minute ago   Up About a minute (healthy)     
+yunhe-qualification-pool2-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool2         About a minute ago   Exited (0) 11 seconds ago       
+yunhe-qualification-pool3-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool3         About a minute ago   Exited (0) 23 seconds ago       
+yunhe-qualification-runtime1-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime1      About a minute ago   Up About a minute (healthy)     
+yunhe-qualification-runtime2-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime2      About a minute ago   Exited (0) 11 seconds ago       
+yunhe-qualification-runtime3-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime3      About a minute ago   Exited (0) 23 seconds ago
+['fault-20ad39-starved0'] 1798561826227026354 1798561826234842493 <nil>
+1798561829236764325 ('-f', '/home/ubuntu/codes/yunhe/business/test-results/v2.2/qualification/1/queue.json', 'up', '-d', '--wait', 'runtime2')
+ Container yunhe-qualification-runtime2-1  Recreate
+ Container yunhe-qualification-runtime2-1  Recreated
+ Container yunhe-qualification-pool2-1  Starting
+ Container yunhe-qualification-pool2-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Starting
+ Container yunhe-qualification-node2-1  Started
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Starting
+ Container yunhe-qualification-runtime2-1  Started
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+
+runtime2-1  | 2026/12/29 16:30:35 queue_barrier=full
+['fault-20ad39-full0'] 1798561842969231381 1798561842977253816 <nil>
+1798561845979680115 ('exec', '-T', 'runtime2', '/bin/busybox', 'touch', '/tmp/release')
+
+runtime2-1  | 2026/12/29 16:30:46 queue_barrier=released
+['fault-20ad39-released0'] 1798561847300089214 1798561847317205232 <nil>
+runtime2-1  | 2026/12/29 16:30:47 callback_complete payload={"SessionID":"fault-20ad39-released0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/a72293aa-7ef7-4067-86db-ff5940332176","type":"ResultDataB"}] at_unix_ns=1798561847354631530
+1798561849471231633 ('up', '-d', '--wait', 'runtime1', 'runtime2', 'runtime3')
+ Container yunhe-qualification-pool2-1  Running
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-node2-1  Running
+ Container yunhe-qualification-runtime2-1  Recreate
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-runtime2-1  Recreated
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Starting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool3-1  Started
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Starting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime2-1  Started
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Starting
+ Container yunhe-qualification-node3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+
+1798561866211021869 ('stop', 'kafka')
+ Container yunhe-qualification-kafka-1  Stopping
+ Container yunhe-qualification-kafka-1  Stopped
+
+1798561867778047742 ('ps', '-a')
+NAME                                IMAGE                                                                                      COMMAND                  SERVICE       CREATED              STATUS                                PORTS
+yunhe-qualification-init-volume-1   apache/kafka:3.9.1                                                                         "chown 1000:1000 /vo…"   init-volume   2 minutes ago        Exited (0) 2 minutes ago              
+yunhe-qualification-kafka-1         apache/kafka:3.9.1                                                                         "/__cacert_entrypoin…"   kafka         2 minutes ago        Exited (143) Less than a second ago   
+yunhe-qualification-minio-1         chainguard/minio@sha256:e8f093ed06f689c29bc6eb714971b0ccbf9134b564a8dea129df3d7acfad55ab   "/usr/bin/minio serv…"   minio         2 minutes ago        Up 2 minutes                          127.0.0.1:19000->9000/tcp
+yunhe-qualification-node1-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node1         About a minute ago   Up About a minute (healthy)           
+yunhe-qualification-node2-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node2         About a minute ago   Up 35 seconds (healthy)               
+yunhe-qualification-node3-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node3         About a minute ago   Up 15 seconds (healthy)               
+yunhe-qualification-pool1-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool1         About a minute ago   Up About a minute (healthy)           
+yunhe-qualification-pool2-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool2         About a minute ago   Up 38 seconds (healthy)               
+yunhe-qualification-pool3-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool3         About a minute ago   Up 17 seconds (healthy)               
+yunhe-qualification-runtime1-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime1      About a minute ago   Up About a minute (healthy)           
+yunhe-qualification-runtime2-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime2      19 seconds ago       Up 16 seconds (healthy)               
+yunhe-qualification-runtime3-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime3      About a minute ago   Up 12 seconds (healthy)
+['fault-20ad39-offline0'] 1798561868026938387 1798561868027588257 dial tcp 127.0.0.1:19092: connect: connection refused
+1798561868029278865 ('start', 'kafka')
+ Container yunhe-qualification-init-volume-1  Starting
+ Container yunhe-qualification-init-volume-1  Started
+ Container yunhe-qualification-init-volume-1  Waiting
+ Container yunhe-qualification-init-volume-1  Exited
+ Container yunhe-qualification-kafka-1  Starting
+ Container yunhe-qualification-kafka-1  Started
+
+['fault-20ad39-recover0'] 1798561881187290620 1798561881229061402 <nil>
+runtime1-1  | 2026/12/29 16:31:46 callback_complete payload={"SessionID":"fault-20ad39-recover0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/b79c5dff-2408-4118-b0f0-af3105cd082a","type":"ResultDataB"}] at_unix_ns=1798561906853614595

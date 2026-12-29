@@ -1,0 +1,1 @@
+{"services": {"runtime3": {"environment": {"KAFKA_INPUT_TOPIC": "qualified-large", "KAFKA_INPUT_GROUP": "large-only"}}}}

@@ -1,0 +1,151 @@
+['fault-279a25-burst0', 'fault-279a25-burst1', 'fault-279a25-burst2', 'fault-279a25-burst3', 'fault-279a25-burst4', 'fault-279a25-burst5', 'fault-279a25-burst6', 'fault-279a25-burst7', 'fault-279a25-burst8', 'fault-279a25-burst9', 'fault-279a25-burst10', 'fault-279a25-burst11', 'fault-279a25-burst12', 'fault-279a25-burst13', 'fault-279a25-burst14', 'fault-279a25-burst15', 'fault-279a25-burst16', 'fault-279a25-burst17', 'fault-279a25-burst18', 'fault-279a25-burst19', 'fault-279a25-burst20', 'fault-279a25-burst21', 'fault-279a25-burst22', 'fault-279a25-burst23'] 1798560443443889052 1798560443457506315 <nil>
+1798560454678175472 ('stop', 'runtime3', 'node3', 'pool3')
+ Container yunhe-v22-kafka-runtime3-1  Stopping
+ Container yunhe-v22-kafka-runtime3-1  Stopped
+ Container yunhe-v22-kafka-node3-1  Stopping
+ Container yunhe-v22-kafka-node3-1  Stopped
+ Container yunhe-v22-kafka-pool3-1  Stopping
+ Container yunhe-v22-kafka-pool3-1  Stopped
+
+1798560467135970798 ('ps', '-a')
+NAME                            IMAGE                                                                                      COMMAND                  SERVICE       CREATED              STATUS                          PORTS
+yunhe-v22-kafka-init-volume-1   apache/kafka:3.9.1                                                                         "chown 1000:1000 /vo…"   init-volume   3 minutes ago        Exited (0) About a minute ago   
+yunhe-v22-kafka-kafka-1         apache/kafka:3.9.1                                                                         "/__cacert_entrypoin…"   kafka         4 minutes ago        Up 3 minutes                    9092/tcp, 127.0.0.1:19092->19092/tcp
+yunhe-v22-kafka-minio-1         chainguard/minio@sha256:e8f093ed06f689c29bc6eb714971b0ccbf9134b564a8dea129df3d7acfad55ab   "/usr/bin/minio serv…"   minio         4 minutes ago        Up 4 minutes                    127.0.0.1:19000->9000/tcp
+yunhe-v22-kafka-node1-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node1         About a minute ago   Up About a minute (healthy)     
+yunhe-v22-kafka-node2-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node2         About a minute ago   Up About a minute (healthy)     
+yunhe-v22-kafka-node3-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node3         About a minute ago   Exited (0) 11 seconds ago       
+yunhe-v22-kafka-pool1-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool1         About a minute ago   Up About a minute (healthy)     
+yunhe-v22-kafka-pool2-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool2         About a minute ago   Up About a minute (healthy)     
+yunhe-v22-kafka-pool3-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool3         About a minute ago   Exited (0) 11 seconds ago       
+yunhe-v22-kafka-runtime1-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime1      About a minute ago   Up About a minute (healthy)     
+yunhe-v22-kafka-runtime2-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime2      About a minute ago   Up About a minute (healthy)     
+yunhe-v22-kafka-runtime3-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime3      About a minute ago   Exited (0) 12 seconds ago
+['fault-279a25-survivor0'] 1798560467550796812 1798560467566080777 <nil>
+runtime1-1  | 2026/12/29 16:07:47 callback_complete payload={"SessionID":"fault-279a25-survivor0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/9656eb3e-ce9f-4ed0-8f95-8ffe1ad5a40a","type":"ResultDataB"}] at_unix_ns=1798560467603307909
+1798560468149250687 ('stop', 'runtime2', 'node2', 'pool2')
+ Container yunhe-v22-kafka-runtime2-1  Stopping
+ Container yunhe-v22-kafka-runtime2-1  Stopped
+ Container yunhe-v22-kafka-node2-1  Stopping
+ Container yunhe-v22-kafka-node2-1  Stopped
+ Container yunhe-v22-kafka-pool2-1  Stopping
+ Container yunhe-v22-kafka-pool2-1  Stopped
+
+1798560480270174502 ('ps', '-a')
+NAME                            IMAGE                                                                                      COMMAND                  SERVICE       CREATED              STATUS                          PORTS
+yunhe-v22-kafka-init-volume-1   apache/kafka:3.9.1                                                                         "chown 1000:1000 /vo…"   init-volume   4 minutes ago        Exited (0) About a minute ago   
+yunhe-v22-kafka-kafka-1         apache/kafka:3.9.1                                                                         "/__cacert_entrypoin…"   kafka         4 minutes ago        Up 4 minutes                    9092/tcp, 127.0.0.1:19092->19092/tcp
+yunhe-v22-kafka-minio-1         chainguard/minio@sha256:e8f093ed06f689c29bc6eb714971b0ccbf9134b564a8dea129df3d7acfad55ab   "/usr/bin/minio serv…"   minio         4 minutes ago        Up 4 minutes                    127.0.0.1:19000->9000/tcp
+yunhe-v22-kafka-node1-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node1         About a minute ago   Up About a minute (healthy)     
+yunhe-v22-kafka-node2-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node2         About a minute ago   Exited (0) 11 seconds ago       
+yunhe-v22-kafka-node3-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node3         About a minute ago   Exited (0) 24 seconds ago       
+yunhe-v22-kafka-pool1-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool1         About a minute ago   Up About a minute (healthy)     
+yunhe-v22-kafka-pool2-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool2         About a minute ago   Exited (0) 11 seconds ago       
+yunhe-v22-kafka-pool3-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool3         About a minute ago   Exited (0) 24 seconds ago       
+yunhe-v22-kafka-runtime1-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime1      About a minute ago   Up About a minute (healthy)     
+yunhe-v22-kafka-runtime2-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime2      About a minute ago   Exited (0) 12 seconds ago       
+yunhe-v22-kafka-runtime3-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime3      About a minute ago   Exited (0) 25 seconds ago
+['fault-279a25-starved0'] 1798560480711140174 1798560480720193706 <nil>
+1798560483726560807 ('-f', '/home/ubuntu/codes/yunhe/business/test-results/v2.2/queue.json', 'up', '-d', '--wait', 'runtime2')
+ Container yunhe-v22-kafka-runtime2-1  Recreate
+ Container yunhe-v22-kafka-runtime2-1  Recreated
+ Container yunhe-v22-kafka-pool2-1  Starting
+ Container yunhe-v22-kafka-pool2-1  Started
+ Container yunhe-v22-kafka-pool2-1  Waiting
+ Container yunhe-v22-kafka-pool2-1  Healthy
+ Container yunhe-v22-kafka-node2-1  Starting
+ Container yunhe-v22-kafka-node2-1  Started
+ Container yunhe-v22-kafka-node2-1  Waiting
+ Container yunhe-v22-kafka-node2-1  Healthy
+ Container yunhe-v22-kafka-runtime2-1  Starting
+ Container yunhe-v22-kafka-runtime2-1  Started
+ Container yunhe-v22-kafka-runtime2-1  Waiting
+ Container yunhe-v22-kafka-pool2-1  Waiting
+ Container yunhe-v22-kafka-node2-1  Waiting
+ Container yunhe-v22-kafka-pool2-1  Healthy
+ Container yunhe-v22-kafka-node2-1  Healthy
+ Container yunhe-v22-kafka-runtime2-1  Healthy
+
+runtime2-1  | 2026/12/29 16:08:10 queue_barrier=full
+['fault-279a25-full0'] 1798560498765505892 1798560498778152930 <nil>
+1798560501785239850 ('exec', '-T', 'runtime2', '/bin/busybox', 'touch', '/tmp/release')
+
+runtime2-1  | 2026/12/29 16:08:22 queue_barrier=released
+['fault-279a25-released0'] 1798560503724681810 1798560503742037217 <nil>
+runtime2-1  | 2026/12/29 16:08:23 callback_complete payload={"SessionID":"fault-279a25-released0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/26914145-61c4-4506-b445-9739798062b6","type":"ResultDataB"}] at_unix_ns=1798560503783262034
+1798560508125833253 ('up', '-d', '--wait', 'runtime1', 'runtime2', 'runtime3')
+ Container yunhe-v22-kafka-pool2-1  Running
+ Container yunhe-v22-kafka-node2-1  Running
+ Container yunhe-v22-kafka-runtime2-1  Recreate
+ Container yunhe-v22-kafka-pool1-1  Running
+ Container yunhe-v22-kafka-node1-1  Running
+ Container yunhe-v22-kafka-runtime1-1  Running
+ Container yunhe-v22-kafka-runtime2-1  Recreated
+ Container yunhe-v22-kafka-pool3-1  Starting
+ Container yunhe-v22-kafka-pool2-1  Waiting
+ Container yunhe-v22-kafka-pool1-1  Waiting
+ Container yunhe-v22-kafka-pool3-1  Started
+ Container yunhe-v22-kafka-pool3-1  Waiting
+ Container yunhe-v22-kafka-pool2-1  Healthy
+ Container yunhe-v22-kafka-node2-1  Waiting
+ Container yunhe-v22-kafka-pool1-1  Healthy
+ Container yunhe-v22-kafka-node1-1  Waiting
+ Container yunhe-v22-kafka-node2-1  Healthy
+ Container yunhe-v22-kafka-runtime2-1  Starting
+ Container yunhe-v22-kafka-node1-1  Healthy
+ Container yunhe-v22-kafka-runtime2-1  Started
+ Container yunhe-v22-kafka-pool3-1  Healthy
+ Container yunhe-v22-kafka-node3-1  Starting
+ Container yunhe-v22-kafka-node3-1  Started
+ Container yunhe-v22-kafka-node3-1  Waiting
+ Container yunhe-v22-kafka-node3-1  Healthy
+ Container yunhe-v22-kafka-runtime3-1  Starting
+ Container yunhe-v22-kafka-runtime3-1  Started
+ Container yunhe-v22-kafka-pool3-1  Waiting
+ Container yunhe-v22-kafka-node1-1  Waiting
+ Container yunhe-v22-kafka-pool2-1  Waiting
+ Container yunhe-v22-kafka-node3-1  Waiting
+ Container yunhe-v22-kafka-node2-1  Waiting
+ Container yunhe-v22-kafka-runtime2-1  Waiting
+ Container yunhe-v22-kafka-runtime1-1  Waiting
+ Container yunhe-v22-kafka-runtime3-1  Waiting
+ Container yunhe-v22-kafka-pool1-1  Waiting
+ Container yunhe-v22-kafka-node3-1  Healthy
+ Container yunhe-v22-kafka-pool1-1  Healthy
+ Container yunhe-v22-kafka-pool2-1  Healthy
+ Container yunhe-v22-kafka-node1-1  Healthy
+ Container yunhe-v22-kafka-runtime2-1  Healthy
+ Container yunhe-v22-kafka-node2-1  Healthy
+ Container yunhe-v22-kafka-pool3-1  Healthy
+ Container yunhe-v22-kafka-runtime1-1  Healthy
+ Container yunhe-v22-kafka-runtime3-1  Healthy
+
+1798560525662933523 ('stop', 'kafka')
+ Container yunhe-v22-kafka-kafka-1  Stopping
+ Container yunhe-v22-kafka-kafka-1  Stopped
+
+1798560528094043283 ('ps', '-a')
+NAME                            IMAGE                                                                                      COMMAND                  SERVICE       CREATED          STATUS                                PORTS
+yunhe-v22-kafka-init-volume-1   apache/kafka:3.9.1                                                                         "chown 1000:1000 /vo…"   init-volume   4 minutes ago    Exited (0) 2 minutes ago              
+yunhe-v22-kafka-kafka-1         apache/kafka:3.9.1                                                                         "/__cacert_entrypoin…"   kafka         5 minutes ago    Exited (143) Less than a second ago   
+yunhe-v22-kafka-minio-1         chainguard/minio@sha256:e8f093ed06f689c29bc6eb714971b0ccbf9134b564a8dea129df3d7acfad55ab   "/usr/bin/minio serv…"   minio         5 minutes ago    Up 5 minutes                          127.0.0.1:19000->9000/tcp
+yunhe-v22-kafka-node1-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node1         2 minutes ago    Up 2 minutes (healthy)                
+yunhe-v22-kafka-node2-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node2         2 minutes ago    Up 40 seconds (healthy)               
+yunhe-v22-kafka-node3-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node3         2 minutes ago    Up 16 seconds (healthy)               
+yunhe-v22-kafka-pool1-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool1         2 minutes ago    Up 2 minutes (healthy)                
+yunhe-v22-kafka-pool2-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool2         2 minutes ago    Up 43 seconds (healthy)               
+yunhe-v22-kafka-pool3-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool3         2 minutes ago    Up 18 seconds (healthy)               
+yunhe-v22-kafka-runtime1-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime1      2 minutes ago    Exited (1) Less than a second ago     
+yunhe-v22-kafka-runtime2-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime2      20 seconds ago   Up 17 seconds (healthy)               
+yunhe-v22-kafka-runtime3-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime3      2 minutes ago    Up 13 seconds (healthy)
+['fault-279a25-offline0'] 1798560528393909899 1798560528394207663 dial tcp 127.0.0.1:19092: connect: connection refused
+1798560528394922481 ('start', 'kafka')
+ Container yunhe-v22-kafka-init-volume-1  Starting
+ Container yunhe-v22-kafka-init-volume-1  Started
+ Container yunhe-v22-kafka-init-volume-1  Waiting
+ Container yunhe-v22-kafka-init-volume-1  Exited
+ Container yunhe-v22-kafka-kafka-1  Starting
+ Container yunhe-v22-kafka-kafka-1  Started
+
+['fault-279a25-recover0'] 1798560541883033852 1798560541973221824 <nil>
+runtime1-1  | 2026/12/29 16:09:32 callback_complete payload={"SessionID":"fault-279a25-recover0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/1c85e45e-a108-4d88-8bec-8f5aa05fbc6a","type":"ResultDataB"}] at_unix_ns=1798560572339601349

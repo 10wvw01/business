@@ -1,0 +1,168 @@
+2026/12/29 16:44:49 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:49 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:49 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:49 point=ingress ns=22936561329 unix_ns=1798562689938328512 session="pool1798562689-pending"
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:50 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:50 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:868a6df1-bbe3-459c-9ab5-6c535b141089 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:51 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:51 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:52 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4871e3f9-2369-4394-9a03-4e0a732f796b RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:52 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:53 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:53 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:3dc12e8a-d7e8-4c2a-b60d-9a97e4d78ad3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:54 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:54 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:5d3c0ff6-e89a-417c-8667-9ebc3f0fb376 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:55 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:55 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:027bdf77-bc31-4d24-9214-eb37c293ee36 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:56 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:56 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:57 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:57 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:57 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:57 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:57 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:57 dial unix /run/pheromone/ipc/datapool.sock: connect: connection refused
+2026/12/29 16:44:57 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c2c564af-1efd-46ac-9375-12527704daf0 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:57 INVALID_EPOCH
+2026/12/29 16:44:57 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:7904f7f2-055e-4a89-ad77-fdc67bd7e455 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:57 metric=put ns=20783418 ref=smf-demo/SessionDataA/6b91b2a8-8f96-47eb-8acb-8c6ce3ea8e43
+2026/12/29 16:44:57 kafka ingress stored key="pool1798562689-pending" partition=0 offset=5538 ref=yunhe-v22/smf-demo/SessionDataA/6b91b2a8-8f96-47eb-8acb-8c6ce3ea8e43
+2026/12/29 16:44:57 point=T16 ns=30616100225 unix_ns=1798562697617867656 message=98248298-b002-47b9-a27e-f747facea081 key=smf-demo/ResultDataB/c5862858-7ccc-4eb1-9bd7-7ee628d07d31
+2026/12/29 16:44:57 metric=get ns=5108259 ref=smf-demo/ResultDataB/c5862858-7ccc-4eb1-9bd7-7ee628d07d31
+2026/12/29 16:44:57 business callback received refs=1
+2026/12/29 16:44:57 callback_complete payload={"SessionID":"pool1798562689-pending","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/c5862858-7ccc-4eb1-9bd7-7ee628d07d31","type":"ResultDataB"}] at_unix_ns=1798562697623224438
+2026/12/29 16:44:57 message=98248298-b002-47b9-a27e-f747facea081 pid=7904f7f2-055e-4a89-ad77-fdc67bd7e455 ack=true reason=
+2026/12/29 16:45:02 point=ingress ns=35629380163 unix_ns=1798562702631146838 session="pool1798562689-probe"
+2026/12/29 16:45:02 metric=put ns=21267198 ref=smf-demo/SessionDataA/5bffdf9b-bf00-48e1-83f9-583ed1ba4c20
+2026/12/29 16:45:02 kafka ingress stored key="pool1798562689-probe" partition=0 offset=5539 ref=yunhe-v22/smf-demo/SessionDataA/5bffdf9b-bf00-48e1-83f9-583ed1ba4c20
+2026/12/29 16:45:02 point=T16 ns=35766743914 unix_ns=1798562702768510589 message=d4bc4a8c-35ec-4964-8011-233abaf236e6 key=smf-demo/ResultDataB/02279aef-8f5d-4c46-95d9-ed77243bd477
+2026/12/29 16:45:02 metric=get ns=2556911 ref=smf-demo/ResultDataB/02279aef-8f5d-4c46-95d9-ed77243bd477
+2026/12/29 16:45:02 business callback received refs=1
+2026/12/29 16:45:02 callback_complete payload={"SessionID":"pool1798562689-probe","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/02279aef-8f5d-4c46-95d9-ed77243bd477","type":"ResultDataB"}] at_unix_ns=1798562702771132178
+2026/12/29 16:45:02 message=d4bc4a8c-35ec-4964-8011-233abaf236e6 pid=7904f7f2-055e-4a89-ad77-fdc67bd7e455 ack=true reason=

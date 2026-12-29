@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "session": "kafka-fa5536d2b3d30f8a",
+  "input": "smf-demo/SessionDataA/dcb3b4e5-ebf1-4834-b330-897651ab6625",
+  "output": "smf-demo/ResultDataB/b58304d0-647c-4f35-a2d4-a130d636ef6a",
+  "kafka_brokers": 1
+}

@@ -1,0 +1,41 @@
+2026/12/29 16:37:52 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node3.sock ID:runtime-node3 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/29 16:37:52 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/29 16:37:52 listen=/run/pheromone/ipc/runtime/runtime-node3.sock mode=0660
+[2m4:37PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0m42VJ4qnHLuCaHedJG6juB3 [2mid=[0m42VJ4qnHLuCaHedJG6juB3
+2026/12/29 16:37:52 kafka ingress subscribed topic=qualified-large group=large-only
+2026/12/29 16:37:52 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+2026/12/29 16:37:52 registered identity={RuntimeIdentity:{SchedulerEpoch:0faec1b3-5ece-43d1-ad69-a058e60b6602 ProcessID:66e4db0a-76f7-495f-a7c8-958171876ddd RuntimeID:runtime-node3} Interval:100000000}
+2026/12/29 16:37:59 point=ingress ns=7556193497 unix_ns=1798562279843033552 session="large1048576"
+2026/12/29 16:38:00 metric=put ns=161105889 ref=smf-demo/SessionDataA/ca7ece5d-6bdb-4316-96a4-318e363c33f7
+2026/12/29 16:38:00 kafka ingress stored key="large1048576" partition=0 offset=0 ref=yunhe-v22/smf-demo/SessionDataA/ca7ece5d-6bdb-4316-96a4-318e363c33f7
+2026/12/29 16:38:00 point=T09 ns=7744687110 unix_ns=1798562280031527131 task=55c935b4-07ee-4d11-a749-b3167e01c3a7 target=66e4db0a-76f7-495f-a7c8-958171876ddd
+2026/12/29 16:38:00 metric=load ns=16681 cold=false task=55c935b4-07ee-4d11-a749-b3167e01c3a7 source=66e4db0a-76f7-495f-a7c8-958171876ddd target=66e4db0a-76f7-495f-a7c8-958171876ddd
+2026/12/29 16:38:00 point=T10 ns=7744766258 unix_ns=1798562280031606943 input=smf-demo/SessionDataA/ca7ece5d-6bdb-4316-96a4-318e363c33f7
+2026/12/29 16:38:00 metric=get ns=112992018 ref=smf-demo/SessionDataA/ca7ece5d-6bdb-4316-96a4-318e363c33f7
+2026/12/29 16:38:00 point=T11 ns=7857822562 unix_ns=1798562280144662544 session=large1048576 input=smf-demo/SessionDataA/ca7ece5d-6bdb-4316-96a4-318e363c33f7
+2026/12/29 16:38:00 point=T12 ns=7857836880 unix_ns=1798562280144676827 session=large1048576
+2026/12/29 16:38:00 metric=put ns=114083820 ref=smf-demo/ResultDataB/59a5e081-5ecf-430c-9d87-f420c871e64c
+2026/12/29 16:38:00 point=T13 ns=7976730076 unix_ns=1798562280263570107 session=large1048576 bucket=yunhe-v22 output=smf-demo/ResultDataB/59a5e081-5ecf-430c-9d87-f420c871e64c
+2026/12/29 16:38:00 point=T14 ns=7976738082 unix_ns=1798562280263578521 task=55c935b4-07ee-4d11-a749-b3167e01c3a7
+2026/12/29 16:38:00 metric=execution ns=232077920 task=55c935b4-07ee-4d11-a749-b3167e01c3a7
+2026/12/29 16:38:00 point=T16 ns=7977691904 unix_ns=1798562280264532070 message=080fedfc-7790-488a-ad94-ad05a3eb6717 key=smf-demo/ResultDataB/59a5e081-5ecf-430c-9d87-f420c871e64c
+2026/12/29 16:38:00 metric=get ns=100955642 ref=smf-demo/ResultDataB/59a5e081-5ecf-430c-9d87-f420c871e64c
+2026/12/29 16:38:00 business callback received refs=1
+2026/12/29 16:38:00 callback_complete payload={"SessionID":"large1048576","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/59a5e081-5ecf-430c-9d87-f420c871e64c","type":"ResultDataB"}] at_unix_ns=1798562280365561349
+2026/12/29 16:38:00 message=080fedfc-7790-488a-ad94-ad05a3eb6717 pid=66e4db0a-76f7-495f-a7c8-958171876ddd ack=true reason=
+2026/12/29 16:38:12 point=ingress ns=20085898086 unix_ns=1798562292372738172 session="large10485760"
+2026/12/29 16:38:14 metric=put ns=1640217564 ref=smf-demo/SessionDataA/9cff7267-6660-4fe9-b633-7f71466a97f6
+2026/12/29 16:38:14 kafka ingress stored key="large10485760" partition=0 offset=1 ref=yunhe-v22/smf-demo/SessionDataA/9cff7267-6660-4fe9-b633-7f71466a97f6
+2026/12/29 16:38:14 point=T09 ns=21999875541 unix_ns=1798562294286715515 task=37e25c24-c4ea-4b67-809a-21288f521edb target=66e4db0a-76f7-495f-a7c8-958171876ddd
+2026/12/29 16:38:14 metric=load ns=18058 cold=false task=37e25c24-c4ea-4b67-809a-21288f521edb source=66e4db0a-76f7-495f-a7c8-958171876ddd target=66e4db0a-76f7-495f-a7c8-958171876ddd
+2026/12/29 16:38:14 point=T10 ns=21999907012 unix_ns=1798562294286747535 input=smf-demo/SessionDataA/9cff7267-6660-4fe9-b633-7f71466a97f6
+2026/12/29 16:38:15 metric=get ns=1469481150 ref=smf-demo/SessionDataA/9cff7267-6660-4fe9-b633-7f71466a97f6
+2026/12/29 16:38:15 point=T11 ns=23469448083 unix_ns=1798562295756296583 session=large10485760 input=smf-demo/SessionDataA/9cff7267-6660-4fe9-b633-7f71466a97f6
+2026/12/29 16:38:15 point=T12 ns=23469467465 unix_ns=1798562295756307448 session=large10485760
+2026/12/29 16:38:17 metric=put ns=1356217697 ref=smf-demo/ResultDataB/5458ef91-21a4-472d-b5fb-50c1bbfa1a63
+2026/12/29 16:38:17 point=T13 ns=24901799898 unix_ns=1798562297188639415 session=large10485760 bucket=yunhe-v22 output=smf-demo/ResultDataB/5458ef91-21a4-472d-b5fb-50c1bbfa1a63
+2026/12/29 16:38:17 point=T14 ns=24901810549 unix_ns=1798562297188650066 task=37e25c24-c4ea-4b67-809a-21288f521edb
+2026/12/29 16:38:17 metric=execution ns=2902261780 task=37e25c24-c4ea-4b67-809a-21288f521edb
+2026/12/29 16:38:17 point=T16 ns=24904219502 unix_ns=1798562297191059544 message=db172328-d2f6-47fd-b8c3-09e98a60dd91 key=smf-demo/ResultDataB/5458ef91-21a4-472d-b5fb-50c1bbfa1a63
+2026/12/29 16:38:18 message=db172328-d2f6-47fd-b8c3-09e98a60dd91 pid=66e4db0a-76f7-495f-a7c8-958171876ddd ack=false reason=MESSAGE_BUILD_FAILED
+2026/12/29 16:38:18 write unix /run/pheromone/ipc/runtime/runtime-node3.sock->@: write: broken pipe

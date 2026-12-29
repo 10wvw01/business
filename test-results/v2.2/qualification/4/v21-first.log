@@ -1,0 +1,48 @@
+time="2026-12-30T01:04:22+08:00" level=warning msg="Found orphan containers ([yunhe-qualification-kafka-1 yunhe-qualification-init-volume-1]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container yunhe-qualification-pool2-1  Recreate
+ Container yunhe-qualification-pool1-1  Recreate
+ Container yunhe-qualification-pool3-1  Recreate
+ Container yunhe-qualification-pool1-1  Recreated
+ Container yunhe-qualification-node1-1  Recreate
+ Container yunhe-qualification-pool3-1  Recreated
+ Container yunhe-qualification-node3-1  Recreate
+ Container yunhe-qualification-pool2-1  Recreated
+ Container yunhe-qualification-node2-1  Recreate
+ Container yunhe-qualification-node1-1  Recreated
+ Container yunhe-qualification-runtime1-1  Recreate
+ Container yunhe-qualification-node2-1  Recreated
+ Container yunhe-qualification-runtime2-1  Recreate
+ Container yunhe-qualification-node3-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreate
+ Container yunhe-qualification-runtime1-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreated
+ Container yunhe-qualification-runtime2-1  Recreated
+ Container yunhe-qualification-pool2-1  Starting
+ Container yunhe-qualification-pool3-1  Starting
+ Container yunhe-qualification-pool1-1  Starting
+ Container yunhe-qualification-pool1-1  Started
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool3-1  Started
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool1-1  Error
+ Container yunhe-qualification-pool3-1  Error
+ Container yunhe-qualification-pool2-1  Error
+dependency failed to start: container yunhe-qualification-pool1-1 exited (1)
+Traceback (most recent call last):
+  File "/home/ubuntu/codes/yunhe/business/scripts/qualification/compare.py", line 23, in <module>
+    print(compose("up", "-d", "--force-recreate", "--wait", "--wait-timeout", "150", *apps))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/codes/yunhe/business/build/qualification/business/scripts/v22kafka/lab.py", line 27, in compose
+    return run(["docker", "compose", "-p", PROJECT, "-f", COMPOSE, *args], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/codes/yunhe/business/build/qualification/business/scripts/v22kafka/lab.py", line 23, in run
+    return sp.check_output([str(a) for a in args], text=True, **kwargs).strip()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['docker', 'compose', '-p', 'yunhe-qualification', '-f', '/home/ubuntu/codes/yunhe/business/build/qualification/business/build/v22kafka/legacy.json', 'up', '-d', '--force-recreate', '--wait', '--wait-timeout', '150', 'runtime1', 'pool1', 'node1', 'runtime2', 'pool2', 'node2', 'runtime3', 'pool3', 'node3']' returned non-zero exit status 1.

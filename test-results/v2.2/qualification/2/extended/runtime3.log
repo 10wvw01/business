@@ -1,0 +1,43 @@
+2026/12/29 16:41:08 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node3.sock ID:runtime-node3 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:5s SDK:3s Dedup:10m0s}
+2026/12/29 16:41:08 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/29 16:41:08 listen=/run/pheromone/ipc/runtime/runtime-node3.sock mode=0660
+[2m4:41PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mhGoUpQZBgXWPvxhPJYNkyR [2mid=[0mhGoUpQZBgXWPvxhPJYNkyR
+2026/12/29 16:41:08 kafka ingress subscribed topic=qualified-extended group=qualified-extended
+2026/12/29 16:41:08 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+2026/12/29 16:41:08 registered identity={RuntimeIdentity:{SchedulerEpoch:3e78411f-b88b-4099-94fe-ef4f11adb3ea ProcessID:63a20cd6-d954-4d3c-9146-5e7e5b43a819 RuntimeID:runtime-node3} Interval:100000000}
+2026/12/29 16:41:15 point=ingress ns=7549621553 unix_ns=1798562475840044978 session="qualified-extended1048576"
+2026/12/29 16:41:16 metric=put ns=182437461 ref=smf-demo/SessionDataA/cce7cb9b-f66e-443b-ba32-39d7414c0f16
+2026/12/29 16:41:16 kafka ingress stored key="qualified-extended1048576" partition=0 offset=0 ref=yunhe-v22/smf-demo/SessionDataA/cce7cb9b-f66e-443b-ba32-39d7414c0f16
+2026/12/29 16:41:16 point=T09 ns=7764224800 unix_ns=1798562476054647855 task=068889e4-384e-4784-89d0-a849ab0ef207 target=63a20cd6-d954-4d3c-9146-5e7e5b43a819
+2026/12/29 16:41:16 metric=load ns=16373 cold=false task=068889e4-384e-4784-89d0-a849ab0ef207 source=63a20cd6-d954-4d3c-9146-5e7e5b43a819 target=63a20cd6-d954-4d3c-9146-5e7e5b43a819
+2026/12/29 16:41:16 point=T10 ns=7764288279 unix_ns=1798562476054711758 input=smf-demo/SessionDataA/cce7cb9b-f66e-443b-ba32-39d7414c0f16
+2026/12/29 16:41:16 metric=get ns=97884528 ref=smf-demo/SessionDataA/cce7cb9b-f66e-443b-ba32-39d7414c0f16
+2026/12/29 16:41:16 point=T11 ns=7862233572 unix_ns=1798562476152656211 session=qualified-extended1048576 input=smf-demo/SessionDataA/cce7cb9b-f66e-443b-ba32-39d7414c0f16
+2026/12/29 16:41:16 point=T12 ns=7862238885 unix_ns=1798562476152661943 session=qualified-extended1048576
+2026/12/29 16:41:16 metric=put ns=105005636 ref=smf-demo/ResultDataB/f21692c4-9024-49dd-bb6a-edc1fa4e5ace
+2026/12/29 16:41:16 point=T13 ns=7974126859 unix_ns=1798562476264549498 session=qualified-extended1048576 bucket=yunhe-v22 output=smf-demo/ResultDataB/f21692c4-9024-49dd-bb6a-edc1fa4e5ace
+2026/12/29 16:41:16 point=T14 ns=7974152789 unix_ns=1798562476264577880 task=068889e4-384e-4784-89d0-a849ab0ef207
+2026/12/29 16:41:16 metric=execution ns=210022286 task=068889e4-384e-4784-89d0-a849ab0ef207
+2026/12/29 16:41:16 point=T16 ns=7975726901 unix_ns=1798562476266150187 message=afb00359-a5ae-4ffc-b729-7e819452c603 key=smf-demo/ResultDataB/f21692c4-9024-49dd-bb6a-edc1fa4e5ace
+2026/12/29 16:41:16 metric=get ns=123861353 ref=smf-demo/ResultDataB/f21692c4-9024-49dd-bb6a-edc1fa4e5ace
+2026/12/29 16:41:16 business callback received refs=1
+2026/12/29 16:41:16 callback_complete payload={"SessionID":"qualified-extended1048576","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/f21692c4-9024-49dd-bb6a-edc1fa4e5ace","type":"ResultDataB"}] at_unix_ns=1798562476390101431
+2026/12/29 16:41:16 message=afb00359-a5ae-4ffc-b729-7e819452c603 pid=63a20cd6-d954-4d3c-9146-5e7e5b43a819 ack=true reason=
+2026/12/29 16:41:28 point=ingress ns=20015340459 unix_ns=1798562488305763098 session="qualified-extended10485760"
+2026/12/29 16:41:29 metric=put ns=1146190285 ref=smf-demo/SessionDataA/2f67f6f6-680b-426d-915e-8fdab21a0a0b
+2026/12/29 16:41:29 kafka ingress stored key="qualified-extended10485760" partition=0 offset=1 ref=yunhe-v22/smf-demo/SessionDataA/2f67f6f6-680b-426d-915e-8fdab21a0a0b
+2026/12/29 16:41:29 point=T09 ns=21428283319 unix_ns=1798562489718706411 task=5a2d3e93-a201-4880-b2c4-55d7f8f383ca target=63a20cd6-d954-4d3c-9146-5e7e5b43a819
+2026/12/29 16:41:29 metric=load ns=18177 cold=false task=5a2d3e93-a201-4880-b2c4-55d7f8f383ca source=63a20cd6-d954-4d3c-9146-5e7e5b43a819 target=63a20cd6-d954-4d3c-9146-5e7e5b43a819
+2026/12/29 16:41:29 point=T10 ns=21428317028 unix_ns=1798562489718741211 input=smf-demo/SessionDataA/2f67f6f6-680b-426d-915e-8fdab21a0a0b
+2026/12/29 16:41:30 metric=get ns=1205594682 ref=smf-demo/SessionDataA/2f67f6f6-680b-426d-915e-8fdab21a0a0b
+2026/12/29 16:41:30 point=T11 ns=22634025839 unix_ns=1798562490924448478 session=qualified-extended10485760 input=smf-demo/SessionDataA/2f67f6f6-680b-426d-915e-8fdab21a0a0b
+2026/12/29 16:41:30 point=T12 ns=22634108849 unix_ns=1798562490924531488 session=qualified-extended10485760
+2026/12/29 16:41:31 metric=put ns=950072733 ref=smf-demo/ResultDataB/383e45fa-4bb3-4b69-8145-5cd040d43655
+2026/12/29 16:41:31 point=T13 ns=23666327394 unix_ns=1798562491956750532 session=qualified-extended10485760 bucket=yunhe-v22 output=smf-demo/ResultDataB/383e45fa-4bb3-4b69-8145-5cd040d43655
+2026/12/29 16:41:31 point=T14 ns=23666335338 unix_ns=1798562491956758576 task=5a2d3e93-a201-4880-b2c4-55d7f8f383ca
+2026/12/29 16:41:31 metric=execution ns=2238079797 task=5a2d3e93-a201-4880-b2c4-55d7f8f383ca
+2026/12/29 16:41:31 point=T16 ns=23666820660 unix_ns=1798562491957243801 message=e18fa4a3-59cc-49e8-8073-103595ce6fdb key=smf-demo/ResultDataB/383e45fa-4bb3-4b69-8145-5cd040d43655
+2026/12/29 16:41:33 metric=get ns=1082735812 ref=smf-demo/ResultDataB/383e45fa-4bb3-4b69-8145-5cd040d43655
+2026/12/29 16:41:33 business callback received refs=1
+2026/12/29 16:41:33 callback_complete payload={"SessionID":"qualified-extended10485760","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/383e45fa-4bb3-4b69-8145-5cd040d43655","type":"ResultDataB"}] at_unix_ns=1798562493040058607
+2026/12/29 16:41:33 message=e18fa4a3-59cc-49e8-8073-103595ce6fdb pid=63a20cd6-d954-4d3c-9146-5e7e5b43a819 ack=true reason=

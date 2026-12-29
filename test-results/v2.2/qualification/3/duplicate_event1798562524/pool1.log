@@ -1,0 +1,11 @@
+2026/12/29 16:42:04 metric=minio_put ns=16132973 key=smf-demo/SessionDataA/fe834b41-0bd2-4558-bbe8-3a73d61210c4 request=44b771d1-2ba8-467b-b708-0d4cbb82c4bd ok=true
+2026/12/29 16:42:04 point=stored ns=71437268272 unix_ns=1798562524300353475 key=smf-demo/SessionDataA/fe834b41-0bd2-4558-bbe8-3a73d61210c4 request=44b771d1-2ba8-467b-b708-0d4cbb82c4bd
+2026/12/29 16:42:04 point=published ns=71439126031 unix_ns=1798562524302210759 key=smf-demo/SessionDataA/fe834b41-0bd2-4558-bbe8-3a73d61210c4 request=44b771d1-2ba8-467b-b708-0d4cbb82c4bd
+2026/12/29 16:42:04 committed=true notified=true request=44b771d1-2ba8-467b-b708-0d4cbb82c4bd bucket=yunhe-v22 key=smf-demo/SessionDataA/fe834b41-0bd2-4558-bbe8-3a73d61210c4 type=SessionDataA source={Node:{NodeID:node1 Epoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565} RuntimeID:runtime-node1 ProcessID:6c12e0e8-9be7-4549-b1fe-774908b7b366}
+2026/12/29 16:42:04 metric=minio_get ns=4163553 key=smf-demo/ResultDataB/dabeb70f-8baa-428d-90ff-be9b3e947ad6
+2026/12/29 16:42:05 metric=minio_get ns=3341507 key=smf-demo/ResultDataB/3fb9e20e-834f-4c70-8ef2-bf0d4df47c66
+2026/12/29 16:42:14 metric=minio_put ns=7935058 key=smf-demo/SessionDataA/ec4b5a38-aa80-49bd-8c7d-c171342c5dd1 request=4bc80295-9c57-4e87-b91f-97103adb6926 ok=true
+2026/12/29 16:42:14 point=stored ns=81686079281 unix_ns=1798562534549164479 key=smf-demo/SessionDataA/ec4b5a38-aa80-49bd-8c7d-c171342c5dd1 request=4bc80295-9c57-4e87-b91f-97103adb6926
+2026/12/29 16:42:14 point=published ns=81687343609 unix_ns=1798562534550428918 key=smf-demo/SessionDataA/ec4b5a38-aa80-49bd-8c7d-c171342c5dd1 request=4bc80295-9c57-4e87-b91f-97103adb6926
+2026/12/29 16:42:14 committed=true notified=true request=4bc80295-9c57-4e87-b91f-97103adb6926 bucket=yunhe-v22 key=smf-demo/SessionDataA/ec4b5a38-aa80-49bd-8c7d-c171342c5dd1 type=SessionDataA source={Node:{NodeID:node1 Epoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565} RuntimeID:runtime-node1 ProcessID:6c12e0e8-9be7-4549-b1fe-774908b7b366}
+2026/12/29 16:42:14 metric=minio_get ns=2234609 key=smf-demo/ResultDataB/cf5c141b-3016-46df-b611-a637a054ef20

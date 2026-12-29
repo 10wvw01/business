@@ -1,0 +1,7 @@
+go: downloading golang.org/x/net v0.41.0
+go: downloading github.com/stretchr/testify v1.9.0
+go: downloading golang.org/x/crypto v0.39.0
+go: downloading github.com/davecgh/go-spew v1.1.1
+go: downloading github.com/pmezard/go-difflib v1.0.0
+go: downloading golang.org/x/sys v0.33.0
+go: downloading golang.org/x/text v0.26.0

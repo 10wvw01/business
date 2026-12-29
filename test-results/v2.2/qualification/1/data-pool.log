@@ -1,0 +1,14 @@
++ go version
+go version go1.24.13 linux/amd64
++ go mod tidy -diff
++ go mod verify
+all modules verified
++ go test -count=1 ./...
+?   	github.com/10wvw01/data-pool/cmd/data-pool	[no test files]
+ok  	github.com/10wvw01/data-pool/pkg/datapool	0.014s
+ok  	github.com/10wvw01/data-pool/pkg/datasdk	0.005s
++ go vet ./...
++ go test -race -count=1 ./...
+?   	github.com/10wvw01/data-pool/cmd/data-pool	[no test files]
+ok  	github.com/10wvw01/data-pool/pkg/datapool	1.044s
+ok  	github.com/10wvw01/data-pool/pkg/datasdk	1.021s

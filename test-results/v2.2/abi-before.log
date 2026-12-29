@@ -1,0 +1,31 @@
+?   	github.com/10wvw01/node-scheduler/cmd/node-scheduler	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor/pb	[no test files]
+ok  	github.com/10wvw01/node-scheduler/internal/actor/protoactor	0.206s
+ok  	github.com/10wvw01/node-scheduler/internal/node	0.225s
+ok  	github.com/10wvw01/node-scheduler/internal/node/discovery	0.013s
+ok  	github.com/10wvw01/node-scheduler/internal/node/noderesource	0.009s
+?   	github.com/10wvw01/node-scheduler/internal/node/scheduler	[no test files]
+ok  	github.com/10wvw01/node-scheduler/internal/node/scheduler/scoring	0.005s
+?   	github.com/10wvw01/node-scheduler/internal/node/taskstate	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/pluginloader	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/resourceprobe	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/timing	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/resource	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/manager	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/taskqueue	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/taskapi	[no test files]
+ok  	github.com/10wvw01/node-scheduler/tests/app	0.038s
+ok  	github.com/10wvw01/node-scheduler/tests/manager	0.305s
+ok  	github.com/10wvw01/node-scheduler/tests/node	0.030s
+ok  	github.com/10wvw01/node-scheduler/tests/noderesource	0.010s
+ok  	github.com/10wvw01/node-scheduler/tests/resource	0.018s
+ok  	github.com/10wvw01/node-scheduler/tests/runtime	2.690s
+ok  	github.com/10wvw01/node-scheduler/tests/scheduler	0.230s
+--- FAIL: TestFrozenABI (0.00s)
+    datasdk_test.go:12: *datasdk.DataSDK
+FAIL
+FAIL	github.com/10wvw01/node-scheduler/tests/taskapi	0.011s
+FAIL

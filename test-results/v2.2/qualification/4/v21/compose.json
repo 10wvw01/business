@@ -1,0 +1,350 @@
+{
+  "services": {
+    "minio": {
+      "user": "0:0",
+      "image": "chainguard/minio@sha256:e8f093ed06f689c29bc6eb714971b0ccbf9134b564a8dea129df3d7acfad55ab",
+      "command": [
+        "server",
+        "/data"
+      ],
+      "environment": {
+        "MINIO_ROOT_USER": "${MINIO_ROOT_USER}",
+        "MINIO_ROOT_PASSWORD": "${MINIO_ROOT_PASSWORD}"
+      },
+      "volumes": [
+        "objects:/data"
+      ],
+      "ports": [
+        "127.0.0.1:19000:9000"
+      ]
+    },
+    "pool1": {
+      "cpus": 0.7,
+      "mem_limit": "256m",
+      "image": "yunhe-legacy:qualification",
+      "pull_policy": "never",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "/bin/busybox",
+          "test",
+          "-f",
+          "/tmp/ready"
+        ],
+        "interval": "2s",
+        "timeout": "2s",
+        "retries": 45
+      },
+      "cgroup": "private",
+      "stop_grace_period": "12s",
+      "entrypoint": [
+        "/bin/busybox",
+        "sh",
+        "-ec",
+        "/bin/busybox mkdir -p /run/pheromone/ipc/runtime && exec /opt/pheromone/data-pool"
+      ],
+      "environment": {
+        "DATA_POOL_CONFIG_PATH": "/etc/pool.json",
+        "MINIO_ACCESS_KEY": "${MINIO_ROOT_USER}",
+        "MINIO_SECRET_KEY": "${MINIO_ROOT_PASSWORD}"
+      },
+      "volumes": [
+        "ipc1:/run/pheromone/ipc",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/business/build/app.json:/opt/pheromone/config/app.json:ro",
+        "/home/ubuntu/codes/yunhe/business/test-results/v2.2/qualification/4/v21/pool1.json:/etc/pool.json:ro"
+      ]
+    },
+    "node1": {
+      "cpus": 0.7,
+      "mem_limit": "256m",
+      "image": "yunhe-legacy:qualification",
+      "pull_policy": "never",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "/bin/busybox",
+          "test",
+          "-f",
+          "/tmp/ready"
+        ],
+        "interval": "2s",
+        "timeout": "2s",
+        "retries": 45
+      },
+      "cgroup": "private",
+      "stop_grace_period": "12s",
+      "entrypoint": [
+        "/opt/pheromone/node-scheduler"
+      ],
+      "depends_on": {
+        "pool1": {
+          "condition": "service_healthy"
+        }
+      },
+      "environment": {
+        "CLUSTER_CONFIG_PATH": "/etc/cluster.json"
+      },
+      "volumes": [
+        "ipc1:/run/pheromone/ipc",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/business/build/app.json:/opt/pheromone/config/app.json:ro",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/business/build/v22kafka/node1.json:/etc/cluster.json:ro"
+      ]
+    },
+    "runtime1": {
+      "cpus": 0.4,
+      "mem_limit": "512m",
+      "image": "yunhe-legacy:qualification",
+      "pull_policy": "never",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "/bin/busybox",
+          "test",
+          "-f",
+          "/tmp/ready"
+        ],
+        "interval": "2s",
+        "timeout": "2s",
+        "retries": 45
+      },
+      "cgroup": "private",
+      "stop_grace_period": "12s",
+      "entrypoint": [
+        "/opt/pheromone/business-runtime"
+      ],
+      "depends_on": {
+        "node1": {
+          "condition": "service_healthy"
+        }
+      },
+      "environment": {
+        "RUNTIME_ID": "runtime-node1"
+      },
+      "volumes": [
+        "ipc1:/run/pheromone/ipc",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/legacy/business/build/so:/opt/pheromone/so:ro"
+      ]
+    },
+    "pool2": {
+      "cpus": 0.7,
+      "mem_limit": "256m",
+      "image": "yunhe-legacy:qualification",
+      "pull_policy": "never",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "/bin/busybox",
+          "test",
+          "-f",
+          "/tmp/ready"
+        ],
+        "interval": "2s",
+        "timeout": "2s",
+        "retries": 45
+      },
+      "cgroup": "private",
+      "stop_grace_period": "12s",
+      "entrypoint": [
+        "/bin/busybox",
+        "sh",
+        "-ec",
+        "/bin/busybox mkdir -p /run/pheromone/ipc/runtime && exec /opt/pheromone/data-pool"
+      ],
+      "environment": {
+        "DATA_POOL_CONFIG_PATH": "/etc/pool.json",
+        "MINIO_ACCESS_KEY": "${MINIO_ROOT_USER}",
+        "MINIO_SECRET_KEY": "${MINIO_ROOT_PASSWORD}"
+      },
+      "volumes": [
+        "ipc2:/run/pheromone/ipc",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/business/build/app.json:/opt/pheromone/config/app.json:ro",
+        "/home/ubuntu/codes/yunhe/business/test-results/v2.2/qualification/4/v21/pool2.json:/etc/pool.json:ro"
+      ]
+    },
+    "node2": {
+      "cpus": 0.7,
+      "mem_limit": "256m",
+      "image": "yunhe-legacy:qualification",
+      "pull_policy": "never",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "/bin/busybox",
+          "test",
+          "-f",
+          "/tmp/ready"
+        ],
+        "interval": "2s",
+        "timeout": "2s",
+        "retries": 45
+      },
+      "cgroup": "private",
+      "stop_grace_period": "12s",
+      "entrypoint": [
+        "/opt/pheromone/node-scheduler"
+      ],
+      "depends_on": {
+        "pool2": {
+          "condition": "service_healthy"
+        }
+      },
+      "environment": {
+        "CLUSTER_CONFIG_PATH": "/etc/cluster.json"
+      },
+      "volumes": [
+        "ipc2:/run/pheromone/ipc",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/business/build/app.json:/opt/pheromone/config/app.json:ro",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/business/build/v22kafka/node2.json:/etc/cluster.json:ro"
+      ]
+    },
+    "runtime2": {
+      "cpus": 1.2,
+      "mem_limit": "512m",
+      "image": "yunhe-legacy:qualification",
+      "pull_policy": "never",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "/bin/busybox",
+          "test",
+          "-f",
+          "/tmp/ready"
+        ],
+        "interval": "2s",
+        "timeout": "2s",
+        "retries": 45
+      },
+      "cgroup": "private",
+      "stop_grace_period": "12s",
+      "entrypoint": [
+        "/opt/pheromone/business-runtime"
+      ],
+      "depends_on": {
+        "node2": {
+          "condition": "service_healthy"
+        }
+      },
+      "environment": {
+        "RUNTIME_ID": "runtime-node2"
+      },
+      "volumes": [
+        "ipc2:/run/pheromone/ipc",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/legacy/business/build/so:/opt/pheromone/so:ro"
+      ]
+    },
+    "pool3": {
+      "cpus": 0.7,
+      "mem_limit": "256m",
+      "image": "yunhe-legacy:qualification",
+      "pull_policy": "never",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "/bin/busybox",
+          "test",
+          "-f",
+          "/tmp/ready"
+        ],
+        "interval": "2s",
+        "timeout": "2s",
+        "retries": 45
+      },
+      "cgroup": "private",
+      "stop_grace_period": "12s",
+      "entrypoint": [
+        "/bin/busybox",
+        "sh",
+        "-ec",
+        "/bin/busybox mkdir -p /run/pheromone/ipc/runtime && exec /opt/pheromone/data-pool"
+      ],
+      "environment": {
+        "DATA_POOL_CONFIG_PATH": "/etc/pool.json",
+        "MINIO_ACCESS_KEY": "${MINIO_ROOT_USER}",
+        "MINIO_SECRET_KEY": "${MINIO_ROOT_PASSWORD}"
+      },
+      "volumes": [
+        "ipc3:/run/pheromone/ipc",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/business/build/app.json:/opt/pheromone/config/app.json:ro",
+        "/home/ubuntu/codes/yunhe/business/test-results/v2.2/qualification/4/v21/pool3.json:/etc/pool.json:ro"
+      ]
+    },
+    "node3": {
+      "cpus": 0.7,
+      "mem_limit": "256m",
+      "image": "yunhe-legacy:qualification",
+      "pull_policy": "never",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "/bin/busybox",
+          "test",
+          "-f",
+          "/tmp/ready"
+        ],
+        "interval": "2s",
+        "timeout": "2s",
+        "retries": 45
+      },
+      "cgroup": "private",
+      "stop_grace_period": "12s",
+      "entrypoint": [
+        "/opt/pheromone/node-scheduler"
+      ],
+      "depends_on": {
+        "pool3": {
+          "condition": "service_healthy"
+        }
+      },
+      "environment": {
+        "CLUSTER_CONFIG_PATH": "/etc/cluster.json"
+      },
+      "volumes": [
+        "ipc3:/run/pheromone/ipc",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/business/build/app.json:/opt/pheromone/config/app.json:ro",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/business/build/v22kafka/node3.json:/etc/cluster.json:ro"
+      ]
+    },
+    "runtime3": {
+      "cpus": 1.2,
+      "mem_limit": "512m",
+      "image": "yunhe-legacy:qualification",
+      "pull_policy": "never",
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "/bin/busybox",
+          "test",
+          "-f",
+          "/tmp/ready"
+        ],
+        "interval": "2s",
+        "timeout": "2s",
+        "retries": 45
+      },
+      "cgroup": "private",
+      "stop_grace_period": "12s",
+      "entrypoint": [
+        "/opt/pheromone/business-runtime"
+      ],
+      "depends_on": {
+        "node3": {
+          "condition": "service_healthy"
+        }
+      },
+      "environment": {
+        "RUNTIME_ID": "runtime-node3"
+      },
+      "volumes": [
+        "ipc3:/run/pheromone/ipc",
+        "/home/ubuntu/codes/yunhe/business/build/qualification/legacy/business/build/so:/opt/pheromone/so:ro"
+      ]
+    }
+  },
+  "volumes": {
+    "objects": {},
+    "kafka-data": {},
+    "ipc1": {},
+    "ipc2": {},
+    "ipc3": {}
+  }
+}

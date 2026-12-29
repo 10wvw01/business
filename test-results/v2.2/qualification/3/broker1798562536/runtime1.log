@@ -1,0 +1,19 @@
+2026/12/29 16:42:17 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:42:28 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:42:43 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp 172.19.0.3:9092: connect: connection refused
+2026/12/29 16:43:23 point=ingress ns=145021210334 unix_ns=1798562603522812987 session="broker1798562536-late"
+2026/12/29 16:43:23 metric=put ns=15712266 ref=smf-demo/SessionDataA/bd091c8d-f368-43ec-88f4-0209cd74bbc9
+2026/12/29 16:43:23 kafka ingress stored key="broker1798562536-late" partition=0 offset=5532 ref=yunhe-v22/smf-demo/SessionDataA/bd091c8d-f368-43ec-88f4-0209cd74bbc9
+2026/12/29 16:43:23 point=T16 ns=145173347477 unix_ns=1798562603674950291 message=d1095d79-2321-4767-a279-b777d40fcb8f key=smf-demo/ResultDataB/2f2f32e5-6a86-4496-9fa4-f89c5e051e1a
+2026/12/29 16:43:23 metric=get ns=5216621 ref=smf-demo/ResultDataB/2f2f32e5-6a86-4496-9fa4-f89c5e051e1a
+2026/12/29 16:43:23 business callback received refs=1
+2026/12/29 16:43:23 callback_complete payload={"SessionID":"broker1798562536-late","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/2f2f32e5-6a86-4496-9fa4-f89c5e051e1a","type":"ResultDataB"}] at_unix_ns=1798562603680234155
+2026/12/29 16:43:23 message=d1095d79-2321-4767-a279-b777d40fcb8f pid=6c12e0e8-9be7-4549-b1fe-774908b7b366 ack=true reason=
+2026/12/29 16:43:58 point=ingress ns=180100109533 unix_ns=1798562638601712291 session="broker1798562536-probe"
+2026/12/29 16:43:58 metric=put ns=33764706 ref=smf-demo/SessionDataA/872ca985-a3ba-4442-a3b9-8f61f6e1c1c9
+2026/12/29 16:43:58 kafka ingress stored key="broker1798562536-probe" partition=0 offset=5533 ref=yunhe-v22/smf-demo/SessionDataA/872ca985-a3ba-4442-a3b9-8f61f6e1c1c9
+2026/12/29 16:43:58 point=T16 ns=180274800738 unix_ns=1798562638776402871 message=d8538e7d-0e91-43b2-99f8-d742703198c0 key=smf-demo/ResultDataB/d569b2d9-1dbf-49e7-95d1-466d9eb3859e
+2026/12/29 16:43:58 metric=get ns=7615178 ref=smf-demo/ResultDataB/d569b2d9-1dbf-49e7-95d1-466d9eb3859e
+2026/12/29 16:43:58 business callback received refs=1
+2026/12/29 16:43:58 callback_complete payload={"SessionID":"broker1798562536-probe","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/d569b2d9-1dbf-49e7-95d1-466d9eb3859e","type":"ResultDataB"}] at_unix_ns=1798562638784095678
+2026/12/29 16:43:58 message=d8538e7d-0e91-43b2-99f8-d742703198c0 pid=6c12e0e8-9be7-4549-b1fe-774908b7b366 ack=true reason=

@@ -1,0 +1,83 @@
+2026/12/29 16:44:19 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=154 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:19 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=204 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:20 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=155 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:20 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=205 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:21 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=156 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:21 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=206 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:22 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=157 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:22 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=207 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:23 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=158 available=cpu_m:901  memory_bytes:402653184
+2026/12/29 16:44:23 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=208 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:24 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=159 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:24 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=209 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:25 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=160 available=cpu_m:1023  memory_bytes:402653184
+2026/12/29 16:44:25 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=210 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:26 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=161 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:26 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=211 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:27 manifest_digest=10759aefec699f1b40395cb5fb0cdb257fe956dbf07a86c0060cea3b47bca01c
+2026/12/29 16:44:27 runtime={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} endpoint=/run/pheromone/ipc/runtime/runtime-node1.sock
+2026/12/29 16:44:27 sample=1 id={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} groups=[{GroupID:14920 ParentGroupID: Limit:{CPU:400 Memory:536870912 Queue:0} Used:{CPU:11 Memory:6901760 Queue:0}}] slots=32
+2026/12/29 16:44:27 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=162 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:27 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=212 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:28 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=163 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:28 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=213 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:29 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=164 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:29 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=214 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:30 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=165 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:30 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=215 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:31 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=166 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:31 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=216 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:32 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=167 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:32 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=217 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:33 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=168 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:33 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=218 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:34 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=169 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:34 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=219 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:35 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=170 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:35 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=220 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:36 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=171 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:36 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=221 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:37 sample=100 id={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} groups=[{GroupID:14920 ParentGroupID: Limit:{CPU:400 Memory:536870912 Queue:0} Used:{CPU:8 Memory:9457664 Queue:0}}] slots=32
+2026/12/29 16:44:37 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=172 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:37 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=222 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:38 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=173 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:38 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=223 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:39 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=174 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:39 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=224 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:40 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=175 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:40 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=225 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:41 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=176 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:41 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=226 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:42 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=177 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:42 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=227 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:43 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=178 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:43 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=228 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:44 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=179 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:44 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=229 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:45 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=180 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:45 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=230 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:46 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=181 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:46 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=231 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:47 sample=200 id={SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998 RuntimeID:runtime-node1} groups=[{GroupID:14920 ParentGroupID: Limit:{CPU:400 Memory:536870912 Queue:0} Used:{CPU:9 Memory:10952704 Queue:0}}] slots=32
+2026/12/29 16:44:47 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=182 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:47 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=232 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:48 point=T02 ns=232674310886 unix_ns=1798562688361434561 category=task key=smf-demo/SessionDataA/51c83ea8-0968-478f-a805-4930276d28d3
+2026/12/29 16:44:48 point=T03 ns=232674606920 unix_ns=1798562688361730464 task=39531a1c-ced7-4cb4-ac5e-bd0a8099f342 input=smf-demo/SessionDataA/51c83ea8-0968-478f-a805-4930276d28d3 max_hops=2
+2026/12/29 16:44:48 kafka staged request=d6441f74-8fea-4822-8504-6e0465bbfdd4 partition=0 offset=5537
+2026/12/29 16:44:48 local=EXHAUSTED task=39531a1c-ced7-4cb4-ac5e-bd0a8099f342 path=[node1]
+2026/12/29 16:44:48 point=T04 ns=232675707250 unix_ns=1798562688362830849 task=39531a1c-ced7-4cb4-ac5e-bd0a8099f342 attempt=15691ec8-7307-4181-b1c9-2431ce702a90 node=node3 score=0.6893939393939394
+2026/12/29 16:44:48 point=T05 ns=232675720360 unix_ns=1798562688362843877 task=39531a1c-ced7-4cb4-ac5e-bd0a8099f342 attempt=15691ec8-7307-4181-b1c9-2431ce702a90 node=node3
+2026/12/29 16:44:48 point=T06 ns=232676416654 unix_ns=1798562688363539740 task=39531a1c-ced7-4cb4-ac5e-bd0a8099f342 attempt=15691ec8-7307-4181-b1c9-2431ce702a90 node=node3
+2026/12/29 16:44:48 point=T02 ns=232689809332 unix_ns=1798562688376933170 category=task key=smf-demo/SessionDataA/24ea25b4-7d46-462c-9536-af38ab008036
+2026/12/29 16:44:48 point=T03 ns=232690042425 unix_ns=1798562688377165960 task=2c123b55-d05a-45e9-a2d8-8e4ccfe59a93 input=smf-demo/SessionDataA/24ea25b4-7d46-462c-9536-af38ab008036 max_hops=2
+2026/12/29 16:44:48 kafka staged request=759fa857-4afd-4ddf-b2ac-bcc1804e5b57 partition=0 offset=5538
+2026/12/29 16:44:48 local=EXHAUSTED task=2c123b55-d05a-45e9-a2d8-8e4ccfe59a93 path=[node1]
+2026/12/29 16:44:48 point=T04 ns=232690951814 unix_ns=1798562688378075613 task=2c123b55-d05a-45e9-a2d8-8e4ccfe59a93 attempt=a9320477-b0c2-40c8-bc11-6cd6c0ad8e39 node=node2 score=0.6893939393939394
+2026/12/29 16:44:48 point=T05 ns=232690979881 unix_ns=1798562688378102967 task=2c123b55-d05a-45e9-a2d8-8e4ccfe59a93 attempt=a9320477-b0c2-40c8-bc11-6cd6c0ad8e39 node=node2
+2026/12/29 16:44:48 point=T06 ns=232692862679 unix_ns=1798562688379986221 task=2c123b55-d05a-45e9-a2d8-8e4ccfe59a93 attempt=a9320477-b0c2-40c8-bc11-6cd6c0ad8e39 node=node2
+2026/12/29 16:44:48 point=T15 ns=232703190060 unix_ns=1798562688390313738 message=0db9194f-2c65-4e37-a718-2dddb04aee4e output=smf-demo/ResultDataB/0aa2dc21-1081-4605-90e6-b93fee5e4c51
+2026/12/29 16:44:48 point=T18 ns=232709176637 unix_ns=1798562688396300310 task=39531a1c-ced7-4cb4-ac5e-bd0a8099f342 state=SUCCEEDED code= executor=node3 attempt=15691ec8-7307-4181-b1c9-2431ce702a90
+2026/12/29 16:44:48 point=T15 ns=232715750846 unix_ns=1798562688402874983 message=2dbc446c-8c3a-4831-9db9-2ddb272e2a87 output=smf-demo/ResultDataB/c47d867d-5a21-4a8f-bb21-e590dd2e4ba1
+2026/12/29 16:44:48 point=T18 ns=232715906398 unix_ns=1798562688403030085 task=2c123b55-d05a-45e9-a2d8-8e4ccfe59a93 state=SUCCEEDED code= executor=node2 attempt=a9320477-b0c2-40c8-bc11-6cd6c0ad8e39
+2026/12/29 16:44:48 report node=node3 epoch=688446da-f4e3-496b-9421-2985e22bd4a1 seq=183 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:44:48 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=233 available=cpu_m:1100  memory_bytes:402653184

@@ -1,0 +1,70 @@
+['fault-924b2e-burst0', 'fault-924b2e-burst1', 'fault-924b2e-burst2', 'fault-924b2e-burst3', 'fault-924b2e-burst4', 'fault-924b2e-burst5', 'fault-924b2e-burst6', 'fault-924b2e-burst7', 'fault-924b2e-burst8', 'fault-924b2e-burst9', 'fault-924b2e-burst10', 'fault-924b2e-burst11', 'fault-924b2e-burst12', 'fault-924b2e-burst13', 'fault-924b2e-burst14', 'fault-924b2e-burst15', 'fault-924b2e-burst16', 'fault-924b2e-burst17', 'fault-924b2e-burst18', 'fault-924b2e-burst19', 'fault-924b2e-burst20', 'fault-924b2e-burst21', 'fault-924b2e-burst22', 'fault-924b2e-burst23'] 1798562047312709339 1798562047324624249 <nil>
+1798562052327106332 ('stop', 'runtime3', 'node3', 'pool3')
+ Container yunhe-qualification-runtime3-1  Stopping
+ Container yunhe-qualification-runtime3-1  Stopped
+ Container yunhe-qualification-node3-1  Stopping
+ Container yunhe-qualification-node3-1  Stopped
+ Container yunhe-qualification-pool3-1  Stopping
+ Container yunhe-qualification-pool3-1  Stopped
+
+['fault-924b2e-survivor0'] 1798562064073575188 1798562064085827168 <nil>
+runtime1-1  | 2026/12/29 16:34:24 callback_complete payload={"SessionID":"fault-924b2e-survivor0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/8d2c93e0-b470-4c5d-8dc4-159e31fb28c5","type":"ResultDataB"}] at_unix_ns=1798562064134838134
+1798562064265544378 ('stop', 'runtime2', 'node2', 'pool2')
+ Container yunhe-qualification-runtime2-1  Stopping
+ Container yunhe-qualification-runtime2-1  Stopped
+ Container yunhe-qualification-node2-1  Stopping
+ Container yunhe-qualification-node2-1  Stopped
+ Container yunhe-qualification-pool2-1  Stopping
+ Container yunhe-qualification-pool2-1  Stopped
+
+['fault-924b2e-starved0'] 1798562075888581693 1798562075895400740 <nil>
+1798562079446759196 ('up', '-d', '--wait', 'runtime1', 'runtime2', 'runtime3')
+ Container yunhe-qualification-pool1-1  Running
+ Container yunhe-qualification-node1-1  Running
+ Container yunhe-qualification-runtime1-1  Running
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Starting
+ Container yunhe-qualification-pool3-1  Starting
+ Container yunhe-qualification-pool3-1  Started
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Starting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Starting
+ Container yunhe-qualification-node3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node2-1  Started
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Starting
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-runtime2-1  Started
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+
+['fault-924b2e-healthy0'] 1798562102217336171 1798562102225106105 <nil>
+runtime1-1  | 2026/12/29 16:35:02 callback_complete payload={"SessionID":"fault-924b2e-healthy0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/dcbc6376-7825-4116-ad05-efe3a9460581","type":"ResultDataB"}] at_unix_ns=1798562102286218797
+ordinary regression complete

@@ -1,0 +1,39 @@
+d9ddcee939ad9ce8020824bcaee466a7d3422d3f Retry transient ingress fetch failures and verify the three-node Kafka lab with correlated traces
+ business/fetch_test.go         |  18 ++
+ business/ingress.go            |  82 ++++++--
+ go.mod                         |  12 +-
+ go.sum                         |  16 +-
+ scripts/v22kafka/README.md     |  30 ++-
+ scripts/v22kafka/analyze.py    | 135 +++++++++++++
+ scripts/v22kafka/audit/main.go |  45 +++++
+ scripts/v22kafka/bench.py      |  85 +++++++++
+ scripts/v22kafka/faults.py     |  88 +++++++++
+ scripts/v22kafka/lab.py        | 420 +++++++++++++++++++++++++++++++----------
+ scripts/v22kafka/recover.py    |  26 +++
+ scripts/v22kafka/scenarios.py  |  48 +++++
+ scripts/v22kafka/send.go       |  38 ++++
+ scripts/v22kafka/verify.py     |  41 ++++
+ 14 files changed, 947 insertions(+), 137 deletions(-)
+1c0339dcc7f38b5e99b13c8a5f0d05d37a5bf9da Synchronize runtime capabilities with Kafka staging and validate atomic batch capacity
+ common/config/service.go             |  2 +-
+ common/contract/trace.go             |  4 ++--
+ go.mod                               | 10 +++++++--
+ go.sum                               | 14 ++++++++----
+ internal/node/kafka.go               | 41 ++++++++++++++++++++++++------------
+ internal/node/node.go                | 13 +++++++++---
+ internal/node/scheduler/schedule.go  |  1 +
+ internal/node/stage.go               | 27 ++++++++++++++++++++++++
+ internal/node/stage_capacity_test.go | 21 ++++++++++++++++++
+ tests/manager/runtime_test.go        |  8 +++++++
+ 10 files changed, 116 insertions(+), 25 deletions(-)
+62a50dcc3a5319b31e62319790ef2f413f523bc7 Preserve task SDK ABI, serialize drain and trace MinIO-to-Kafka publication
+ go.mod                 |  8 ++++----
+ go.sum                 | 13 ++++++++++---
+ pkg/datapool/kafka.go  | 22 ++++++++++++++--------
+ pkg/datapool/server.go | 10 +++++++++-
+ pkg/datasdk/datasdk.go | 12 ++++++++----
+ 5 files changed, 45 insertions(+), 20 deletions(-)
+63b69c1ff60752bda2ac5d93514ccd01d8f56240 Check concurrent callback overlap across two independent Kafka inputs
+ scripts/v22kafka/README.md |  1 +
+ scripts/v22kafka/waves.py  | 53 ++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 54 insertions(+)

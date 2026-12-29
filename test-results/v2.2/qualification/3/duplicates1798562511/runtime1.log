@@ -1,0 +1,8 @@
+2026/12/29 16:42:01 point=ingress ns=63384313565 unix_ns=1798562521885915698 session="duplicates1798562511-probe"
+2026/12/29 16:42:01 metric=put ns=38684525 ref=smf-demo/SessionDataA/fecfb89e-cee0-4a94-b2e4-a44ff92761aa
+2026/12/29 16:42:01 kafka ingress stored key="duplicates1798562511-probe" partition=0 offset=5529 ref=yunhe-v22/smf-demo/SessionDataA/fecfb89e-cee0-4a94-b2e4-a44ff92761aa
+2026/12/29 16:42:02 point=T16 ns=63548630250 unix_ns=1798562522050232383 message=3b4c66f5-40a6-4181-b2d9-df2d2ac645f5 key=smf-demo/ResultDataB/badfed5a-adb5-4cb3-afde-f1fdceba8762
+2026/12/29 16:42:02 metric=get ns=5737006 ref=smf-demo/ResultDataB/badfed5a-adb5-4cb3-afde-f1fdceba8762
+2026/12/29 16:42:02 business callback received refs=1
+2026/12/29 16:42:02 callback_complete payload={"SessionID":"duplicates1798562511-probe","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/badfed5a-adb5-4cb3-afde-f1fdceba8762","type":"ResultDataB"}] at_unix_ns=1798562522056076084
+2026/12/29 16:42:02 message=3b4c66f5-40a6-4181-b2d9-df2d2ac645f5 pid=6c12e0e8-9be7-4549-b1fe-774908b7b366 ack=true reason=

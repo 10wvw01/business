@@ -1,0 +1,38 @@
+2026/12/29 16:44:01 point=ingress ns=182858720416 unix_ns=1798562641360323129 session="storage1798562640-storage"
+2026/12/29 16:44:01 request=769637a8-5cb9-44dd-a5e7-5bff1cc29458 put_error=COMMIT_UNKNOWN
+2026/12/29 16:44:01 business ingress stopped: ingress offset=5534 ref={Bucket: ObjectKey: Type:}: COMMIT_UNKNOWN
+2026/12/29 16:44:01 ingress offset=5534 ref={Bucket: ObjectKey: Type:}: COMMIT_UNKNOWN
+2026/12/29 16:44:10 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node1.sock ID:runtime-node1 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/29 16:44:10 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/29 16:44:10 listen=/run/pheromone/ipc/runtime/runtime-node1.sock mode=0660
+[2m4:44PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0miqjojwJgfZqQi9LurBBHGv [2mid=[0miqjojwJgfZqQi9LurBBHGv
+2026/12/29 16:44:10 kafka ingress subscribed topic=business-input-node1 group=business-ingress-node1
+2026/12/29 16:44:10 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+2026/12/29 16:44:10 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:0f2ce6b0-dbff-4728-9907-a6a21d268717 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:10 point=ingress ns=323632794 unix_ns=1798562650471049557 session="storage1798562640-storage"
+2026/12/29 16:44:10 request=130cbb38-e00a-4fdb-a559-a8aafb9a51c6 put_error=COMMIT_UNKNOWN
+2026/12/29 16:44:10 business ingress stopped: ingress offset=5534 ref={Bucket: ObjectKey: Type:}: COMMIT_UNKNOWN
+2026/12/29 16:44:10 ingress offset=5534 ref={Bucket: ObjectKey: Type:}: COMMIT_UNKNOWN
+2026/12/29 16:44:13 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node1.sock ID:runtime-node1 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/29 16:44:13 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/29 16:44:13 listen=/run/pheromone/ipc/runtime/runtime-node1.sock mode=0660
+[2m4:44PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mM7RyeBTyF9JGEBHhNbC5E6 [2mid=[0mM7RyeBTyF9JGEBHhNbC5E6
+2026/12/29 16:44:13 kafka ingress subscribed topic=business-input-node1 group=business-ingress-node1
+2026/12/29 16:44:14 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+2026/12/29 16:44:14 registered identity={RuntimeIdentity:{SchedulerEpoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565 ProcessID:c6366aa6-d980-416b-9d34-52566b777c3c RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:44:14 point=ingress ns=320495548 unix_ns=1798562654119084457 session="storage1798562640-storage"
+2026/12/29 16:44:14 metric=put ns=11920270 ref=smf-demo/SessionDataA/7a48d69c-2dd1-4138-95b0-882f05f5f9f0
+2026/12/29 16:44:14 kafka ingress stored key="storage1798562640-storage" partition=0 offset=5534 ref=yunhe-v22/smf-demo/SessionDataA/7a48d69c-2dd1-4138-95b0-882f05f5f9f0
+2026/12/29 16:44:14 point=T16 ns=359334787 unix_ns=1798562654157923181 message=968f0637-6879-4ce9-86c3-2d2b33b81708 key=smf-demo/ResultDataB/a6b1baa6-b8bd-4b5a-b56e-d7fa51c86de2
+2026/12/29 16:44:14 metric=get ns=3108026 ref=smf-demo/ResultDataB/a6b1baa6-b8bd-4b5a-b56e-d7fa51c86de2
+2026/12/29 16:44:14 business callback received refs=1
+2026/12/29 16:44:14 callback_complete payload={"SessionID":"storage1798562640-storage","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/a6b1baa6-b8bd-4b5a-b56e-d7fa51c86de2","type":"ResultDataB"}] at_unix_ns=1798562654161206735
+2026/12/29 16:44:14 message=968f0637-6879-4ce9-86c3-2d2b33b81708 pid=c6366aa6-d980-416b-9d34-52566b777c3c ack=true reason=
+2026/12/29 16:44:18 point=ingress ns=4530068277 unix_ns=1798562658328656671 session="storage1798562640-probe"
+2026/12/29 16:44:18 metric=put ns=11858740 ref=smf-demo/SessionDataA/99258a86-3c9b-41de-86ca-2b83b9f75543
+2026/12/29 16:44:18 kafka ingress stored key="storage1798562640-probe" partition=0 offset=5535 ref=yunhe-v22/smf-demo/SessionDataA/99258a86-3c9b-41de-86ca-2b83b9f75543
+2026/12/29 16:44:18 point=T16 ns=4563090288 unix_ns=1798562658361679669 message=b67b0127-e50c-4d7c-b551-c73ad9a662bf key=smf-demo/ResultDataB/d47a492c-5b1c-45ee-95c5-6ced934b42a9
+2026/12/29 16:44:18 metric=get ns=3670171 ref=smf-demo/ResultDataB/d47a492c-5b1c-45ee-95c5-6ced934b42a9
+2026/12/29 16:44:18 business callback received refs=1
+2026/12/29 16:44:18 callback_complete payload={"SessionID":"storage1798562640-probe","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/d47a492c-5b1c-45ee-95c5-6ced934b42a9","type":"ResultDataB"}] at_unix_ns=1798562658365407950
+2026/12/29 16:44:18 message=b67b0127-e50c-4d7c-b551-c73ad9a662bf pid=c6366aa6-d980-416b-9d34-52566b777c3c ack=true reason=

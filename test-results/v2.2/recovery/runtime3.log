@@ -1,0 +1,133 @@
+runtime3-1  | 2026/12/29 16:06:21 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node3.sock ID:runtime-node3 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+runtime3-1  | 2026/12/29 16:06:21 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+runtime3-1  | 2026/12/29 16:06:21 listen=/run/pheromone/ipc/runtime/runtime-node3.sock mode=0660
+runtime3-1  | [2m4:06PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mVak4BuroLSmLWWRkeW5pJb [2mid=[0mVak4BuroLSmLWWRkeW5pJb
+runtime3-1  | 2026/12/29 16:06:21 kafka ingress subscribed topic=business-input-node3 group=business-ingress-node3
+runtime3-1  | 2026/12/29 16:06:21 so=libvoicetask.so sha256=f609e286888d3d27548981f8c2542407c6cd458c8939bed4bd2ba9f337c3b658
+runtime3-1  | 2026/12/29 16:06:21 registered identity={RuntimeIdentity:{SchedulerEpoch:f8511034-c65e-4fab-b6ee-471a872f1e0e ProcessID:608a00ac-bc1c-44a1-b03a-d1b5a27aa78a RuntimeID:runtime-node3} Interval:100000000}
+runtime3-1  | 2026/12/29 16:07:23 point=T09 ns=62404264089 unix_ns=1798560443531282445 task=b24c82f6-1ad8-4752-b810-86d80af73ef0 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 metric=load ns=94989 cold=false task=b24c82f6-1ad8-4752-b810-86d80af73ef0 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 point=T10 ns=62404404298 unix_ns=1798560443531425801 input=smf-demo/SessionDataA/6424683a-1400-4d03-b56a-027b84521f1b
+runtime3-1  | 2026/12/29 16:07:23 point=T09 ns=62404843709 unix_ns=1798560443531862546 task=c0138fd3-2ee4-4345-8bce-a7ca5381689c target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 metric=load ns=14970 cold=false task=c0138fd3-2ee4-4345-8bce-a7ca5381689c source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 point=T10 ns=62405649989 unix_ns=1798560443532668981 input=smf-demo/SessionDataA/2420bae9-ed8b-42f9-be89-094dd547cf43
+runtime3-1  | 2026/12/29 16:07:23 metric=get ns=17014399 ref=smf-demo/SessionDataA/2420bae9-ed8b-42f9-be89-094dd547cf43
+runtime3-1  | 2026/12/29 16:07:23 point=T11 ns=62422796991 unix_ns=1798560443549816046 session=fault-279a25-burst0 input=smf-demo/SessionDataA/2420bae9-ed8b-42f9-be89-094dd547cf43
+runtime3-1  | 2026/12/29 16:07:23 point=T12 ns=62422804819 unix_ns=1798560443549823578 session=fault-279a25-burst0
+runtime3-1  | 2026/12/29 16:07:23 metric=get ns=21193930 ref=smf-demo/SessionDataA/6424683a-1400-4d03-b56a-027b84521f1b
+runtime3-1  | 2026/12/29 16:07:23 point=T11 ns=62425644344 unix_ns=1798560443552663207 session=fault-279a25-burst2 input=smf-demo/SessionDataA/6424683a-1400-4d03-b56a-027b84521f1b
+runtime3-1  | 2026/12/29 16:07:23 point=T12 ns=62425649921 unix_ns=1798560443552668703 session=fault-279a25-burst2
+runtime3-1  | 2026/12/29 16:07:23 metric=put ns=45344656 ref=smf-demo/ResultDataB/9bb047a1-0a05-4392-9f68-de488ff86a29
+runtime3-1  | 2026/12/29 16:07:23 point=T13 ns=62471002208 unix_ns=1798560443598346738 session=fault-279a25-burst2 bucket=yunhe-v22 output=smf-demo/ResultDataB/9bb047a1-0a05-4392-9f68-de488ff86a29
+runtime3-1  | 2026/12/29 16:07:23 point=T14 ns=62471328643 unix_ns=1798560443598346999 task=b24c82f6-1ad8-4752-b810-86d80af73ef0
+runtime3-1  | 2026/12/29 16:07:23 metric=execution ns=67089730 task=b24c82f6-1ad8-4752-b810-86d80af73ef0
+runtime3-1  | 2026/12/29 16:07:23 metric=put ns=56411254 ref=smf-demo/ResultDataB/2053f622-ee83-475a-bc2a-5630a412d5a0
+runtime3-1  | 2026/12/29 16:07:23 point=T13 ns=62479256419 unix_ns=1798560443606275462 session=fault-279a25-burst0 bucket=yunhe-v22 output=smf-demo/ResultDataB/2053f622-ee83-475a-bc2a-5630a412d5a0
+runtime3-1  | 2026/12/29 16:07:23 point=T14 ns=62479264104 unix_ns=1798560443606283074 task=c0138fd3-2ee4-4345-8bce-a7ca5381689c
+runtime3-1  | 2026/12/29 16:07:23 metric=execution ns=74439023 task=c0138fd3-2ee4-4345-8bce-a7ca5381689c
+runtime3-1  | 2026/12/29 16:07:23 point=T09 ns=62561389752 unix_ns=1798560443688408562 task=3f377143-d1be-486d-bec4-22e01d6d98ac target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 metric=load ns=19120 cold=false task=3f377143-d1be-486d-bec4-22e01d6d98ac source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 point=T10 ns=62561418638 unix_ns=1798560443688437694 input=smf-demo/SessionDataA/3969591d-2d63-4d08-bf42-bb2b082a86ca
+runtime3-1  | 2026/12/29 16:07:23 point=T09 ns=62586943222 unix_ns=1798560443713961578 task=820b8e00-f864-4e73-a3cf-d24aab5282b4 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 metric=load ns=118987 cold=false task=820b8e00-f864-4e73-a3cf-d24aab5282b4 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 point=T10 ns=62587063860 unix_ns=1798560443714082216 input=smf-demo/SessionDataA/32fe8645-32fe-46b7-bb13-ab91422acaad
+runtime3-1  | 2026/12/29 16:07:23 metric=get ns=29146673 ref=smf-demo/SessionDataA/3969591d-2d63-4d08-bf42-bb2b082a86ca
+runtime3-1  | 2026/12/29 16:07:23 point=T11 ns=62590576505 unix_ns=1798560443717594861 session=fault-279a25-burst4 input=smf-demo/SessionDataA/3969591d-2d63-4d08-bf42-bb2b082a86ca
+runtime3-1  | 2026/12/29 16:07:23 point=T12 ns=62590682704 unix_ns=1798560443717701060 session=fault-279a25-burst4
+runtime3-1  | 2026/12/29 16:07:23 metric=get ns=11845339 ref=smf-demo/SessionDataA/32fe8645-32fe-46b7-bb13-ab91422acaad
+runtime3-1  | 2026/12/29 16:07:23 point=T11 ns=62598964899 unix_ns=1798560443725983255 session=fault-279a25-burst6 input=smf-demo/SessionDataA/32fe8645-32fe-46b7-bb13-ab91422acaad
+runtime3-1  | 2026/12/29 16:07:23 point=T12 ns=62598964899 unix_ns=1798560443725983255 session=fault-279a25-burst6
+runtime3-1  | 2026/12/29 16:07:23 metric=put ns=30945128 ref=smf-demo/ResultDataB/a0e52fe4-9a6e-4bd5-96ce-a3c13b0d7868
+runtime3-1  | 2026/12/29 16:07:23 point=T13 ns=62629918880 unix_ns=1798560443756946259 session=fault-279a25-burst6 bucket=yunhe-v22 output=smf-demo/ResultDataB/a0e52fe4-9a6e-4bd5-96ce-a3c13b0d7868
+runtime3-1  | 2026/12/29 16:07:23 point=T14 ns=62629929257 unix_ns=1798560443756947613 task=820b8e00-f864-4e73-a3cf-d24aab5282b4
+runtime3-1  | 2026/12/29 16:07:23 metric=execution ns=43003821 task=820b8e00-f864-4e73-a3cf-d24aab5282b4
+runtime3-1  | 2026/12/29 16:07:23 metric=put ns=62318310 ref=smf-demo/ResultDataB/53512339-88df-42f3-99a0-8f904c402263
+runtime3-1  | 2026/12/29 16:07:23 point=T13 ns=62653008809 unix_ns=1798560443780027165 session=fault-279a25-burst4 bucket=yunhe-v22 output=smf-demo/ResultDataB/53512339-88df-42f3-99a0-8f904c402263
+runtime3-1  | 2026/12/29 16:07:23 point=T14 ns=62653019894 unix_ns=1798560443780038250 task=3f377143-d1be-486d-bec4-22e01d6d98ac
+runtime3-1  | 2026/12/29 16:07:23 metric=execution ns=91686383 task=3f377143-d1be-486d-bec4-22e01d6d98ac
+runtime3-1  | 2026/12/29 16:07:23 point=T09 ns=62739746624 unix_ns=1798560443866764980 task=b7b75f0f-2e20-4bfb-9550-cb2083c4558b target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 metric=load ns=21344 cold=false task=b7b75f0f-2e20-4bfb-9550-cb2083c4558b source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 point=T10 ns=62739785660 unix_ns=1798560443866805017 input=smf-demo/SessionDataA/2b640447-1aad-4729-8b0b-248ab85f6d16
+runtime3-1  | 2026/12/29 16:07:23 metric=get ns=10383882 ref=smf-demo/SessionDataA/2b640447-1aad-4729-8b0b-248ab85f6d16
+runtime3-1  | 2026/12/29 16:07:23 point=T11 ns=62750186109 unix_ns=1798560443877204918 session=fault-279a25-burst10 input=smf-demo/SessionDataA/2b640447-1aad-4729-8b0b-248ab85f6d16
+runtime3-1  | 2026/12/29 16:07:23 point=T12 ns=62750191547 unix_ns=1798560443877210301 session=fault-279a25-burst10
+runtime3-1  | 2026/12/29 16:07:23 metric=put ns=28616458 ref=smf-demo/ResultDataB/3522b9b1-747d-483b-a344-42e99e5a0087
+runtime3-1  | 2026/12/29 16:07:23 point=T13 ns=62778859435 unix_ns=1798560443905877791 session=fault-279a25-burst10 bucket=yunhe-v22 output=smf-demo/ResultDataB/3522b9b1-747d-483b-a344-42e99e5a0087
+runtime3-1  | 2026/12/29 16:07:23 point=T14 ns=62778894436 unix_ns=1798560443905912792 task=b7b75f0f-2e20-4bfb-9550-cb2083c4558b
+runtime3-1  | 2026/12/29 16:07:23 metric=execution ns=39166297 task=b7b75f0f-2e20-4bfb-9550-cb2083c4558b
+runtime3-1  | 2026/12/29 16:07:23 point=T09 ns=62851891578 unix_ns=1798560443978909934 task=27360fbd-eac8-4d61-ba89-d3d8756844f3 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 metric=load ns=3140 cold=false task=27360fbd-eac8-4d61-ba89-d3d8756844f3 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 point=T10 ns=62851928518 unix_ns=1798560443978947563 input=smf-demo/SessionDataA/664a09e8-08e7-408d-be19-3cadb02c20ec
+runtime3-1  | 2026/12/29 16:07:23 metric=get ns=10297729 ref=smf-demo/SessionDataA/664a09e8-08e7-408d-be19-3cadb02c20ec
+runtime3-1  | 2026/12/29 16:07:23 point=T11 ns=62862243697 unix_ns=1798560443989289526 session=fault-279a25-burst12 input=smf-demo/SessionDataA/664a09e8-08e7-408d-be19-3cadb02c20ec
+runtime3-1  | 2026/12/29 16:07:23 point=T12 ns=62862274880 unix_ns=1798560443989293236 session=fault-279a25-burst12
+runtime3-1  | 2026/12/29 16:07:23 point=T09 ns=62865207173 unix_ns=1798560443992225529 task=55758e7a-0372-422c-b009-afd40f603d79 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 metric=load ns=13979 cold=false task=55758e7a-0372-422c-b009-afd40f603d79 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:23 point=T10 ns=62865221748 unix_ns=1798560443992240104 input=smf-demo/SessionDataA/d8ef0cb4-ea31-4deb-b89e-dad57621f90c
+runtime3-1  | 2026/12/29 16:07:24 metric=get ns=20469650 ref=smf-demo/SessionDataA/d8ef0cb4-ea31-4deb-b89e-dad57621f90c
+runtime3-1  | 2026/12/29 16:07:24 point=T11 ns=62885707847 unix_ns=1798560444012726649 session=fault-279a25-burst14 input=smf-demo/SessionDataA/d8ef0cb4-ea31-4deb-b89e-dad57621f90c
+runtime3-1  | 2026/12/29 16:07:24 point=T12 ns=62885719972 unix_ns=1798560444012738774 session=fault-279a25-burst14
+runtime3-1  | 2026/12/29 16:07:24 metric=put ns=34816986 ref=smf-demo/ResultDataB/4f0b7d6b-6c41-41fd-835b-ddfdade31e15
+runtime3-1  | 2026/12/29 16:07:24 point=T13 ns=62897186253 unix_ns=1798560444024205265 session=fault-279a25-burst12 bucket=yunhe-v22 output=smf-demo/ResultDataB/4f0b7d6b-6c41-41fd-835b-ddfdade31e15
+runtime3-1  | 2026/12/29 16:07:24 point=T14 ns=62897196999 unix_ns=1798560444024215985 task=27360fbd-eac8-4d61-ba89-d3d8756844f3
+runtime3-1  | 2026/12/29 16:07:24 metric=execution ns=45438589 task=27360fbd-eac8-4d61-ba89-d3d8756844f3
+runtime3-1  | 2026/12/29 16:07:24 metric=put ns=25797541 ref=smf-demo/ResultDataB/5e5231f8-5bdb-402f-8ea2-d1b0a983a098
+runtime3-1  | 2026/12/29 16:07:24 point=T13 ns=62911558966 unix_ns=1798560444038577788 session=fault-279a25-burst14 bucket=yunhe-v22 output=smf-demo/ResultDataB/5e5231f8-5bdb-402f-8ea2-d1b0a983a098
+runtime3-1  | 2026/12/29 16:07:24 point=T14 ns=62911565759 unix_ns=1798560444038584736 task=55758e7a-0372-422c-b009-afd40f603d79
+runtime3-1  | 2026/12/29 16:07:24 metric=execution ns=46376141 task=55758e7a-0372-422c-b009-afd40f603d79
+runtime3-1  | 2026/12/29 16:07:24 point=T09 ns=63001550608 unix_ns=1798560444128569413 task=ea237e5d-007b-4c02-aef8-7b997bfd2bf1 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:24 metric=load ns=404350 cold=false task=ea237e5d-007b-4c02-aef8-7b997bfd2bf1 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:24 point=T10 ns=63001975387 unix_ns=1798560444128994986 input=smf-demo/SessionDataA/c66cfda0-3c8e-4ae0-bb45-d8545c5aea53
+runtime3-1  | 2026/12/29 16:07:24 metric=get ns=5215367 ref=smf-demo/SessionDataA/c66cfda0-3c8e-4ae0-bb45-d8545c5aea53
+runtime3-1  | 2026/12/29 16:07:24 point=T11 ns=63007221807 unix_ns=1798560444134240598 session=fault-279a25-burst17 input=smf-demo/SessionDataA/c66cfda0-3c8e-4ae0-bb45-d8545c5aea53
+runtime3-1  | 2026/12/29 16:07:24 point=T12 ns=63007227274 unix_ns=1798560444134246026 session=fault-279a25-burst17
+runtime3-1  | 2026/12/29 16:07:24 metric=put ns=20151797 ref=smf-demo/ResultDataB/2bdc17c0-83bf-4786-9f13-cd367a621cba
+runtime3-1  | 2026/12/29 16:07:24 point=T13 ns=63027542308 unix_ns=1798560444154560664 session=fault-279a25-burst17 bucket=yunhe-v22 output=smf-demo/ResultDataB/2bdc17c0-83bf-4786-9f13-cd367a621cba
+runtime3-1  | 2026/12/29 16:07:24 point=T14 ns=63027553707 unix_ns=1798560444154572063 task=ea237e5d-007b-4c02-aef8-7b997bfd2bf1
+runtime3-1  | 2026/12/29 16:07:24 metric=execution ns=26067535 task=ea237e5d-007b-4c02-aef8-7b997bfd2bf1
+runtime3-1  | 2026/12/29 16:07:24 point=T09 ns=63041292425 unix_ns=1798560444168310781 task=65567e81-228f-4f92-bb84-573b9df7295a target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:24 metric=load ns=11946 cold=false task=65567e81-228f-4f92-bb84-573b9df7295a source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:24 point=T10 ns=63041312013 unix_ns=1798560444168330369 input=smf-demo/SessionDataA/0738d36f-ed00-4638-b1f1-7223fc51283b
+runtime3-1  | 2026/12/29 16:07:24 point=T09 ns=63055266800 unix_ns=1798560444182285527 task=352688c7-8c94-4ee3-ae3f-0b53bafd757f target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:24 metric=load ns=14902 cold=false task=352688c7-8c94-4ee3-ae3f-0b53bafd757f source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:24 point=T10 ns=63055291905 unix_ns=1798560444182310261 input=smf-demo/SessionDataA/26a07196-30ee-411e-a725-ee2fdd7766eb
+runtime3-1  | 2026/12/29 16:07:24 metric=get ns=18386747 ref=smf-demo/SessionDataA/0738d36f-ed00-4638-b1f1-7223fc51283b
+runtime3-1  | 2026/12/29 16:07:24 point=T11 ns=63059722986 unix_ns=1798560444186741885 session=fault-279a25-burst19 input=smf-demo/SessionDataA/0738d36f-ed00-4638-b1f1-7223fc51283b
+runtime3-1  | 2026/12/29 16:07:24 point=T12 ns=63059728795 unix_ns=1798560444186747587 session=fault-279a25-burst19
+runtime3-1  | 2026/12/29 16:07:24 metric=get ns=10653197 ref=smf-demo/SessionDataA/26a07196-30ee-411e-a725-ee2fdd7766eb
+runtime3-1  | 2026/12/29 16:07:24 point=T11 ns=63065970197 unix_ns=1798560444192989061 session=fault-279a25-burst21 input=smf-demo/SessionDataA/26a07196-30ee-411e-a725-ee2fdd7766eb
+runtime3-1  | 2026/12/29 16:07:24 point=T12 ns=63065976228 unix_ns=1798560444192994998 session=fault-279a25-burst21
+runtime3-1  | 2026/12/29 16:07:24 metric=put ns=23593490 ref=smf-demo/ResultDataB/6dd490bf-452c-4d86-b2b6-fe72355c23fb
+runtime3-1  | 2026/12/29 16:07:24 point=T13 ns=63083345794 unix_ns=1798560444210364614 session=fault-279a25-burst19 bucket=yunhe-v22 output=smf-demo/ResultDataB/6dd490bf-452c-4d86-b2b6-fe72355c23fb
+runtime3-1  | 2026/12/29 16:07:24 point=T14 ns=63083352920 unix_ns=1798560444210371878 task=65567e81-228f-4f92-bb84-573b9df7295a
+runtime3-1  | 2026/12/29 16:07:24 metric=execution ns=42077929 task=65567e81-228f-4f92-bb84-573b9df7295a
+runtime3-1  | 2026/12/29 16:07:24 metric=put ns=24723248 ref=smf-demo/ResultDataB/e54afe74-28c0-4587-a29b-525aec094ac7
+runtime3-1  | 2026/12/29 16:07:24 point=T13 ns=63090719653 unix_ns=1798560444217738009 session=fault-279a25-burst21 bucket=yunhe-v22 output=smf-demo/ResultDataB/e54afe74-28c0-4587-a29b-525aec094ac7
+runtime3-1  | 2026/12/29 16:07:24 point=T14 ns=63090726637 unix_ns=1798560444217744993 task=352688c7-8c94-4ee3-ae3f-0b53bafd757f
+runtime3-1  | 2026/12/29 16:07:24 metric=execution ns=35474752 task=352688c7-8c94-4ee3-ae3f-0b53bafd757f
+runtime3-1  | 2026/12/29 16:07:24 point=T09 ns=63136617819 unix_ns=1798560444263636619 task=6e4c1d04-90b6-4a50-ba86-0f2e1c961b05 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:24 metric=load ns=20032 cold=false task=6e4c1d04-90b6-4a50-ba86-0f2e1c961b05 source=fe0ab4d2-a16e-457b-a279-fe9a1f590b11 target=608a00ac-bc1c-44a1-b03a-d1b5a27aa78a
+runtime3-1  | 2026/12/29 16:07:24 point=T10 ns=63136649505 unix_ns=1798560444263669013 input=smf-demo/SessionDataA/b989a316-415e-4ec9-9c35-0831a38796a4
+runtime3-1  | 2026/12/29 16:07:24 metric=get ns=6864998 ref=smf-demo/SessionDataA/b989a316-415e-4ec9-9c35-0831a38796a4
+runtime3-1  | 2026/12/29 16:07:24 point=T11 ns=63143544735 unix_ns=1798560444270563530 session=fault-279a25-burst23 input=smf-demo/SessionDataA/b989a316-415e-4ec9-9c35-0831a38796a4
+runtime3-1  | 2026/12/29 16:07:24 point=T12 ns=63143550253 unix_ns=1798560444270569007 session=fault-279a25-burst23
+runtime3-1  | 2026/12/29 16:07:24 metric=put ns=13462708 ref=smf-demo/ResultDataB/7027708c-4ec6-4045-a295-43811511c6dc
+runtime3-1  | 2026/12/29 16:07:24 point=T13 ns=63157037800 unix_ns=1798560444284056697 session=fault-279a25-burst23 bucket=yunhe-v22 output=smf-demo/ResultDataB/7027708c-4ec6-4045-a295-43811511c6dc
+runtime3-1  | 2026/12/29 16:07:24 point=T14 ns=63157044642 unix_ns=1798560444284063573 task=6e4c1d04-90b6-4a50-ba86-0f2e1c961b05
+runtime3-1  | 2026/12/29 16:07:24 metric=execution ns=20447875 task=6e4c1d04-90b6-4a50-ba86-0f2e1c961b05
+runtime3-1  | 2026/12/29 16:08:35 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node3.sock ID:runtime-node3 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+runtime3-1  | 2026/12/29 16:08:35 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+runtime3-1  | 2026/12/29 16:08:35 listen=/run/pheromone/ipc/runtime/runtime-node3.sock mode=0660
+runtime3-1  | [2m4:08PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mkXEimFiUe4Mxb7foqRumyZ [2mid=[0mkXEimFiUe4Mxb7foqRumyZ
+runtime3-1  | 2026/12/29 16:08:35 kafka ingress subscribed topic=business-input-node3 group=business-ingress-node3
+runtime3-1  | 2026/12/29 16:08:35 so=libvoicetask.so sha256=f609e286888d3d27548981f8c2542407c6cd458c8939bed4bd2ba9f337c3b658
+runtime3-1  | 2026/12/29 16:08:35 registered identity={RuntimeIdentity:{SchedulerEpoch:02a6de55-64a1-495f-a16d-1677fd17aadf ProcessID:efc5c88b-5f08-446d-940a-e0f60aee8ff4 RuntimeID:runtime-node3} Interval:100000000}
+runtime3-1  | 2026/12/29 16:08:57 business ingress stopped: failed to dial: failed to open connection to kafka:9092: dial tcp 172.18.0.2:9092: connect: connection refused
+runtime3-1  | 2026/12/29 16:08:57 failed to dial: failed to open connection to kafka:9092: dial tcp 172.18.0.2:9092: connect: connection refused
+runtime3-1  | 2026/12/29 16:09:11 v2.1 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node3.sock ID:runtime-node3 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+runtime3-1  | 2026/12/29 16:09:11 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+runtime3-1  | 2026/12/29 16:09:11 listen=/run/pheromone/ipc/runtime/runtime-node3.sock mode=0660
+runtime3-1  | [2m4:09PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mbmfPLVkE7aDSzdoveSCUn2 [2mid=[0mbmfPLVkE7aDSzdoveSCUn2
+runtime3-1  | 2026/12/29 16:09:11 kafka ingress subscribed topic=business-input-node3 group=business-ingress-node3
+runtime3-1  | 2026/12/29 16:09:12 so=libvoicetask.so sha256=f609e286888d3d27548981f8c2542407c6cd458c8939bed4bd2ba9f337c3b658
+runtime3-1  | 2026/12/29 16:09:12 registered identity={RuntimeIdentity:{SchedulerEpoch:02a6de55-64a1-495f-a16d-1677fd17aadf ProcessID:299f5d11-bd43-459d-a4c2-ba767239c7ea RuntimeID:runtime-node3} Interval:100000000}

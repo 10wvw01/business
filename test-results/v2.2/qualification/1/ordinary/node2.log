@@ -1,0 +1,182 @@
+2026/12/29 16:34:07 report node=node3 epoch=9efe3f55-4bd3-4c8c-8053-d5282b44a4f0 seq=112 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:34:07 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=112 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:07 taken=a54e455b-5373-4778-a443-f2a7fa6dafee attempt=4fe08c70-e416-446c-a883-3ba78253fb7e path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112249084930 unix_ns=1798562047366308751 task=a54e455b-5373-4778-a443-f2a7fa6dafee process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.6893939393939394
+2026/12/29 16:34:07 metric=schedule ns=52359 task=a54e455b-5373-4778-a443-f2a7fa6dafee target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112249092958 unix_ns=1798562047366317240 task=a54e455b-5373-4778-a443-f2a7fa6dafee
+2026/12/29 16:34:07 metric=dispatch ns=2404187 task=a54e455b-5373-4778-a443-f2a7fa6dafee state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=a54e455b-5373-4778-a443-f2a7fa6dafee path=[node1 node2]
+2026/12/29 16:34:07 released=a54e455b-5373-4778-a443-f2a7fa6dafee process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:07 taken=7dddb756-3a43-43cf-823d-6ea54e8c5a73 attempt=da0b7fde-219f-4482-9607-2268aea02ae6 path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112283249495 unix_ns=1798562047400473774 task=7dddb756-3a43-43cf-823d-6ea54e8c5a73 process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.6893939393939394
+2026/12/29 16:34:07 metric=schedule ns=41363 task=7dddb756-3a43-43cf-823d-6ea54e8c5a73 target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112283268062 unix_ns=1798562047400492314 task=7dddb756-3a43-43cf-823d-6ea54e8c5a73
+2026/12/29 16:34:07 metric=dispatch ns=3518190 task=7dddb756-3a43-43cf-823d-6ea54e8c5a73 state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=7dddb756-3a43-43cf-823d-6ea54e8c5a73 path=[node1 node2]
+2026/12/29 16:34:07 released=7dddb756-3a43-43cf-823d-6ea54e8c5a73 process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:07 taken=b795d55b-0a90-4d64-94d3-1ca736c46894 attempt=1748144e-858f-4efe-9253-4cf3223b6b7a path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112318781424 unix_ns=1798562047436006307 task=b795d55b-0a90-4d64-94d3-1ca736c46894 process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.6893939393939394
+2026/12/29 16:34:07 metric=schedule ns=56686 task=b795d55b-0a90-4d64-94d3-1ca736c46894 target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112318808459 unix_ns=1798562047436032280 task=b795d55b-0a90-4d64-94d3-1ca736c46894
+2026/12/29 16:34:07 metric=dispatch ns=4056062 task=b795d55b-0a90-4d64-94d3-1ca736c46894 state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=b795d55b-0a90-4d64-94d3-1ca736c46894 path=[node1 node2]
+2026/12/29 16:34:07 released=b795d55b-0a90-4d64-94d3-1ca736c46894 process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:07 point=T02 ns=112392702318 unix_ns=1798562047509926139 category=actor key=smf-demo/ResultDataB/1fc88960-76cb-4481-8309-9b103f7fb197
+2026/12/29 16:34:07 kafka staged request=d02c4f68-a7eb-4a48-bd3d-9a92b475d4f1 partition=0 offset=39
+2026/12/29 16:34:07 callback=3d0d24ef-8f76-472a-8ab1-5cc2c3449a66 output=smf-demo/ResultDataB/1fc88960-76cb-4481-8309-9b103f7fb197 source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:07 point=T02 ns=112407993949 unix_ns=1798562047525218477 category=actor key=smf-demo/ResultDataB/c7c22cee-94f9-440e-9dd7-3f844e06cde6
+2026/12/29 16:34:07 kafka staged request=04df898a-6460-4cb1-aa14-b8407b60f07f partition=0 offset=40
+2026/12/29 16:34:07 point=T02 ns=112414773059 unix_ns=1798562047531996880 category=actor key=smf-demo/ResultDataB/4d896947-0a15-47d9-a838-ead15f0eeae0
+2026/12/29 16:34:07 kafka staged request=e58645a5-d15d-4be8-8c08-ae037b487a87 partition=0 offset=41
+2026/12/29 16:34:07 callback=c4ffc7d5-3e4d-4240-ac2d-e82a01d42df1 output=smf-demo/ResultDataB/c7c22cee-94f9-440e-9dd7-3f844e06cde6 source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:07 callback=6deae870-c722-400f-95a2-9325d49dac58 output=smf-demo/ResultDataB/4d896947-0a15-47d9-a838-ead15f0eeae0 source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:07 taken=e5b85cbb-0257-4d57-a855-8ccba5f766cb attempt=1436fc73-e803-4fbb-8c18-6f2582bbd9d5 path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112476290600 unix_ns=1798562047593514899 task=e5b85cbb-0257-4d57-a855-8ccba5f766cb process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.6893939393939394
+2026/12/29 16:34:07 metric=schedule ns=2169129 task=e5b85cbb-0257-4d57-a855-8ccba5f766cb target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112477700350 unix_ns=1798562047594924624 task=e5b85cbb-0257-4d57-a855-8ccba5f766cb
+2026/12/29 16:34:07 metric=dispatch ns=1805600 task=e5b85cbb-0257-4d57-a855-8ccba5f766cb state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=e5b85cbb-0257-4d57-a855-8ccba5f766cb path=[node1 node2]
+2026/12/29 16:34:07 taken=cab06337-dd9e-4718-a54c-58c3f0495b60 attempt=43a2ea4c-a806-457d-9696-9981b5564b70 path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112496898747 unix_ns=1798562047614123056 task=cab06337-dd9e-4718-a54c-58c3f0495b60 process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.48333333333333334
+2026/12/29 16:34:07 metric=schedule ns=108001 task=cab06337-dd9e-4718-a54c-58c3f0495b60 target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112497429002 unix_ns=1798562047614653314 task=cab06337-dd9e-4718-a54c-58c3f0495b60
+2026/12/29 16:34:07 metric=dispatch ns=5901319 task=cab06337-dd9e-4718-a54c-58c3f0495b60 state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=cab06337-dd9e-4718-a54c-58c3f0495b60 path=[node1 node2]
+2026/12/29 16:34:07 taken=723a7998-d545-4488-a12f-2a8eb356ca73 attempt=4f50d774-7451-4b9e-a5a9-ef9de0e01b67 path=[node1 node3 node2]
+2026/12/29 16:34:07 local=EXHAUSTED task=723a7998-d545-4488-a12f-2a8eb356ca73 path=[node1 node3 node2]
+2026/12/29 16:34:07 released=e5b85cbb-0257-4d57-a855-8ccba5f766cb process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:07 taken=d51f4022-fd60-40c5-897e-b012aacb198a attempt=58a7aba2-4fd2-4951-881d-134b2839fe66 path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112525785586 unix_ns=1798562047643009848 task=d51f4022-fd60-40c5-897e-b012aacb198a process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.48333333333333334
+2026/12/29 16:34:07 metric=schedule ns=66589 task=d51f4022-fd60-40c5-897e-b012aacb198a target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112525817751 unix_ns=1798562047643041998 task=d51f4022-fd60-40c5-897e-b012aacb198a
+2026/12/29 16:34:07 metric=dispatch ns=2321650 task=d51f4022-fd60-40c5-897e-b012aacb198a state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=d51f4022-fd60-40c5-897e-b012aacb198a path=[node1 node2]
+2026/12/29 16:34:07 released=cab06337-dd9e-4718-a54c-58c3f0495b60 process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:07 released=d51f4022-fd60-40c5-897e-b012aacb198a process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:07 point=T02 ns=112589975163 unix_ns=1798562047707199555 category=actor key=smf-demo/ResultDataB/c187a63f-887f-4a6d-9d4c-76d85b3657bc
+2026/12/29 16:34:07 kafka staged request=b87fe34b-d10a-4dcc-87ab-c7c15efc5812 partition=0 offset=42
+2026/12/29 16:34:07 callback=228ad41d-1eb1-4a8f-b478-aef24ac1a11f output=smf-demo/ResultDataB/c187a63f-887f-4a6d-9d4c-76d85b3657bc source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:07 point=T02 ns=112604195952 unix_ns=1798562047721419773 category=actor key=smf-demo/ResultDataB/e1535757-089a-4883-8e54-b823e96698f8
+2026/12/29 16:34:07 kafka staged request=a25c9f54-d968-4555-b37d-eb5aed2238f2 partition=0 offset=43
+2026/12/29 16:34:07 point=T02 ns=112607531968 unix_ns=1798562047724755789 category=actor key=smf-demo/ResultDataB/ebacffca-f1f7-4ea6-87be-5fd2e81c02ef
+2026/12/29 16:34:07 kafka staged request=7f72195f-fb38-4583-8d2e-900d36b07e0a partition=0 offset=44
+2026/12/29 16:34:07 callback=90c2bc2e-4a70-4ff1-8667-216f7bc0a65d output=smf-demo/ResultDataB/ebacffca-f1f7-4ea6-87be-5fd2e81c02ef source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:07 callback=fc143428-73c6-409b-bf4a-291e27dee0bd output=smf-demo/ResultDataB/e1535757-089a-4883-8e54-b823e96698f8 source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:07 taken=bc2cfbcf-bf5a-4195-9942-8a76fcdbcbbd attempt=8d8ae30b-efe2-4a10-ad9c-a32b21b37e0f path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112643363936 unix_ns=1798562047760587757 task=bc2cfbcf-bf5a-4195-9942-8a76fcdbcbbd process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.6893939393939394
+2026/12/29 16:34:07 metric=schedule ns=3708005 task=bc2cfbcf-bf5a-4195-9942-8a76fcdbcbbd target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112643363936 unix_ns=1798562047760587757 task=bc2cfbcf-bf5a-4195-9942-8a76fcdbcbbd
+2026/12/29 16:34:07 metric=dispatch ns=5441256 task=bc2cfbcf-bf5a-4195-9942-8a76fcdbcbbd state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=bc2cfbcf-bf5a-4195-9942-8a76fcdbcbbd path=[node1 node2]
+2026/12/29 16:34:07 taken=20da56b5-3b87-4863-8a71-a6569cdd35ee attempt=8fa7cef3-48fc-41ff-9e7e-b3539ed3bf8d path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112661402699 unix_ns=1798562047778626990 task=20da56b5-3b87-4863-8a71-a6569cdd35ee process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.48333333333333334
+2026/12/29 16:34:07 metric=schedule ns=394421 task=20da56b5-3b87-4863-8a71-a6569cdd35ee target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112661429271 unix_ns=1798562047778653523 task=20da56b5-3b87-4863-8a71-a6569cdd35ee
+2026/12/29 16:34:07 metric=dispatch ns=563979 task=20da56b5-3b87-4863-8a71-a6569cdd35ee state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=20da56b5-3b87-4863-8a71-a6569cdd35ee path=[node1 node2]
+2026/12/29 16:34:07 released=bc2cfbcf-bf5a-4195-9942-8a76fcdbcbbd process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:07 released=20da56b5-3b87-4863-8a71-a6569cdd35ee process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:07 point=T02 ns=112742467090 unix_ns=1798562047859691600 category=actor key=smf-demo/ResultDataB/25d16ddc-1a11-4f13-8f93-b9de76d80aeb
+2026/12/29 16:34:07 kafka staged request=a4fd73fb-0d22-4e27-9524-63319eb59686 partition=0 offset=45
+2026/12/29 16:34:07 point=T02 ns=112748378473 unix_ns=1798562047865602968 category=actor key=smf-demo/ResultDataB/1de99f12-494b-4457-aa59-a908855849ab
+2026/12/29 16:34:07 kafka staged request=7d7a5def-91f9-479d-a62d-5214766122cc partition=0 offset=46
+2026/12/29 16:34:07 callback=ecac9185-612f-47e0-8477-784efc8d2f00 output=smf-demo/ResultDataB/25d16ddc-1a11-4f13-8f93-b9de76d80aeb source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:07 callback=fff8c105-b80b-46dc-ae53-9569a15a1620 output=smf-demo/ResultDataB/1de99f12-494b-4457-aa59-a908855849ab source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:07 taken=9c053ad3-2837-4628-a09d-5c341524b25c attempt=96f014fd-0f2a-475a-9aa4-951e30f78bfa path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112784301148 unix_ns=1798562047901525424 task=9c053ad3-2837-4628-a09d-5c341524b25c process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.6893939393939394
+2026/12/29 16:34:07 metric=schedule ns=71856 task=9c053ad3-2837-4628-a09d-5c341524b25c target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112784320267 unix_ns=1798562047901544514 task=9c053ad3-2837-4628-a09d-5c341524b25c
+2026/12/29 16:34:07 metric=dispatch ns=967209 task=9c053ad3-2837-4628-a09d-5c341524b25c state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=9c053ad3-2837-4628-a09d-5c341524b25c path=[node1 node2]
+2026/12/29 16:34:07 taken=24b816e9-9e4f-4c02-b711-e53dccab348f attempt=d9b9b328-07f9-449f-8907-696146fd8cf8 path=[node1 node2]
+2026/12/29 16:34:07 point=T07 ns=112795061732 unix_ns=1798562047912286054 task=24b816e9-9e4f-4c02-b711-e53dccab348f process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.48333333333333334
+2026/12/29 16:34:07 metric=schedule ns=183787 task=24b816e9-9e4f-4c02-b711-e53dccab348f target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:07 point=T08 ns=112795086293 unix_ns=1798562047912310551 task=24b816e9-9e4f-4c02-b711-e53dccab348f
+2026/12/29 16:34:07 metric=dispatch ns=7245305 task=24b816e9-9e4f-4c02-b711-e53dccab348f state=QUEUED err=<nil>
+2026/12/29 16:34:07 local=ACCEPTED task=24b816e9-9e4f-4c02-b711-e53dccab348f path=[node1 node2]
+2026/12/29 16:34:07 taken=ac096af0-2208-49fd-bb38-d6f4bf86af9d attempt=7c7d44d6-703d-4510-a036-cdabdf78da59 path=[node1 node2]
+2026/12/29 16:34:07 local=EXHAUSTED task=ac096af0-2208-49fd-bb38-d6f4bf86af9d path=[node1 node2]
+2026/12/29 16:34:07 point=T04 ns=112825282584 unix_ns=1798562047942506985 task=ac096af0-2208-49fd-bb38-d6f4bf86af9d attempt=d3cabcee-d895-410c-bde8-ccc3f3459d31 node=node3 score=0.6893939393939394
+2026/12/29 16:34:07 point=T05 ns=112825290532 unix_ns=1798562047942514831 task=ac096af0-2208-49fd-bb38-d6f4bf86af9d attempt=d3cabcee-d895-410c-bde8-ccc3f3459d31 node=node3
+2026/12/29 16:34:07 point=T06 ns=112826772724 unix_ns=1798562047943997041 task=ac096af0-2208-49fd-bb38-d6f4bf86af9d attempt=d3cabcee-d895-410c-bde8-ccc3f3459d31 node=node3
+2026/12/29 16:34:07 released=9c053ad3-2837-4628-a09d-5c341524b25c process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:07 released=24b816e9-9e4f-4c02-b711-e53dccab348f process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:08 point=T02 ns=112891013100 unix_ns=1798562048008237656 category=actor key=smf-demo/ResultDataB/15d14b54-df98-4835-9a81-8efa3e68a21f
+2026/12/29 16:34:08 kafka staged request=572103c2-06af-4a42-a0dd-49d757826a29 partition=0 offset=47
+2026/12/29 16:34:08 point=T02 ns=112902296236 unix_ns=1798562048019520758 category=actor key=smf-demo/ResultDataB/7b8a1e05-d6a3-4fb4-ae19-bf064ff73e0d
+2026/12/29 16:34:08 kafka staged request=b67204a8-99bb-42df-8f04-c3f1c97350af partition=0 offset=48
+2026/12/29 16:34:08 callback=13bbd688-2b8a-4822-869d-5ee587eb8fde output=smf-demo/ResultDataB/15d14b54-df98-4835-9a81-8efa3e68a21f source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:08 callback=954fe1db-98d6-4faf-b845-7a2c63d432f2 output=smf-demo/ResultDataB/7b8a1e05-d6a3-4fb4-ae19-bf064ff73e0d source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:08 report node=node3 epoch=9efe3f55-4bd3-4c8c-8053-d5282b44a4f0 seq=113 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:34:08 taken=0f0df43a-2d23-4000-88d7-431b2b5f8e7e attempt=59536fcc-1928-412f-92c8-1dc1e11bab65 path=[node1 node2]
+2026/12/29 16:34:08 point=T07 ns=112961444972 unix_ns=1798562048078669263 task=0f0df43a-2d23-4000-88d7-431b2b5f8e7e process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.6521164021164021
+2026/12/29 16:34:08 metric=schedule ns=85249 task=0f0df43a-2d23-4000-88d7-431b2b5f8e7e target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:08 point=T08 ns=112961501645 unix_ns=1798562048078725949 task=0f0df43a-2d23-4000-88d7-431b2b5f8e7e
+2026/12/29 16:34:08 metric=dispatch ns=1345938 task=0f0df43a-2d23-4000-88d7-431b2b5f8e7e state=QUEUED err=<nil>
+2026/12/29 16:34:08 local=ACCEPTED task=0f0df43a-2d23-4000-88d7-431b2b5f8e7e path=[node1 node2]
+2026/12/29 16:34:08 released=0f0df43a-2d23-4000-88d7-431b2b5f8e7e process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:08 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=113 available=cpu_m:264  memory_bytes:402653184
+2026/12/29 16:34:08 point=T02 ns=113020799096 unix_ns=1798562048138023476 category=actor key=smf-demo/ResultDataB/769e7288-4477-4a3b-bdcf-5c8fd8877c55
+2026/12/29 16:34:08 kafka staged request=25bd5210-895d-4050-9709-0fb36dad2cb0 partition=0 offset=49
+2026/12/29 16:34:08 callback=a45c55d4-b810-49e6-8b60-1093e89f29c3 output=smf-demo/ResultDataB/769e7288-4477-4a3b-bdcf-5c8fd8877c55 source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+2026/12/29 16:34:08 sample=1100 id={SchedulerEpoch:26bec8da-1c51-4cff-98e3-331f273013b7 ProcessID:4eb0fc78-e7a9-4773-b2a2-a57756b5c675 RuntimeID:runtime-node2} groups=[{GroupID:12112 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:36 Memory:13082624 Queue:0}}] slots=32
+2026/12/29 16:34:09 report node=node3 epoch=9efe3f55-4bd3-4c8c-8053-d5282b44a4f0 seq=114 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:34:09 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=114 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:10 report node=node3 epoch=9efe3f55-4bd3-4c8c-8053-d5282b44a4f0 seq=115 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:34:10 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=115 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:11 report node=node3 epoch=9efe3f55-4bd3-4c8c-8053-d5282b44a4f0 seq=116 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:34:11 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=116 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:12 report node=node3 epoch=9efe3f55-4bd3-4c8c-8053-d5282b44a4f0 seq=117 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:34:12 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=117 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:12 report node=node3 epoch=9efe3f55-4bd3-4c8c-8053-d5282b44a4f0 seq=118 available=
+[2m4:34PM[0m [91mERR[0m EndpointWriter lost connection [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = error reading from server: EOF"
+[2m4:34PM[0m [92mINF[0m EndpointWatcher handling terminated [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2mwatched=[0m0
+[2m4:34PM[0m [92mINF[0m EndpointWriter closing client connection [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090
+[2m4:34PM[0m [92mINF[0m EndpointReader failed to read [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2merror=[0m"rpc error: code = Canceled desc = context canceled"
+[2m4:34PM[0m [92mINF[0m EndpointReader is closing [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu
+2026/12/29 16:34:13 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=118 available=cpu_m:300  memory_bytes:402653184
+[2m4:34PM[0m [92mINF[0m Started EndpointWriter. connecting [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090
+[2m4:34PM[0m [92mINF[0m Started EndpointWatcher [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to create receive stream [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\""
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to connect [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\"" [2mretry=[0m0
+2026/12/29 16:34:14 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=119 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:15 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=120 available=cpu_m:300  memory_bytes:402653184
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to create receive stream [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\""
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to connect [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\"" [2mretry=[0m1
+2026/12/29 16:34:16 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=121 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:17 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=122 available=cpu_m:300  memory_bytes:402653184
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to create receive stream [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\""
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to connect [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\"" [2mretry=[0m2
+2026/12/29 16:34:18 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=123 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:18 sample=1200 id={SchedulerEpoch:26bec8da-1c51-4cff-98e3-331f273013b7 ProcessID:4eb0fc78-e7a9-4773-b2a2-a57756b5c675 RuntimeID:runtime-node2} groups=[{GroupID:12112 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:21 Memory:13271040 Queue:0}}] slots=32
+2026/12/29 16:34:19 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=124 available=cpu_m:300  memory_bytes:402653184
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to create receive stream [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\""
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to connect [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\"" [2mretry=[0m3
+2026/12/29 16:34:20 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=125 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:21 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=126 available=cpu_m:300  memory_bytes:402653184
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to create receive stream [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\""
+[2m4:34PM[0m [91mERR[0m EndpointWriter failed to connect [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2merror=[0m"rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup node3 on 127.0.0.11:53: server misbehaving\"" [2mretry=[0m4
+2026/12/29 16:34:22 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=127 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:23 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=128 available=cpu_m:300  memory_bytes:402653184
+[2m4:34PM[0m [92mINF[0m EndpointWatcher handling terminated [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090 [2mwatched=[0m0
+[2m4:34PM[0m [92mINF[0m [DeadLetter] [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2mpid=[0m"Address:\"node3:8090\"  Id:\"scheduler-actor\"" [2mmessage=[0m"version:\"2.0\"  request_id:\"f4664f77-32ac-432d-ad94-cce9ebf01528\"  sender:{node_id:\"node2\"  epoch:\"26bec8da-1c51-4cff-98e3-331f273013b7\"}  target_id:\"node3\"  target_epoch:\"9efe3f55-4bd3-4c8c-8053-d5282b44a4f0\"  kind:\"Resource.Report\"  payload:\"\\n-\\n\\x05node2\\x12$26bec8da-1c51-4cff-98e3-331f273013b7\\x10v\\x1a\\t\\x08\\xb0\\t\\x10\\x80\\x80\\x80\\x80\\x02\\\"\\t\\x08\\xcc\\x08\\x10\\x80\\x80\\x80\\xc0\\x01\"" [2msender=[0m<nil>
+[2m4:34PM[0m [92mINF[0m [DeadLetter] [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2mpid=[0m"Address:\"node3:8090\"  Id:\"scheduler-actor\"" [2mmessage=[0m"version:\"2.0\"  request_id:\"6cd51d22-0968-41e0-8e89-97f5dc2fe559\"  sender:{node_id:\"node2\"  epoch:\"26bec8da-1c51-4cff-98e3-331f273013b7\"}  target_id:\"node3\"  target_epoch:\"9efe3f55-4bd3-4c8c-8053-d5282b44a4f0\"  kind:\"Resource.Report\"  payload:\"\\n-\\n\\x05node2\\x12$26bec8da-1c51-4cff-98e3-331f273013b7\\x10w\\x1a\\t\\x08\\xb0\\t\\x10\\x80\\x80\\x80\\x80\\x02\\\"\\t\\x08\\xcc\\x08\\x10\\x80\\x80\\x80\\xc0\\x01\"" [2msender=[0m<nil>
+[2m4:34PM[0m [92mINF[0m EndpointWriter closing client connection [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2maddress=[0mnode3:8090
+2026/12/29 16:34:24 taken=f618b2f5-be0a-4a7d-b028-ac1d73e26f9a attempt=3667dd87-1341-44de-a335-89ce9cc73650 path=[node1 node2]
+2026/12/29 16:34:24 point=T07 ns=128982534012 unix_ns=1798562064099758294 task=f618b2f5-be0a-4a7d-b028-ac1d73e26f9a process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 score=0.6893939393939394
+2026/12/29 16:34:24 metric=schedule ns=42574 task=f618b2f5-be0a-4a7d-b028-ac1d73e26f9a target=4eb0fc78-e7a9-4773-b2a2-a57756b5c675
+2026/12/29 16:34:24 point=T08 ns=128982552634 unix_ns=1798562064099776895 task=f618b2f5-be0a-4a7d-b028-ac1d73e26f9a
+2026/12/29 16:34:24 metric=dispatch ns=4296580 task=f618b2f5-be0a-4a7d-b028-ac1d73e26f9a state=QUEUED err=<nil>
+2026/12/29 16:34:24 local=ACCEPTED task=f618b2f5-be0a-4a7d-b028-ac1d73e26f9a path=[node1 node2]
+2026/12/29 16:34:24 report node=node1 epoch=429949c9-46cc-49ad-8e88-ede2db84e9b9 seq=129 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:34:24 point=T02 ns=129010973526 unix_ns=1798562064128198068 category=actor key=smf-demo/ResultDataB/8d2c93e0-b470-4c5d-8dc4-159e31fb28c5
+2026/12/29 16:34:24 kafka staged request=247e39f9-e162-4a30-b329-e7ec8d85d441 partition=0 offset=50
+2026/12/29 16:34:24 released=f618b2f5-be0a-4a7d-b028-ac1d73e26f9a process=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 state=SUCCEEDED
+2026/12/29 16:34:24 callback=1d1e334a-31c2-469b-911f-d94c1b50922b output=smf-demo/ResultDataB/8d2c93e0-b470-4c5d-8dc4-159e31fb28c5 source={Node:{NodeID:node1 Epoch:429949c9-46cc-49ad-8e88-ede2db84e9b9} RuntimeID:runtime-node1 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557} result=<nil>
+[2m4:34PM[0m [92mINF[0m [DeadLetter] [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2mthrottled=[0m9
+2026/12/29 16:34:24 retire=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 exit=false
+2026/12/29 16:34:24 retire=4eb0fc78-e7a9-4773-b2a2-a57756b5c675 exit=true
+2026/12/29 16:34:24 subscription ended: context canceled
+[2m4:34PM[0m [92mINF[0m Killed Proto.Actor server [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu
+[2m4:34PM[0m [92mINF[0m EndpointReader failed to read [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu [2merror=[0m"rpc error: code = Canceled desc = context canceled"
+[2m4:34PM[0m [92mINF[0m EndpointReader is closing [2mlib=[0mProto.Actor [2msystem=[0m7sUE9nQAaiiq2yMRoyKqPu

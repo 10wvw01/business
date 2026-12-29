@@ -1,0 +1,25 @@
+scenario,session,ack,first_objects,tasks,states,exec_reads,callbacks,first_ms,task_ids
+broker,broker1798562536-down,False,0,0,,0,0,,
+broker,broker1798562536-restored,False,0,0,,0,0,,
+broker,broker1798562536-late,True,1,1,SUCCEEDED,1,1,306.602407,61c4a3a3-666c-4b2e-bfc1-890df8cdb6bf
+broker,broker1798562536-probe,True,1,1,SUCCEEDED,1,1,198.80001,64f0fd08-09ac-4000-a0ea-7ac79332a8e3
+commit,commit1798563433-original,True,1,2,SUCCEEDED FAILED,1,1,9237.578013,9e594419-604c-42a4-af0a-16b448fb9310 e30d6638-f832-4e8d-ae53-11c21661ad6c
+commit,commit1798563433-probe,True,1,1,SUCCEEDED,1,1,5047.260664,6d5e5adf-0142-4eb3-92f7-08398379213f
+duplicate_event,duplicate_event1798562524-original,True,1,2,SUCCEEDED SUCCEEDED,2,2,239.877209,3b0c84d1-f682-4c7f-9dc8-b7e691be77ad 6df10389-01d9-4dd5-bc0f-0683b6897542
+duplicate_event,duplicate_event1798562524-probe,True,1,1,SUCCEEDED,1,1,151.66683,345b4947-173a-4532-aced-e8534bee8592
+duplicates,duplicates1798562511-original,True,2,2,SUCCEEDED SUCCEEDED,2,2,55.856925,022501a6-3354-4d55-a755-fe6c8532d4cc bcb6fc47-200c-4e4c-acaa-b38830bab644
+duplicates,duplicates1798562511-probe,True,1,1,SUCCEEDED,1,1,181.28922,18ad8c0a-115d-475c-b8c5-c7a523be0b5c
+gap,gap1798563472-gap,True,0,0,,1,0,,
+gap,gap1798563472-probe,True,0,0,,0,0,,
+interrupted,interrupted1798563412-original,True,1,2,SUCCEEDED,1,1,104.072365,44dad99b-1c8e-4353-9c21-5df9ae231aaa 87fb064c-58ea-461f-9e62-5bf2dc525a59
+interrupted,interrupted1798563412-probe,True,1,1,SUCCEEDED,1,1,55.775236,bd295227-affa-412e-876e-436362e4b2a4
+partition,partition1798562735-isolated,True,1,1,SUCCEEDED,1,1,52.875065,4d319055-821e-4b8a-b989-202e9e6de529
+partition,partition1798562735-probe,True,1,1,SUCCEEDED,1,1,62.740763,32dd01a8-89ba-4136-9883-7ec5838619c3
+pool,pool1798562689-pending,True,1,1,SUCCEEDED,1,1,7691.793488,cf120725-7ec9-4a54-9573-ca2bd8c449fa
+pool,pool1798562689-probe,True,1,1,SUCCEEDED,1,1,152.862334,205d530c-c775-4c63-8f3a-cf1a6a5ba687
+runtime,runtime1798562659-pending,True,1,1,SUCCEEDED,1,1,28688.649602,39531a1c-ced7-4cb4-ac5e-bd0a8099f342
+runtime,runtime1798562659-probe,True,1,1,SUCCEEDED,1,1,15842.617346,2c123b55-d05a-45e9-a2d8-8e4ccfe59a93
+scheduler,scheduler1798562704-pending,True,1,1,SUCCEEDED,1,1,29655.933602,1ac7b711-0ae4-4c82-ae59-4fcb6a351f22
+scheduler,scheduler1798562704-probe,True,1,1,SUCCEEDED,1,1,17008.1152,caf56e10-423e-42d1-a649-d8c0e640276d
+storage,storage1798562640-storage,True,1,1,SUCCEEDED,1,1,12889.373735,0e9a3036-b5f2-494d-8c30-7623a84c5eb3
+storage,storage1798562640-probe,True,1,1,SUCCEEDED,1,1,44.762669,aa0030e7-6b4e-4e6a-ae6f-81e1c1a54052

@@ -1,0 +1,92 @@
+2026/12/29 16:45:04 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:04 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:04 point=ingress ns=37378503124 unix_ns=1798562704380270355 session="scheduler1798562704-pending"
+2026/12/29 16:45:04 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:04 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:04 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:04 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:04 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:04 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:05 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:06 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:08 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:09 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:10 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:11 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:11 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:11 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:11 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:11 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:11 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:11 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:45:11 registered identity={RuntimeIdentity:{SchedulerEpoch:f63e0d4e-9df2-4276-96cc-16b68413e2c1 ProcessID:9666656c-e335-492a-88ed-04c1f5936d81 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:45:11 metric=put ns=12278632 ref=smf-demo/SessionDataA/e92d2d48-1b6b-459a-af84-6c5987af0cc3
+2026/12/29 16:45:11 kafka ingress stored key="scheduler1798562704-pending" partition=0 offset=5540 ref=yunhe-v22/smf-demo/SessionDataA/e92d2d48-1b6b-459a-af84-6c5987af0cc3
+2026/12/29 16:45:17 point=ingress ns=50029247315 unix_ns=1798562717031014515 session="scheduler1798562704-probe"
+2026/12/29 16:45:17 metric=put ns=13438631 ref=smf-demo/SessionDataA/5c18299e-8060-4a54-b335-601edc8d7c19
+2026/12/29 16:45:17 kafka ingress stored key="scheduler1798562704-probe" partition=0 offset=5541 ref=yunhe-v22/smf-demo/SessionDataA/5c18299e-8060-4a54-b335-601edc8d7c19
+2026/12/29 16:45:34 point=T16 ns=67019867154 unix_ns=1798562734021634361 message=78076a51-9951-45da-b3ae-5d730f63dc67 key=smf-demo/ResultDataB/6ac0966f-188b-4f07-a9a5-836444171f42
+2026/12/29 16:45:34 point=T16 ns=67023785624 unix_ns=1798562734025552978 message=4fdb86e6-3577-4448-b79d-842503f8d42c key=smf-demo/ResultDataB/c6da3fe3-6bd5-43da-a47a-6c24cf8ba41c
+2026/12/29 16:45:34 metric=get ns=5611232 ref=smf-demo/ResultDataB/6ac0966f-188b-4f07-a9a5-836444171f42
+2026/12/29 16:45:34 business callback received refs=1
+2026/12/29 16:45:34 callback_complete payload={"SessionID":"scheduler1798562704-pending","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/6ac0966f-188b-4f07-a9a5-836444171f42","type":"ResultDataB"}] at_unix_ns=1798562734027837608
+2026/12/29 16:45:34 message=78076a51-9951-45da-b3ae-5d730f63dc67 pid=9666656c-e335-492a-88ed-04c1f5936d81 ack=true reason=
+2026/12/29 16:45:34 metric=get ns=4540134 ref=smf-demo/ResultDataB/c6da3fe3-6bd5-43da-a47a-6c24cf8ba41c
+2026/12/29 16:45:34 business callback received refs=1
+2026/12/29 16:45:34 callback_complete payload={"SessionID":"scheduler1798562704-probe","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/c6da3fe3-6bd5-43da-a47a-6c24cf8ba41c","type":"ResultDataB"}] at_unix_ns=1798562734030533777
+2026/12/29 16:45:34 message=4fdb86e6-3577-4448-b79d-842503f8d42c pid=9666656c-e335-492a-88ed-04c1f5936d81 ack=true reason=

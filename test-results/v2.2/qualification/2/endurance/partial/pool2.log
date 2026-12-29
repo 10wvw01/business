@@ -1,0 +1,72 @@
+2026/12/29 16:39:24 metric=minio_get ns=4879047 key=smf-demo/SessionDataA/192b3282-d5bc-435f-b7c0-f4323ec486b6
+2026/12/29 16:39:24 metric=minio_put ns=4539441 key=smf-demo/ResultDataB/27cb2418-ca3f-4f0b-a5f6-f0c4e78daff1 request=b8e851e9-73bb-4757-ad99-f3863b78193a ok=true
+2026/12/29 16:39:24 point=stored ns=49396166949 unix_ns=1798562364477598286 key=smf-demo/ResultDataB/27cb2418-ca3f-4f0b-a5f6-f0c4e78daff1 request=b8e851e9-73bb-4757-ad99-f3863b78193a
+2026/12/29 16:39:24 point=published ns=49400201797 unix_ns=1798562364481633143 key=smf-demo/ResultDataB/27cb2418-ca3f-4f0b-a5f6-f0c4e78daff1 request=b8e851e9-73bb-4757-ad99-f3863b78193a
+2026/12/29 16:39:24 committed=true notified=true request=b8e851e9-73bb-4757-ad99-f3863b78193a bucket=yunhe-v22 key=smf-demo/ResultDataB/27cb2418-ca3f-4f0b-a5f6-f0c4e78daff1 type=ResultDataB source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}
+2026/12/29 16:39:29 metric=minio_put ns=5965779 key=smf-demo/SessionDataA/23b1d908-823e-4df4-87b9-eed641e24965 request=a25f655b-8549-4448-8ce6-c18c5c8869c4 ok=true
+2026/12/29 16:39:29 point=stored ns=54083106715 unix_ns=1798562369164537859 key=smf-demo/SessionDataA/23b1d908-823e-4df4-87b9-eed641e24965 request=a25f655b-8549-4448-8ce6-c18c5c8869c4
+2026/12/29 16:39:29 point=published ns=54084372881 unix_ns=1798562369165804209 key=smf-demo/SessionDataA/23b1d908-823e-4df4-87b9-eed641e24965 request=a25f655b-8549-4448-8ce6-c18c5c8869c4
+2026/12/29 16:39:29 committed=true notified=true request=a25f655b-8549-4448-8ce6-c18c5c8869c4 bucket=yunhe-v22 key=smf-demo/SessionDataA/23b1d908-823e-4df4-87b9-eed641e24965 type=SessionDataA source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:39:29 metric=minio_get ns=2913567 key=smf-demo/SessionDataA/23b1d908-823e-4df4-87b9-eed641e24965
+2026/12/29 16:39:29 metric=minio_put ns=4957487 key=smf-demo/ResultDataB/3fe97b6b-55b4-4911-9616-af04b5199fcb request=c501bd7c-2655-4746-a149-ebe4a034edcf ok=true
+2026/12/29 16:39:29 point=stored ns=54094541594 unix_ns=1798562369175972898 key=smf-demo/ResultDataB/3fe97b6b-55b4-4911-9616-af04b5199fcb request=c501bd7c-2655-4746-a149-ebe4a034edcf
+2026/12/29 16:39:29 point=published ns=54095895852 unix_ns=1798562369177327143 key=smf-demo/ResultDataB/3fe97b6b-55b4-4911-9616-af04b5199fcb request=c501bd7c-2655-4746-a149-ebe4a034edcf
+2026/12/29 16:39:29 committed=true notified=true request=c501bd7c-2655-4746-a149-ebe4a034edcf bucket=yunhe-v22 key=smf-demo/ResultDataB/3fe97b6b-55b4-4911-9616-af04b5199fcb type=ResultDataB source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:39:29 metric=minio_get ns=2137721 key=smf-demo/ResultDataB/3fe97b6b-55b4-4911-9616-af04b5199fcb
+2026/12/29 16:39:44 metric=minio_put ns=5577426 key=smf-demo/SessionDataA/ba55820e-2b3e-4ee2-9b28-2b1ee41a5f15 request=a65ab2eb-5b9d-498d-9bbe-d9ad834846e1 ok=true
+2026/12/29 16:39:44 point=stored ns=69082175812 unix_ns=1798562384163606987 key=smf-demo/SessionDataA/ba55820e-2b3e-4ee2-9b28-2b1ee41a5f15 request=a65ab2eb-5b9d-498d-9bbe-d9ad834846e1
+2026/12/29 16:39:44 point=published ns=69082804262 unix_ns=1798562384164237876 key=smf-demo/SessionDataA/ba55820e-2b3e-4ee2-9b28-2b1ee41a5f15 request=a65ab2eb-5b9d-498d-9bbe-d9ad834846e1
+2026/12/29 16:39:44 committed=true notified=true request=a65ab2eb-5b9d-498d-9bbe-d9ad834846e1 bucket=yunhe-v22 key=smf-demo/SessionDataA/ba55820e-2b3e-4ee2-9b28-2b1ee41a5f15 type=SessionDataA source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:39:44 metric=minio_get ns=3160555 key=smf-demo/SessionDataA/ba55820e-2b3e-4ee2-9b28-2b1ee41a5f15
+2026/12/29 16:39:44 metric=minio_put ns=6821741 key=smf-demo/ResultDataB/d2d828b1-dda5-4d48-8e53-c65f59c0a639 request=1ace3330-e065-4559-b1d7-50f9637e031f ok=true
+2026/12/29 16:39:44 point=stored ns=69097240733 unix_ns=1798562384178671887 key=smf-demo/ResultDataB/d2d828b1-dda5-4d48-8e53-c65f59c0a639 request=1ace3330-e065-4559-b1d7-50f9637e031f
+2026/12/29 16:39:44 point=published ns=69097705830 unix_ns=1798562384179139826 key=smf-demo/ResultDataB/d2d828b1-dda5-4d48-8e53-c65f59c0a639 request=1ace3330-e065-4559-b1d7-50f9637e031f
+2026/12/29 16:39:44 committed=true notified=true request=1ace3330-e065-4559-b1d7-50f9637e031f bucket=yunhe-v22 key=smf-demo/ResultDataB/d2d828b1-dda5-4d48-8e53-c65f59c0a639 type=ResultDataB source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:39:44 metric=minio_get ns=3848652 key=smf-demo/ResultDataB/d2d828b1-dda5-4d48-8e53-c65f59c0a639
+2026/12/29 16:39:54 metric=minio_get ns=2279746 key=smf-demo/SessionDataA/ffe5e809-6a7d-4cb9-9b59-dcba2db1bfa1
+2026/12/29 16:39:54 metric=minio_put ns=5503786 key=smf-demo/ResultDataB/d77cbbb4-3d15-4072-8f84-43d0850b18b3 request=ecd2e00d-fa0c-4fb1-aa9a-bdefedf45d8a ok=true
+2026/12/29 16:39:54 point=stored ns=79098777553 unix_ns=1798562394180208741 key=smf-demo/ResultDataB/d77cbbb4-3d15-4072-8f84-43d0850b18b3 request=ecd2e00d-fa0c-4fb1-aa9a-bdefedf45d8a
+2026/12/29 16:39:54 point=published ns=79100029109 unix_ns=1798562394181460439 key=smf-demo/ResultDataB/d77cbbb4-3d15-4072-8f84-43d0850b18b3 request=ecd2e00d-fa0c-4fb1-aa9a-bdefedf45d8a
+2026/12/29 16:39:54 committed=true notified=true request=ecd2e00d-fa0c-4fb1-aa9a-bdefedf45d8a bucket=yunhe-v22 key=smf-demo/ResultDataB/d77cbbb4-3d15-4072-8f84-43d0850b18b3 type=ResultDataB source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}
+gc 2 @84.079s 0%: 0.030+2.5+0.031 ms clock, 0.061+0.055/0.49/1.5+0.063 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:39:59 metric=minio_put ns=7561098 key=smf-demo/SessionDataA/ed0dec39-85e4-4c24-a4fe-1171a674cb7f request=512a638a-c8fc-4669-bff5-302ecfd79b94 ok=true
+2026/12/29 16:39:59 point=stored ns=84083836962 unix_ns=1798562399165268565 key=smf-demo/SessionDataA/ed0dec39-85e4-4c24-a4fe-1171a674cb7f request=512a638a-c8fc-4669-bff5-302ecfd79b94
+2026/12/29 16:39:59 point=published ns=84085765603 unix_ns=1798562399167197149 key=smf-demo/SessionDataA/ed0dec39-85e4-4c24-a4fe-1171a674cb7f request=512a638a-c8fc-4669-bff5-302ecfd79b94
+2026/12/29 16:39:59 committed=true notified=true request=512a638a-c8fc-4669-bff5-302ecfd79b94 bucket=yunhe-v22 key=smf-demo/SessionDataA/ed0dec39-85e4-4c24-a4fe-1171a674cb7f type=SessionDataA source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:39:59 metric=minio_get ns=4442190 key=smf-demo/SessionDataA/ed0dec39-85e4-4c24-a4fe-1171a674cb7f
+2026/12/29 16:39:59 metric=minio_put ns=6971816 key=smf-demo/ResultDataB/aa4a953b-3f38-4ef9-8b59-ca5f4dd4c9a3 request=0932eb53-e627-421a-a094-f8a5bfd19c0b ok=true
+2026/12/29 16:39:59 point=stored ns=84101207119 unix_ns=1798562399182638060 key=smf-demo/ResultDataB/aa4a953b-3f38-4ef9-8b59-ca5f4dd4c9a3 request=0932eb53-e627-421a-a094-f8a5bfd19c0b
+2026/12/29 16:39:59 point=published ns=84104212177 unix_ns=1798562399185643641 key=smf-demo/ResultDataB/aa4a953b-3f38-4ef9-8b59-ca5f4dd4c9a3 request=0932eb53-e627-421a-a094-f8a5bfd19c0b
+2026/12/29 16:39:59 committed=true notified=true request=0932eb53-e627-421a-a094-f8a5bfd19c0b bucket=yunhe-v22 key=smf-demo/ResultDataB/aa4a953b-3f38-4ef9-8b59-ca5f4dd4c9a3 type=ResultDataB source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:39:59 metric=minio_get ns=4146039 key=smf-demo/ResultDataB/aa4a953b-3f38-4ef9-8b59-ca5f4dd4c9a3
+2026/12/29 16:40:14 metric=minio_put ns=5712161 key=smf-demo/SessionDataA/41606608-d1bb-402c-a1be-ab7981eabdf4 request=6db7e633-4e84-48c2-814e-d9f5eef1af04 ok=true
+2026/12/29 16:40:14 point=stored ns=99081849948 unix_ns=1798562414163281367 key=smf-demo/SessionDataA/41606608-d1bb-402c-a1be-ab7981eabdf4 request=6db7e633-4e84-48c2-814e-d9f5eef1af04
+2026/12/29 16:40:14 point=published ns=99082621295 unix_ns=1798562414164052707 key=smf-demo/SessionDataA/41606608-d1bb-402c-a1be-ab7981eabdf4 request=6db7e633-4e84-48c2-814e-d9f5eef1af04
+2026/12/29 16:40:14 committed=true notified=true request=6db7e633-4e84-48c2-814e-d9f5eef1af04 bucket=yunhe-v22 key=smf-demo/SessionDataA/41606608-d1bb-402c-a1be-ab7981eabdf4 type=SessionDataA source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:40:14 metric=minio_get ns=5588678 key=smf-demo/SessionDataA/41606608-d1bb-402c-a1be-ab7981eabdf4
+2026/12/29 16:40:14 metric=minio_put ns=7761086 key=smf-demo/ResultDataB/51dcdf8c-53d4-4240-8dd1-ee1dcde52811 request=4a287eb9-cb39-4896-ace6-2623699cbeda ok=true
+2026/12/29 16:40:14 point=stored ns=99099361503 unix_ns=1798562414180792875 key=smf-demo/ResultDataB/51dcdf8c-53d4-4240-8dd1-ee1dcde52811 request=4a287eb9-cb39-4896-ace6-2623699cbeda
+2026/12/29 16:40:14 point=published ns=99100024758 unix_ns=1798562414181456077 key=smf-demo/ResultDataB/51dcdf8c-53d4-4240-8dd1-ee1dcde52811 request=4a287eb9-cb39-4896-ace6-2623699cbeda
+2026/12/29 16:40:14 committed=true notified=true request=4a287eb9-cb39-4896-ace6-2623699cbeda bucket=yunhe-v22 key=smf-demo/ResultDataB/51dcdf8c-53d4-4240-8dd1-ee1dcde52811 type=ResultDataB source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:40:14 metric=minio_get ns=3506690 key=smf-demo/ResultDataB/51dcdf8c-53d4-4240-8dd1-ee1dcde52811
+2026/12/29 16:40:24 metric=minio_get ns=6603012 key=smf-demo/SessionDataA/b5c94ea2-38fe-40bd-8425-453505b54fa8
+2026/12/29 16:40:24 metric=minio_put ns=10262522 key=smf-demo/ResultDataB/70625bc5-559c-4eb3-96cd-837c69179c3a request=c2c6b1fd-5d79-4066-99ee-8a2d403d19e3 ok=true
+2026/12/29 16:40:24 point=stored ns=109104975567 unix_ns=1798562424186406739 key=smf-demo/ResultDataB/70625bc5-559c-4eb3-96cd-837c69179c3a request=c2c6b1fd-5d79-4066-99ee-8a2d403d19e3
+2026/12/29 16:40:24 point=published ns=109107366902 unix_ns=1798562424188798152 key=smf-demo/ResultDataB/70625bc5-559c-4eb3-96cd-837c69179c3a request=c2c6b1fd-5d79-4066-99ee-8a2d403d19e3
+2026/12/29 16:40:24 committed=true notified=true request=c2c6b1fd-5d79-4066-99ee-8a2d403d19e3 bucket=yunhe-v22 key=smf-demo/ResultDataB/70625bc5-559c-4eb3-96cd-837c69179c3a type=ResultDataB source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}
+2026/12/29 16:40:29 metric=minio_put ns=5380452 key=smf-demo/SessionDataA/0c7e80db-bc6a-4a4f-8195-c49afc75ca74 request=f9183e70-ff07-41d1-9010-08d889b8b754 ok=true
+2026/12/29 16:40:29 point=stored ns=114081011872 unix_ns=1798562429162443003 key=smf-demo/SessionDataA/0c7e80db-bc6a-4a4f-8195-c49afc75ca74 request=f9183e70-ff07-41d1-9010-08d889b8b754
+2026/12/29 16:40:29 point=published ns=114081661992 unix_ns=1798562429163093296 key=smf-demo/SessionDataA/0c7e80db-bc6a-4a4f-8195-c49afc75ca74 request=f9183e70-ff07-41d1-9010-08d889b8b754
+2026/12/29 16:40:29 committed=true notified=true request=f9183e70-ff07-41d1-9010-08d889b8b754 bucket=yunhe-v22 key=smf-demo/SessionDataA/0c7e80db-bc6a-4a4f-8195-c49afc75ca74 type=SessionDataA source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:40:29 metric=minio_get ns=2595935 key=smf-demo/SessionDataA/0c7e80db-bc6a-4a4f-8195-c49afc75ca74
+2026/12/29 16:40:29 metric=minio_put ns=4577250 key=smf-demo/ResultDataB/a5ed2d5b-4f04-47e9-be17-5d9059f383ba request=58757093-5920-4ce0-a8c4-60d9656b4ab3 ok=true
+2026/12/29 16:40:29 point=stored ns=114091741915 unix_ns=1798562429173174563 key=smf-demo/ResultDataB/a5ed2d5b-4f04-47e9-be17-5d9059f383ba request=58757093-5920-4ce0-a8c4-60d9656b4ab3
+2026/12/29 16:40:29 point=published ns=114093125538 unix_ns=1798562429174556911 key=smf-demo/ResultDataB/a5ed2d5b-4f04-47e9-be17-5d9059f383ba request=58757093-5920-4ce0-a8c4-60d9656b4ab3
+2026/12/29 16:40:29 committed=true notified=true request=58757093-5920-4ce0-a8c4-60d9656b4ab3 bucket=yunhe-v22 key=smf-demo/ResultDataB/a5ed2d5b-4f04-47e9-be17-5d9059f383ba type=ResultDataB source={Node:{NodeID:node2 Epoch:0a25a6f9-deca-4171-bf18-06410065cc1e} RuntimeID:runtime-node2 ProcessID:e26209c1-5161-4ff6-a783-a6ba3298a283}
+2026/12/29 16:40:29 metric=minio_get ns=3770971 key=smf-demo/ResultDataB/a5ed2d5b-4f04-47e9-be17-5d9059f383ba
+gc 3 @118.665s 0%: 0.081+1.2+0.006 ms clock, 0.16+0/0.26/1.0+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:40:39 metric=minio_get ns=3612336 key=smf-demo/SessionDataA/ccfcd5b3-7bf8-4a7f-9d69-75cef115200f
+2026/12/29 16:40:39 metric=minio_put ns=8343579 key=smf-demo/ResultDataB/cf864650-05dd-4ea5-9428-a20078d3415e request=8a07c3b5-5976-4cf9-957a-2d40777892b8 ok=true
+2026/12/29 16:40:39 point=stored ns=124104532328 unix_ns=1798562439185963031 key=smf-demo/ResultDataB/cf864650-05dd-4ea5-9428-a20078d3415e request=8a07c3b5-5976-4cf9-957a-2d40777892b8
+2026/12/29 16:40:39 point=published ns=124106823015 unix_ns=1798562439188254325 key=smf-demo/ResultDataB/cf864650-05dd-4ea5-9428-a20078d3415e request=8a07c3b5-5976-4cf9-957a-2d40777892b8
+2026/12/29 16:40:39 committed=true notified=true request=8a07c3b5-5976-4cf9-957a-2d40777892b8 bucket=yunhe-v22 key=smf-demo/ResultDataB/cf864650-05dd-4ea5-9428-a20078d3415e type=ResultDataB source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}

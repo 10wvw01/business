@@ -1,0 +1,115 @@
+ Container yunhe-qualification-pool1-1  Recreate
+ Container yunhe-qualification-pool3-1  Recreate
+ Container yunhe-qualification-pool2-1  Recreate
+ Container yunhe-qualification-pool1-1  Recreated
+ Container yunhe-qualification-node1-1  Recreate
+ Container yunhe-qualification-pool3-1  Recreated
+ Container yunhe-qualification-node3-1  Recreate
+ Container yunhe-qualification-pool2-1  Recreated
+ Container yunhe-qualification-node2-1  Recreate
+ Container yunhe-qualification-node1-1  Recreated
+ Container yunhe-qualification-runtime1-1  Recreate
+ Container yunhe-qualification-node2-1  Recreated
+ Container yunhe-qualification-runtime2-1  Recreate
+ Container yunhe-qualification-node3-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreate
+ Container yunhe-qualification-runtime1-1  Recreated
+ Container yunhe-qualification-runtime2-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreated
+ Container yunhe-qualification-pool3-1  Starting
+ Container yunhe-qualification-pool2-1  Starting
+ Container yunhe-qualification-pool1-1  Starting
+ Container yunhe-qualification-pool1-1  Started
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool3-1  Started
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Starting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Starting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Starting
+ Container yunhe-qualification-node3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node2-1  Started
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node1-1  Started
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Starting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime1-1  Starting
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-runtime2-1  Started
+ Container yunhe-qualification-runtime1-1  Started
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+
+start 1798563691941114020 1 1
+b1-1-7f128ea8-049
+b1-1-7f128ea8-149
+b1-1-7f128ea8-249
+b1-1-7f128ea8-349
+b1-1-7f128ea8-449
+b1-1-7f128ea8-549
+end 1798563718515024946 1 1
+start 1798563722319551515 1 2
+b2-1-a0d70aa2-049
+b2-1-a0d70aa2-149
+b2-1-a0d70aa2-249
+b2-1-a0d70aa2-349
+b2-1-a0d70aa2-449
+b2-1-a0d70aa2-549
+end 1798563743127587649 1 2
+start 1798563746559701474 2 1
+b1-2-69f3c97a-049
+b1-2-69f3c97a-149
+b1-2-69f3c97a-249
+b1-2-69f3c97a-349
+b1-2-69f3c97a-449
+b1-2-69f3c97a-549
+end 1798563767068733915 2 1
+start 1798563770573128155 2 2
+b2-2-301d6a7c-049
+b2-2-301d6a7c-149
+b2-2-301d6a7c-249
+b2-2-301d6a7c-349
+b2-2-301d6a7c-449
+b2-2-301d6a7c-549
+end 1798563796244741257 2 2
+start 1798563799661352648 3 1
+b1-3-94bba719-049
+b1-3-94bba719-149
+b1-3-94bba719-249
+b1-3-94bba719-349
+b1-3-94bba719-449
+b1-3-94bba719-549
+end 1798563820272599241 3 1
+start 1798563823700351176 3 2
+b2-3-cfcec815-049
+b2-3-cfcec815-149
+b2-3-cfcec815-249
+b2-3-cfcec815-349
+b2-3-cfcec815-449
+b2-3-cfcec815-549
+end 1798563848280213074 3 2

@@ -1,0 +1,17 @@
+2026/12/29 17:09:16 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/29 17:09:16 listen=/run/pheromone/ipc/datapool.sock mode=0660
+2026/12/29 17:09:55 metric=minio_get ns=5529475 key=smf-demo/SessionDataA/a516ea74-bdd5-4048-93f4-85a36852d202
+2026/12/29 17:09:55 metric=minio_put ns=6152674 key=smf-demo/ResultDataB/6cc3dbe1-1cb6-4536-99c5-72d1e553ac10 request=da93c2e3-a3a9-4793-8e69-965ee634e944 ok=true
+2026/12/29 17:09:55 point=stored ns=38940279909 unix_ns=1798564195703225031 key=smf-demo/ResultDataB/6cc3dbe1-1cb6-4536-99c5-72d1e553ac10 request=da93c2e3-a3a9-4793-8e69-965ee634e944
+2026/12/29 17:09:55 point=published ns=38963362522 unix_ns=1798564195726307644 key=smf-demo/ResultDataB/6cc3dbe1-1cb6-4536-99c5-72d1e553ac10 request=da93c2e3-a3a9-4793-8e69-965ee634e944
+2026/12/29 17:09:55 committed=true notified=true request=da93c2e3-a3a9-4793-8e69-965ee634e944 bucket=yunhe-v22 key=smf-demo/ResultDataB/6cc3dbe1-1cb6-4536-99c5-72d1e553ac10 type=ResultDataB source={Node:{NodeID:node1 Epoch:e8026b69-b27b-474f-82e3-9e23901b96f9} RuntimeID:runtime-node1 ProcessID:9829a044-1f44-459e-adb0-266382425ae3}
+2026/12/29 17:09:56 metric=minio_put ns=7736885 key=smf-demo/SessionDataA/0f855f5e-2297-4cfd-98af-f6e54a544a48 request=c30add55-a051-4add-a590-18a1a5728a59 ok=true
+2026/12/29 17:09:56 point=stored ns=39270269778 unix_ns=1798564196033214900 key=smf-demo/SessionDataA/0f855f5e-2297-4cfd-98af-f6e54a544a48 request=c30add55-a051-4add-a590-18a1a5728a59
+2026/12/29 17:09:56 point=published ns=39273033666 unix_ns=1798564196035979411 key=smf-demo/SessionDataA/0f855f5e-2297-4cfd-98af-f6e54a544a48 request=c30add55-a051-4add-a590-18a1a5728a59
+2026/12/29 17:09:56 committed=true notified=true request=c30add55-a051-4add-a590-18a1a5728a59 bucket=yunhe-v22 key=smf-demo/SessionDataA/0f855f5e-2297-4cfd-98af-f6e54a544a48 type=SessionDataA source={Node:{NodeID:node2 Epoch:9556eab3-6c7f-425e-9b65-f0edb212cf82} RuntimeID:runtime-node2 ProcessID:e677d2ed-de05-4247-bef5-ccf8f8cc84e4}
+2026/12/29 17:09:56 metric=minio_get ns=2626970 key=smf-demo/SessionDataA/0f855f5e-2297-4cfd-98af-f6e54a544a48
+2026/12/29 17:09:56 metric=minio_put ns=6778441 key=smf-demo/ResultDataB/87eca97a-15f1-4f21-9dec-b39589560728 request=4cfcf65a-ae65-40c0-82fd-eb8dfd65c33d ok=true
+2026/12/29 17:09:56 point=stored ns=39287268594 unix_ns=1798564196050213716 key=smf-demo/ResultDataB/87eca97a-15f1-4f21-9dec-b39589560728 request=4cfcf65a-ae65-40c0-82fd-eb8dfd65c33d
+2026/12/29 17:09:56 point=published ns=39290745930 unix_ns=1798564196053691654 key=smf-demo/ResultDataB/87eca97a-15f1-4f21-9dec-b39589560728 request=4cfcf65a-ae65-40c0-82fd-eb8dfd65c33d
+2026/12/29 17:09:56 committed=true notified=true request=4cfcf65a-ae65-40c0-82fd-eb8dfd65c33d bucket=yunhe-v22 key=smf-demo/ResultDataB/87eca97a-15f1-4f21-9dec-b39589560728 type=ResultDataB source={Node:{NodeID:node2 Epoch:9556eab3-6c7f-425e-9b65-f0edb212cf82} RuntimeID:runtime-node2 ProcessID:e677d2ed-de05-4247-bef5-ccf8f8cc84e4}
+2026/12/29 17:09:56 metric=minio_get ns=5773745 key=smf-demo/ResultDataB/87eca97a-15f1-4f21-9dec-b39589560728

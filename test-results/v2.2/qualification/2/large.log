@@ -1,0 +1,39 @@
+Created topic qualified-large.
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Recreate
+ Container yunhe-qualification-runtime3-1  Recreated
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+
+large1048576 ['2026/12/29 16:37:59 point=ingress ns=7556193497 unix_ns=1798562279843033552 session="large1048576"', '2026/12/29 16:38:00 kafka ingress stored key="large1048576" partition=0 offset=0 ref=yunhe-v22/smf-demo/SessionDataA/ca7ece5d-6bdb-4316-96a4-318e363c33f7', '2026/12/29 16:38:00 point=T11 ns=7857822562 unix_ns=1798562280144662544 session=large1048576 input=smf-demo/SessionDataA/ca7ece5d-6bdb-4316-96a4-318e363c33f7', '2026/12/29 16:38:00 point=T12 ns=7857836880 unix_ns=1798562280144676827 session=large1048576', '2026/12/29 16:38:00 point=T13 ns=7976730076 unix_ns=1798562280263570107 session=large1048576 bucket=yunhe-v22 output=smf-demo/ResultDataB/59a5e081-5ecf-430c-9d87-f420c871e64c', '2026/12/29 16:38:00 callback_complete payload={"SessionID":"large1048576","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/59a5e081-5ecf-430c-9d87-f420c871e64c","type":"ResultDataB"}] at_unix_ns=1798562280365561349']
+large10485760 ['2026/12/29 16:38:12 point=ingress ns=20085898086 unix_ns=1798562292372738172 session="large10485760"', '2026/12/29 16:38:14 kafka ingress stored key="large10485760" partition=0 offset=1 ref=yunhe-v22/smf-demo/SessionDataA/9cff7267-6660-4fe9-b633-7f71466a97f6', '2026/12/29 16:38:15 point=T11 ns=23469448083 unix_ns=1798562295756296583 session=large10485760 input=smf-demo/SessionDataA/9cff7267-6660-4fe9-b633-7f71466a97f6', '2026/12/29 16:38:15 point=T12 ns=23469467465 unix_ns=1798562295756307448 session=large10485760', '2026/12/29 16:38:17 point=T13 ns=24901799898 unix_ns=1798562297188639415 session=large10485760 bucket=yunhe-v22 output=smf-demo/ResultDataB/5458ef91-21a4-472d-b5fb-50c1bbfa1a63']
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                                        HOST            CLIENT-ID
+large-only      qualified-large 0          2               2               0               business-runtime@457becf61d10 (github.com/segmentio/kafka-go)-7f8015f8-9bec-486e-ae0f-66192ea50c63 /172.19.0.10    business-runtime@457becf61d10 (github.com/segmentio/kafka-go)
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Running
+ Container yunhe-qualification-runtime3-1  Recreate
+ Container yunhe-qualification-runtime3-1  Recreated
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+

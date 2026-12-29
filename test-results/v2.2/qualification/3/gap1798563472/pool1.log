@@ -1,0 +1,4 @@
+2026/12/29 16:57:52 metric=minio_put ns=9636590 key=smf-demo/SessionDataA/843a15c8-8bb7-4c6c-873a-ed4cec42b9d0 request=d65fa3df-3378-4c8b-83a9-4a3e24637c5d ok=true
+2026/12/29 16:57:52 point=stored ns=775711353981 unix_ns=1798563472920475634 key=smf-demo/SessionDataA/843a15c8-8bb7-4c6c-873a-ed4cec42b9d0 request=d65fa3df-3378-4c8b-83a9-4a3e24637c5d
+2026/12/29 16:57:57 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-001.sock ID:runtime-001 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/29 16:57:57 listen=/run/pheromone/ipc/datapool.sock mode=0660

@@ -1,0 +1,45 @@
+Created topic qualified-extended.
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Recreate
+ Container yunhe-qualification-node3-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreate
+ Container yunhe-qualification-runtime3-1  Recreated
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Starting
+ Container yunhe-qualification-node3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+
+qualified-extended1048576 ['2026/12/29 16:41:15 point=ingress ns=7549621553 unix_ns=1798562475840044978 session="qualified-extended1048576"', '2026/12/29 16:41:16 kafka ingress stored key="qualified-extended1048576" partition=0 offset=0 ref=yunhe-v22/smf-demo/SessionDataA/cce7cb9b-f66e-443b-ba32-39d7414c0f16', '2026/12/29 16:41:16 point=T11 ns=7862233572 unix_ns=1798562476152656211 session=qualified-extended1048576 input=smf-demo/SessionDataA/cce7cb9b-f66e-443b-ba32-39d7414c0f16', '2026/12/29 16:41:16 point=T12 ns=7862238885 unix_ns=1798562476152661943 session=qualified-extended1048576', '2026/12/29 16:41:16 point=T13 ns=7974126859 unix_ns=1798562476264549498 session=qualified-extended1048576 bucket=yunhe-v22 output=smf-demo/ResultDataB/f21692c4-9024-49dd-bb6a-edc1fa4e5ace', '2026/12/29 16:41:16 callback_complete payload={"SessionID":"qualified-extended1048576","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/f21692c4-9024-49dd-bb6a-edc1fa4e5ace","type":"ResultDataB"}] at_unix_ns=1798562476390101431']
+qualified-extended10485760 ['2026/12/29 16:41:28 point=ingress ns=20015340459 unix_ns=1798562488305763098 session="qualified-extended10485760"', '2026/12/29 16:41:29 kafka ingress stored key="qualified-extended10485760" partition=0 offset=1 ref=yunhe-v22/smf-demo/SessionDataA/2f67f6f6-680b-426d-915e-8fdab21a0a0b', '2026/12/29 16:41:30 point=T11 ns=22634025839 unix_ns=1798562490924448478 session=qualified-extended10485760 input=smf-demo/SessionDataA/2f67f6f6-680b-426d-915e-8fdab21a0a0b', '2026/12/29 16:41:30 point=T12 ns=22634108849 unix_ns=1798562490924531488 session=qualified-extended10485760', '2026/12/29 16:41:31 point=T13 ns=23666327394 unix_ns=1798562491956750532 session=qualified-extended10485760 bucket=yunhe-v22 output=smf-demo/ResultDataB/383e45fa-4bb3-4b69-8145-5cd040d43655', '2026/12/29 16:41:33 callback_complete payload={"SessionID":"qualified-extended10485760","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/383e45fa-4bb3-4b69-8145-5cd040d43655","type":"ResultDataB"}] at_unix_ns=1798562493040058607']
+GROUP              TOPIC              PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                                        HOST            CLIENT-ID
+qualified-extended qualified-extended 0          2               2               0               business-runtime@052967ab04dd (github.com/segmentio/kafka-go)-4a627edb-0833-4dde-bee3-127c7162d300 /172.19.0.10    business-runtime@052967ab04dd (github.com/segmentio/kafka-go)
+ Container yunhe-qualification-pool3-1  Running
+ Container yunhe-qualification-node3-1  Recreate
+ Container yunhe-qualification-node3-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreate
+ Container yunhe-qualification-runtime3-1  Recreated
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Starting
+ Container yunhe-qualification-node3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+

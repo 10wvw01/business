@@ -1,0 +1,29 @@
+2026/12/29 16:56:52 point=ingress ns=953681489306 unix_ns=1798563412286354687 session="interrupted1798563412-original"
+2026/12/29 16:56:52 metric=put ns=11570834 ref=smf-demo/SessionDataA/3356bddf-fe59-4e1e-ad17-1854cee39eca
+2026/12/29 16:56:52 kafka ingress stored key="interrupted1798563412-original" partition=0 offset=20 ref=yunhe-v22/smf-demo/SessionDataA/3356bddf-fe59-4e1e-ad17-1854cee39eca
+2026/12/29 16:56:52 point=T09 ns=953694637713 unix_ns=1798563412299452856 task=44dad99b-1c8e-4353-9c21-5df9ae231aaa target=0a8ebb20-db0b-4d49-96bc-1e858778a347
+2026/12/29 16:56:52 metric=load ns=19553 cold=false task=44dad99b-1c8e-4353-9c21-5df9ae231aaa source=0a8ebb20-db0b-4d49-96bc-1e858778a347 target=0a8ebb20-db0b-4d49-96bc-1e858778a347
+2026/12/29 16:56:52 point=T10 ns=953694672334 unix_ns=1798563412299488133 input=smf-demo/SessionDataA/3356bddf-fe59-4e1e-ad17-1854cee39eca
+2026/12/29 16:56:52 metric=get ns=4106218 ref=smf-demo/SessionDataA/3356bddf-fe59-4e1e-ad17-1854cee39eca
+2026/12/29 16:56:52 point=T11 ns=953699026920 unix_ns=1798563412303844274 session=interrupted1798563412-original input=smf-demo/SessionDataA/3356bddf-fe59-4e1e-ad17-1854cee39eca
+2026/12/29 16:56:52 point=T12 ns=953699033813 unix_ns=1798563412303848512 session=interrupted1798563412-original
+2026/12/29 16:56:52 point=T16 ns=953710086040 unix_ns=1798563412314901266 message=2ea531e7-9081-4cfd-b844-6ba56dd5d977 key=smf-demo/ResultDataB/5b82bb44-2a26-4e45-b622-ada2353ae970
+2026/12/29 16:56:52 metric=put ns=11396910 ref=smf-demo/ResultDataB/5b82bb44-2a26-4e45-b622-ada2353ae970
+2026/12/29 16:56:52 point=T13 ns=953710455272 unix_ns=1798563412315269971 session=interrupted1798563412-original bucket=yunhe-v22 output=smf-demo/ResultDataB/5b82bb44-2a26-4e45-b622-ada2353ae970
+2026/12/29 16:56:52 point=T14 ns=953710461861 unix_ns=1798563412315276560 task=44dad99b-1c8e-4353-9c21-5df9ae231aaa
+2026/12/29 16:56:52 metric=execution ns=15946240 task=44dad99b-1c8e-4353-9c21-5df9ae231aaa
+2026/12/29 16:56:52 metric=get ns=6177908 ref=smf-demo/ResultDataB/5b82bb44-2a26-4e45-b622-ada2353ae970
+2026/12/29 16:56:52 business callback received refs=1
+2026/12/29 16:56:52 callback_complete payload={"SessionID":"interrupted1798563412-original","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/5b82bb44-2a26-4e45-b622-ada2353ae970","type":"ResultDataB"}] at_unix_ns=1798563412321455032
+2026/12/29 16:56:52 message=2ea531e7-9081-4cfd-b844-6ba56dd5d977 pid=0a8ebb20-db0b-4d49-96bc-1e858778a347 ack=true reason=
+2026/12/29 16:56:52 point=T09 ns=954245461429 unix_ns=1798563412850276583 task=87fb064c-58ea-461f-9e62-5bf2dc525a59 target=0a8ebb20-db0b-4d49-96bc-1e858778a347
+2026/12/29 16:56:52 metric=load ns=21692 cold=false task=87fb064c-58ea-461f-9e62-5bf2dc525a59 source=0a8ebb20-db0b-4d49-96bc-1e858778a347 target=0a8ebb20-db0b-4d49-96bc-1e858778a347
+2026/12/29 16:56:52 point=T10 ns=954245495936 unix_ns=1798563412850311477 input=smf-demo/SessionDataA/3356bddf-fe59-4e1e-ad17-1854cee39eca
+2026/12/29 16:57:06 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node2.sock ID:runtime-node2 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/29 16:57:07 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/29 16:57:07 listen=/run/pheromone/ipc/runtime/runtime-node2.sock mode=0660
+[2m4:57PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mgiPTo8Ljx8A4sy6Hknm8hL [2mid=[0mgiPTo8Ljx8A4sy6Hknm8hL
+2026/12/29 16:57:07 kafka ingress subscribed topic=business-input-node2 group=business-ingress-node2
+2026/12/29 16:57:07 dial unix /run/pheromone/ipc/node.sock: connect: connection refused
+2026/12/29 16:57:07 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+2026/12/29 16:57:07 registered identity={RuntimeIdentity:{SchedulerEpoch:78c9ae2f-0d11-44d3-93a5-9677ac34ddfa ProcessID:3390ab31-9b24-4c70-b5a2-5d95a7909b8c RuntimeID:runtime-node2} Interval:100000000}

@@ -1,0 +1,28 @@
+go test -race -count=1 ./...
+?   	github.com/10wvw01/node-scheduler/cmd/node-scheduler	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor/pb	[no test files]
+ok  	github.com/10wvw01/node-scheduler/internal/actor/protoactor	2.506s
+ok  	github.com/10wvw01/node-scheduler/internal/node	1.357s
+ok  	github.com/10wvw01/node-scheduler/internal/node/discovery	1.023s
+ok  	github.com/10wvw01/node-scheduler/internal/node/noderesource	1.032s
+?   	github.com/10wvw01/node-scheduler/internal/node/scheduler	[no test files]
+ok  	github.com/10wvw01/node-scheduler/internal/node/scheduler/scoring	1.027s
+?   	github.com/10wvw01/node-scheduler/internal/node/taskstate	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/pluginloader	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/resourceprobe	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/timing	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/resource	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/manager	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/taskqueue	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/taskapi	[no test files]
+ok  	github.com/10wvw01/node-scheduler/tests/app	1.060s
+--- FAIL: TestProbeAndQueue (0.10s)
+    runtime_test.go:51: {{1   [] {{ }  } 0 {  {0.2 32}} {{task-abi-v1.0.0 v2.1 go1.24.13 linux amd64}  0} { p 00e8e903-2383-4e62-a9b6-ab3c005481f9} 1282052872726 {[0 0 0 0 0 0 0 0 0 0 0 0 682052865544 0 0 0 0 0 0] [0 0 0 0 0 0 0 0] 0}} REJECTED STALE_RESOURCE 1 false}
+FAIL
+FAIL	github.com/10wvw01/node-scheduler/tests/manager	0.320s
+ok  	github.com/10wvw01/node-scheduler/tests/node	1.058s
+ok  	github.com/10wvw01/node-scheduler/tests/noderesource	1.025s
+ok  	github.com/10wvw01/node-scheduler/tests/resource	1.033s

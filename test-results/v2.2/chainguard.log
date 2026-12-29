@@ -1,0 +1,37 @@
+latest: Pulling from chainguard/minio
+5702023e9db4: Pulling fs layer
+c04f94bbe0c0: Pulling fs layer
+e21f2b3780e4: Pulling fs layer
+430cf5db89ea: Pulling fs layer
+3e994b7f4fc8: Pulling fs layer
+53ed045cc2bb: Pulling fs layer
+2e38665bb8d4: Pulling fs layer
+cc8fb91fd420: Pulling fs layer
+00b2bd7fdf24: Pulling fs layer
+29287b0023de: Pulling fs layer
+0181c0019ef9: Pulling fs layer
+5702023e9db4: Download complete
+3e994b7f4fc8: Download complete
+2e38665bb8d4: Download complete
+0181c0019ef9: Download complete
+cc8fb91fd420: Download complete
+e21f2b3780e4: Download complete
+c04f94bbe0c0: Download complete
+00b2bd7fdf24: Download complete
+29287b0023de: Download complete
+53ed045cc2bb: Download complete
+430cf5db89ea: Download complete
+430cf5db89ea: Pull complete
+53ed045cc2bb: Pull complete
+cc8fb91fd420: Pull complete
+29287b0023de: Pull complete
+c04f94bbe0c0: Pull complete
+e21f2b3780e4: Pull complete
+3e994b7f4fc8: Pull complete
+2e38665bb8d4: Pull complete
+00b2bd7fdf24: Pull complete
+0181c0019ef9: Pull complete
+5702023e9db4: Pull complete
+Digest: sha256:e8f093ed06f689c29bc6eb714971b0ccbf9134b564a8dea129df3d7acfad55ab
+Status: Downloaded newer image for chainguard/minio:latest
+docker.io/chainguard/minio:latest

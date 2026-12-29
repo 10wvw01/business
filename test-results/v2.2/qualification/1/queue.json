@@ -1,0 +1,1 @@
+{"services": {"runtime2": {"environment": {"QUEUE_BARRIER": "1", "TASK_QUEUE_CAPACITY": "1"}}}}

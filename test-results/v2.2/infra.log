@@ -1,0 +1,41 @@
+ Network yunhe-v22-kafka_default  Creating
+ Network yunhe-v22-kafka_default  Created
+ Volume yunhe-v22-kafka_objects  Creating
+ Volume yunhe-v22-kafka_objects  Created
+ Volume yunhe-v22-kafka_kafka-data  Creating
+ Volume yunhe-v22-kafka_kafka-data  Created
+ Container yunhe-v22-kafka-minio-1  Creating
+ Container yunhe-v22-kafka-kafka-1  Creating
+ Container yunhe-v22-kafka-minio-1  Created
+ Container yunhe-v22-kafka-kafka-1  Created
+ Container yunhe-v22-kafka-kafka-1  Starting
+ Container yunhe-v22-kafka-minio-1  Starting
+ Container yunhe-v22-kafka-kafka-1  Started
+ Container yunhe-v22-kafka-minio-1  Started
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+service "kafka" is not running
+[2026-12-29 16:04:04,804] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:04,837] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:05,046] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:05,252] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:05,761] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:06,578] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:07,599] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:08,614] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:09,626] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:10,647] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:11,664] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)

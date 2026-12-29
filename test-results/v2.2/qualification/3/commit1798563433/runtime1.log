@@ -1,0 +1,23 @@
+2026/12/29 16:57:13 point=ingress ns=766634095998 unix_ns=1798563433635868373 session="commit1798563433-original"
+2026/12/29 16:57:13 metric=put ns=11260585 ref=smf-demo/SessionDataA/652b3baf-1b6f-491e-9bb2-4ecda144aa78
+2026/12/29 16:57:13 kafka ingress stored key="commit1798563433-original" partition=0 offset=5545 ref=yunhe-v22/smf-demo/SessionDataA/652b3baf-1b6f-491e-9bb2-4ecda144aa78
+2026/12/29 16:57:22 point=T16 ns=775860857959 unix_ns=1798563442862625490 message=0046a032-7ea3-4f7a-b36b-34396936a081 key=smf-demo/ResultDataB/c222ebe0-ea3c-4695-a8a6-25e9c65bdaa7
+2026/12/29 16:57:22 metric=get ns=5863343 ref=smf-demo/ResultDataB/c222ebe0-ea3c-4695-a8a6-25e9c65bdaa7
+2026/12/29 16:57:22 business callback received refs=1
+2026/12/29 16:57:22 callback_complete payload={"SessionID":"commit1798563433-original","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/c222ebe0-ea3c-4695-a8a6-25e9c65bdaa7","type":"ResultDataB"}] at_unix_ns=1798563442868550031
+2026/12/29 16:57:22 message=0046a032-7ea3-4f7a-b36b-34396936a081 pid=9666656c-e335-492a-88ed-04c1f5936d81 ack=true reason=
+2026/12/29 16:57:30 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node1.sock ID:runtime-node1 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/29 16:57:30 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/29 16:57:30 listen=/run/pheromone/ipc/runtime/runtime-node1.sock mode=0660
+[2m4:57PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mjcWmCmvpze9vE6PAujmsrr [2mid=[0mjcWmCmvpze9vE6PAujmsrr
+2026/12/29 16:57:30 kafka ingress subscribed topic=business-input-node1 group=business-ingress-node1
+2026/12/29 16:57:30 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+2026/12/29 16:57:30 registered identity={RuntimeIdentity:{SchedulerEpoch:4f05be61-2e58-4f0c-a144-8dbd477dda9a ProcessID:afd970f1-b9a1-4433-8660-df8d3f9df7ff RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 16:57:51 point=ingress ns=21194074753 unix_ns=1798563471359020640 session="commit1798563433-probe"
+2026/12/29 16:57:51 metric=put ns=10789439 ref=smf-demo/SessionDataA/9d0d791d-7f44-44ac-a4f7-2c43664076a4
+2026/12/29 16:57:51 kafka ingress stored key="commit1798563433-probe" partition=0 offset=5546 ref=yunhe-v22/smf-demo/SessionDataA/9d0d791d-7f44-44ac-a4f7-2c43664076a4
+2026/12/29 16:57:51 point=T16 ns=21226707195 unix_ns=1798563471391652447 message=41f7f01e-8b9f-4c1c-b555-728058377c74 key=smf-demo/ResultDataB/5959b407-930a-49cd-b004-c66a5c705f29
+2026/12/29 16:57:51 metric=get ns=6331962 ref=smf-demo/ResultDataB/5959b407-930a-49cd-b004-c66a5c705f29
+2026/12/29 16:57:51 business callback received refs=1
+2026/12/29 16:57:51 callback_complete payload={"SessionID":"commit1798563433-probe","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/5959b407-930a-49cd-b004-c66a5c705f29","type":"ResultDataB"}] at_unix_ns=1798563471398392937
+2026/12/29 16:57:51 message=41f7f01e-8b9f-4c1c-b555-728058377c74 pid=afd970f1-b9a1-4433-8660-df8d3f9df7ff ack=true reason=

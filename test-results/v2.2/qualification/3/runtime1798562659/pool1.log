@@ -1,0 +1,10 @@
+2026/12/29 16:44:48 metric=minio_put ns=5957860 key=smf-demo/SessionDataA/51c83ea8-0968-478f-a805-4930276d28d3 request=d6441f74-8fea-4822-8504-6e0465bbfdd4 ok=true
+2026/12/29 16:44:48 point=stored ns=235494685427 unix_ns=1798562688357770631 key=smf-demo/SessionDataA/51c83ea8-0968-478f-a805-4930276d28d3 request=d6441f74-8fea-4822-8504-6e0465bbfdd4
+2026/12/29 16:44:48 point=published ns=235496938485 unix_ns=1798562688360023807 key=smf-demo/SessionDataA/51c83ea8-0968-478f-a805-4930276d28d3 request=d6441f74-8fea-4822-8504-6e0465bbfdd4
+2026/12/29 16:44:48 committed=true notified=true request=d6441f74-8fea-4822-8504-6e0465bbfdd4 bucket=yunhe-v22 key=smf-demo/SessionDataA/51c83ea8-0968-478f-a805-4930276d28d3 type=SessionDataA source={Node:{NodeID:node1 Epoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565} RuntimeID:runtime-node1 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998}
+2026/12/29 16:44:48 metric=minio_put ns=6903798 key=smf-demo/SessionDataA/24ea25b4-7d46-462c-9536-af38ab008036 request=759fa857-4afd-4ddf-b2ac-bcc1804e5b57 ok=true
+2026/12/29 16:44:48 point=stored ns=235510154587 unix_ns=1798562688373240440 key=smf-demo/SessionDataA/24ea25b4-7d46-462c-9536-af38ab008036 request=759fa857-4afd-4ddf-b2ac-bcc1804e5b57
+2026/12/29 16:44:48 point=published ns=235513124178 unix_ns=1798562688376209545 key=smf-demo/SessionDataA/24ea25b4-7d46-462c-9536-af38ab008036 request=759fa857-4afd-4ddf-b2ac-bcc1804e5b57
+2026/12/29 16:44:48 committed=true notified=true request=759fa857-4afd-4ddf-b2ac-bcc1804e5b57 bucket=yunhe-v22 key=smf-demo/SessionDataA/24ea25b4-7d46-462c-9536-af38ab008036 type=SessionDataA source={Node:{NodeID:node1 Epoch:ad8f89aa-680c-43ef-b6ad-1c1e63222565} RuntimeID:runtime-node1 ProcessID:4ed896a6-1527-4d35-9ac0-b7d3e57d5998}
+2026/12/29 16:44:48 metric=minio_get ns=3837106 key=smf-demo/ResultDataB/0aa2dc21-1081-4605-90e6-b93fee5e4c51
+2026/12/29 16:44:48 metric=minio_get ns=2095851 key=smf-demo/ResultDataB/c47d867d-5a21-4a8f-bb21-e590dd2e4ba1

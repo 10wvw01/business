@@ -1,0 +1,10 @@
+2026/12/29 16:57:13 metric=minio_get ns=6650928 key=smf-demo/SessionDataA/652b3baf-1b6f-491e-9bb2-4ecda144aa78
+2026/12/29 16:57:13 metric=minio_put ns=5282381 key=smf-demo/ResultDataB/c222ebe0-ea3c-4695-a8a6-25e9c65bdaa7 request=cf348876-75f7-4dea-8fa9-83f248fc5045 ok=true
+2026/12/29 16:57:13 point=stored ns=6741769581 unix_ns=1798563433667783505 key=smf-demo/ResultDataB/c222ebe0-ea3c-4695-a8a6-25e9c65bdaa7 request=cf348876-75f7-4dea-8fa9-83f248fc5045
+2026/12/29 16:57:13 point=published ns=6746956545 unix_ns=1798563433672970463 key=smf-demo/ResultDataB/c222ebe0-ea3c-4695-a8a6-25e9c65bdaa7 request=cf348876-75f7-4dea-8fa9-83f248fc5045
+2026/12/29 16:57:13 committed=true notified=true request=cf348876-75f7-4dea-8fa9-83f248fc5045 bucket=yunhe-v22 key=smf-demo/ResultDataB/c222ebe0-ea3c-4695-a8a6-25e9c65bdaa7 type=ResultDataB source={Node:{NodeID:node1 Epoch:f63e0d4e-9df2-4276-96cc-16b68413e2c1} RuntimeID:runtime-node1 ProcessID:9666656c-e335-492a-88ed-04c1f5936d81}
+2026/12/29 16:57:51 metric=minio_get ns=4646437 key=smf-demo/SessionDataA/9d0d791d-7f44-44ac-a4f7-2c43664076a4
+2026/12/29 16:57:51 metric=minio_put ns=5202021 key=smf-demo/ResultDataB/5959b407-930a-49cd-b004-c66a5c705f29 request=de5e02da-c2ae-45ba-a479-94df23e4ed6d ok=true
+2026/12/29 16:57:51 point=stored ns=44460659029 unix_ns=1798563471386672436 key=smf-demo/ResultDataB/5959b407-930a-49cd-b004-c66a5c705f29 request=de5e02da-c2ae-45ba-a479-94df23e4ed6d
+2026/12/29 16:57:51 point=published ns=44464077953 unix_ns=1798563471390091996 key=smf-demo/ResultDataB/5959b407-930a-49cd-b004-c66a5c705f29 request=de5e02da-c2ae-45ba-a479-94df23e4ed6d
+2026/12/29 16:57:51 committed=true notified=true request=de5e02da-c2ae-45ba-a479-94df23e4ed6d bucket=yunhe-v22 key=smf-demo/ResultDataB/5959b407-930a-49cd-b004-c66a5c705f29 type=ResultDataB source={Node:{NodeID:node1 Epoch:4f05be61-2e58-4f0c-a144-8dbd477dda9a} RuntimeID:runtime-node1 ProcessID:afd970f1-b9a1-4433-8660-df8d3f9df7ff}

@@ -5,11 +5,13 @@ go 1.24.0
 toolchain go1.24.13
 
 require (
-	github.com/segmentio/kafka-go v0.4.49
 	github.com/10wvw01/data-pool v0.0.0-20261229152921-cdd6cb807a3d
 	github.com/10wvw01/node-scheduler v0.0.0-20261229152657-698b8576dcac
 	github.com/10wvw01/node-scheduler/common v0.0.0-20261228003322-069afaae12c7
+	github.com/segmentio/kafka-go v0.4.49
 )
+
+require github.com/pierrec/lz4/v4 v4.1.15 // indirect
 
 require (
 	github.com/Workiva/go-datastructures v1.1.5 // indirect
@@ -31,7 +33,7 @@ require (
 	github.com/lmittmann/tint v1.1.2 // indirect
 	github.com/minio/crc64nvme v1.0.2 // indirect
 	github.com/minio/md5-simd v1.1.2 // indirect
-	github.com/minio/minio-go/v7 v7.0.95 // indirect
+	github.com/minio/minio-go/v7 v7.0.95
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/orcaman/concurrent-map v1.0.0 // indirect
 	github.com/philhofer/fwd v1.2.0 // indirect
@@ -63,3 +65,9 @@ tool (
 	github.com/10wvw01/data-pool/cmd/data-pool
 	github.com/10wvw01/node-scheduler/cmd/node-scheduler
 )
+
+replace github.com/10wvw01/node-scheduler/common => ../node-scheduler/common
+
+replace github.com/10wvw01/data-pool => ../data-pool
+
+replace github.com/10wvw01/node-scheduler => ../node-scheduler

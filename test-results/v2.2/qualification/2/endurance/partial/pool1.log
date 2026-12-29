@@ -1,0 +1,169 @@
+gc 1 @49.313s 0%: 0.11+2.5+0.16 ms clock, 0.23+0.14/0.59/0.63+0.33 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:39:24 metric=minio_put ns=9914881 key=smf-demo/SessionDataA/192b3282-d5bc-435f-b7c0-f4323ec486b6 request=432991a2-eda3-4e1b-affe-447f1708d583 ok=true
+2026/12/29 16:39:24 point=stored ns=49320774156 unix_ns=1798562364458050662 key=smf-demo/SessionDataA/192b3282-d5bc-435f-b7c0-f4323ec486b6 request=432991a2-eda3-4e1b-affe-447f1708d583
+2026/12/29 16:39:24 point=published ns=49326160844 unix_ns=1798562364463431968 key=smf-demo/SessionDataA/192b3282-d5bc-435f-b7c0-f4323ec486b6 request=432991a2-eda3-4e1b-affe-447f1708d583
+2026/12/29 16:39:24 committed=true notified=true request=432991a2-eda3-4e1b-affe-447f1708d583 bucket=yunhe-v22 key=smf-demo/SessionDataA/192b3282-d5bc-435f-b7c0-f4323ec486b6 type=SessionDataA source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}
+2026/12/29 16:39:24 metric=minio_get ns=3097114 key=smf-demo/ResultDataB/27cb2418-ca3f-4f0b-a5f6-f0c4e78daff1
+gc 2 @60.074s 0%: 0.030+3.8+0.006 ms clock, 0.061+1.3/0.46/0+0.013 ms cpu, 3->4->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 3 @60.193s 0%: 0.041+3.4+0.006 ms clock, 0.083+0.046/0.27/3.0+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 4 @60.366s 0%: 0.058+1.9+0.006 ms clock, 0.11+0.088/0.17/1.6+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 5 @60.586s 0%: 0.051+1.8+0.006 ms clock, 0.10+0.073/1.6/0.60+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 6 @60.684s 0%: 0.040+2.2+0.006 ms clock, 0.080+0.059/1.2/0.047+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 7 @60.759s 0%: 0.070+1.1+0.006 ms clock, 0.14+0.087/0.34/1.2+0.012 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 8 @60.931s 0%: 0.34+2.8+0.010 ms clock, 0.68+0.076/1.7/0.78+0.020 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 9 @61.126s 0%: 0.051+2.8+0.030 ms clock, 0.10+0.30/1.1/1.6+0.061 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 10 @61.239s 0%: 0.040+1.1+0.025 ms clock, 0.081+0.21/0.090/0.91+0.051 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 11 @61.357s 0%: 0.040+0.83+0.010 ms clock, 0.080+0.12/0.27/1.0+0.020 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 12 @61.519s 0%: 0.070+1.7+0.011 ms clock, 0.14+0.076/0.66/0.70+0.022 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 13 @61.688s 0%: 0.043+2.8+0.027 ms clock, 0.087+0.16/1.4/0+0.055 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 14 @61.796s 0%: 0.040+0.80+0.006 ms clock, 0.081+0.083/0.15/1.0+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 15 @61.974s 0%: 0.040+0.75+0.006 ms clock, 0.080+0.15/0.32/0.78+0.012 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 16 @62.139s 0%: 0.039+2.4+0.007 ms clock, 0.078+0.13/0.70/1.6+0.014 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 17 @62.319s 0%: 0.043+1.3+0.028 ms clock, 0.086+0.075/0.51/0.78+0.057 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 18 @62.402s 0%: 0.040+0.92+0.006 ms clock, 0.081+0.072/0.54/0.75+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 19 @62.587s 0%: 0.067+1.9+0.006 ms clock, 0.13+0.055/1.0/0.26+0.012 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 20 @62.748s 0%: 0.043+1.5+0.025 ms clock, 0.087+0.078/0.67/1.6+0.050 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 21 @62.824s 0%: 0.041+1.1+0.028 ms clock, 0.082+0.080/0.68/0.58+0.056 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 22 @62.952s 0%: 0.11+2.6+0.006 ms clock, 0.22+0.10/2.7/0.85+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 23 @63.172s 0%: 0.042+0.94+0.008 ms clock, 0.084+0.32/0.29/1.0+0.016 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 24 @63.377s 0%: 0.041+1.2+0.010 ms clock, 0.083+0.23/0.078/0.95+0.020 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 25 @63.417s 0%: 0.043+1.0+0.007 ms clock, 0.087+0.14/0.84/0.88+0.015 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 26 @63.555s 0%: 0.053+2.5+0.011 ms clock, 0.10+0/1.4/0.33+0.023 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 27 @63.706s 0%: 0.066+3.0+0.006 ms clock, 0.13+0/2.8/0.15+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 28 @63.928s 0%: 0.041+2.8+0.026 ms clock, 0.083+0.42/0.92/0+0.052 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 29 @64.012s 0%: 0.053+1.6+0 ms clock, 0.10+0.097/1.4/0.75+0 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:39:39 metric=minio_put ns=11408431 key=smf-demo/SessionDataA/765434ab-0fae-49a7-9af8-b57a39fd8895 request=d783fbea-e911-42e9-9501-f4159605b683 ok=true
+2026/12/29 16:39:39 point=stored ns=64032561640 unix_ns=1798562379169832584 key=smf-demo/SessionDataA/765434ab-0fae-49a7-9af8-b57a39fd8895 request=d783fbea-e911-42e9-9501-f4159605b683
+2026/12/29 16:39:39 point=published ns=64034473847 unix_ns=1798562379171744982 key=smf-demo/SessionDataA/765434ab-0fae-49a7-9af8-b57a39fd8895 request=d783fbea-e911-42e9-9501-f4159605b683
+2026/12/29 16:39:39 committed=true notified=true request=d783fbea-e911-42e9-9501-f4159605b683 bucket=yunhe-v22 key=smf-demo/SessionDataA/765434ab-0fae-49a7-9af8-b57a39fd8895 type=SessionDataA source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}
+2026/12/29 16:39:39 metric=minio_get ns=4375763 key=smf-demo/ResultDataB/4ca19503-0078-4645-944b-481bbadb935e
+gc 30 @64.221s 0%: 0.055+2.3+0.006 ms clock, 0.11+0/0.16/1.9+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 31 @64.405s 0%: 0.055+2.6+0.014 ms clock, 0.11+0.078/0.89/0.44+0.029 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 32 @64.581s 0%: 0.057+8.2+0.051 ms clock, 0.11+0.28/1.0/2.7+0.10 ms cpu, 3->4->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 33 @64.602s 0%: 0.076+2.0+0.006 ms clock, 0.15+0.059/0.61/0.48+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 34 @64.721s 0%: 0.035+0.92+0.006 ms clock, 0.071+0.15/0.60/0.57+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 35 @64.839s 0%: 0.092+2.0+0.006 ms clock, 0.18+0/1.0/1.6+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 36 @64.958s 0%: 0.039+1.8+0.008 ms clock, 0.079+0.075/1.5/0.61+0.016 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 37 @65.073s 0%: 0.029+1.3+0.028 ms clock, 0.058+0.12/0.47/0.79+0.057 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 38 @65.163s 0%: 0.061+4.9+0 ms clock, 0.12+0/2.3/0+0 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 39 @65.385s 0%: 0.15+3.4+0.007 ms clock, 0.30+0/2.4/1.4+0.015 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 40 @65.528s 0%: 0.039+0.88+0.006 ms clock, 0.079+0.074/0.19/1.0+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 41 @65.672s 0%: 0.041+3.2+0.023 ms clock, 0.082+0.043/1.4/0.21+0.046 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 42 @65.714s 0%: 0.037+1.2+0.009 ms clock, 0.074+0.081/0.15/1.9+0.018 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 43 @65.856s 0%: 0.049+0.88+0.006 ms clock, 0.098+0.081/0.20/1.1+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 44 @66.098s 0%: 0.039+6.5+0.006 ms clock, 0.079+0.074/0.12/4.2+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 45 @66.259s 0%: 0.042+3.8+0.033 ms clock, 0.084+0.045/1.1/0.71+0.067 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 46 @66.305s 0%: 0.72+0.92+0.010 ms clock, 1.4+0/0.86/0.56+0.020 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 47 @66.509s 0%: 0.058+2.5+0.028 ms clock, 0.11+0/0.24/0.94+0.056 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 48 @66.657s 0%: 0.048+0.80+0.005 ms clock, 0.096+0.13/0.29/0.93+0.011 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 49 @66.800s 0%: 0.085+1.2+0.027 ms clock, 0.17+0.044/0.64/0.61+0.054 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 50 @66.862s 0%: 0.048+2.3+0.031 ms clock, 0.097+0.053/0.31/0.97+0.063 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 51 @67.023s 0%: 0.039+1.8+0.006 ms clock, 0.078+0.19/0.31/1.8+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 52 @67.177s 0%: 0.039+1.1+0.035 ms clock, 0.079+0.11/0.45/0.84+0.071 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 53 @67.332s 0%: 0.042+1.5+0.014 ms clock, 0.084+1.3/0.077/1.0+0.029 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 54 @67.466s 0%: 0.037+1.3+0.007 ms clock, 0.075+0.13/0.73/0.92+0.015 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 55 @67.621s 0%: 0.041+1.2+0.004 ms clock, 0.083+0.063/0.37/0.80+0.008 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 56 @67.790s 0%: 0.052+2.7+0.006 ms clock, 0.10+0.054/0.30/2.2+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 57 @67.861s 0%: 0.039+0.79+0.005 ms clock, 0.078+0.22/0.47/0.63+0.011 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 58 @68.037s 0%: 0.051+2.9+0.006 ms clock, 0.10+0.073/0.85/1.1+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 59 @68.227s 0%: 0.11+1.7+0.006 ms clock, 0.23+0.049/0.36/1.9+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 60 @68.388s 0%: 0.040+1.4+0.026 ms clock, 0.081+0.054/0.78/0.50+0.053 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 61 @68.474s 0%: 0.80+0.84+0.006 ms clock, 1.6+0.076/0.85/0.40+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 62 @68.651s 0%: 0.048+1.1+0.028 ms clock, 0.097+0.093/0.34/0.91+0.056 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 63 @68.854s 0%: 0.048+1.8+0.035 ms clock, 0.097+0.067/1.6/0.67+0.070 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 64 @68.946s 0%: 0.043+2.0+0.27 ms clock, 0.087+0.22/0.10/0.97+0.54 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 65 @69.082s 0%: 0.088+1.7+0.033 ms clock, 0.17+0/1.3/0.76+0.067 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 66 @69.251s 0%: 0.057+2.5+0.27 ms clock, 0.11+0.078/0.42/1.9+0.54 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 67 @69.469s 0%: 0.054+2.9+0.007 ms clock, 0.10+0.085/0.51/2.3+0.015 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 68 @69.548s 0%: 0.041+1.8+0.006 ms clock, 0.083+0.081/0.79/1.8+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 69 @69.695s 0%: 0.038+1.4+0.053 ms clock, 0.077+0.086/0.66/0.79+0.10 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 70 @69.854s 0%: 0.039+0.94+0.005 ms clock, 0.078+0.065/0.48/0.71+0.010 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 71 @69.995s 0%: 0.043+0.77+0.006 ms clock, 0.086+0.068/0.32/0.83+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:39:54 metric=minio_put ns=5753016 key=smf-demo/SessionDataA/ffe5e809-6a7d-4cb9-9b59-dcba2db1bfa1 request=3bc247b1-9cac-44b3-b32b-eeccb5dfa0eb ok=true
+2026/12/29 16:39:54 point=stored ns=79027452457 unix_ns=1798562394164723172 key=smf-demo/SessionDataA/ffe5e809-6a7d-4cb9-9b59-dcba2db1bfa1 request=3bc247b1-9cac-44b3-b32b-eeccb5dfa0eb
+2026/12/29 16:39:54 point=published ns=79028121429 unix_ns=1798562394165392573 key=smf-demo/SessionDataA/ffe5e809-6a7d-4cb9-9b59-dcba2db1bfa1 request=3bc247b1-9cac-44b3-b32b-eeccb5dfa0eb
+2026/12/29 16:39:54 committed=true notified=true request=3bc247b1-9cac-44b3-b32b-eeccb5dfa0eb bucket=yunhe-v22 key=smf-demo/SessionDataA/ffe5e809-6a7d-4cb9-9b59-dcba2db1bfa1 type=SessionDataA source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}
+2026/12/29 16:39:54 metric=minio_get ns=3774784 key=smf-demo/ResultDataB/d77cbbb4-3d15-4072-8f84-43d0850b18b3
+2026/12/29 16:40:09 metric=minio_put ns=5615532 key=smf-demo/SessionDataA/f80a54ba-4aba-485c-a0c3-7df270a02746 request=78cf0484-5dac-4356-9973-94a635df8577 ok=true
+2026/12/29 16:40:09 point=stored ns=94025433943 unix_ns=1798562409162704941 key=smf-demo/SessionDataA/f80a54ba-4aba-485c-a0c3-7df270a02746 request=78cf0484-5dac-4356-9973-94a635df8577
+2026/12/29 16:40:09 point=published ns=94026283003 unix_ns=1798562409163553500 key=smf-demo/SessionDataA/f80a54ba-4aba-485c-a0c3-7df270a02746 request=78cf0484-5dac-4356-9973-94a635df8577
+2026/12/29 16:40:09 committed=true notified=true request=78cf0484-5dac-4356-9973-94a635df8577 bucket=yunhe-v22 key=smf-demo/SessionDataA/f80a54ba-4aba-485c-a0c3-7df270a02746 type=SessionDataA source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}
+2026/12/29 16:40:09 metric=minio_get ns=2324040 key=smf-demo/ResultDataB/b8fa36f8-a019-476e-87bb-bfc00dbc55ea
+gc 72 @104.848s 0%: 0.16+2.3+0.008 ms clock, 0.32+0.19/1.7/0.034+0.016 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:40:24 metric=minio_put ns=6629710 key=smf-demo/SessionDataA/b5c94ea2-38fe-40bd-8425-453505b54fa8 request=176e7243-e078-47fa-ad88-45d8d4daded9 ok=true
+2026/12/29 16:40:24 point=stored ns=109028909541 unix_ns=1798562424166180501 key=smf-demo/SessionDataA/b5c94ea2-38fe-40bd-8425-453505b54fa8 request=176e7243-e078-47fa-ad88-45d8d4daded9
+2026/12/29 16:40:24 point=published ns=109029580315 unix_ns=1798562424166851459 key=smf-demo/SessionDataA/b5c94ea2-38fe-40bd-8425-453505b54fa8 request=176e7243-e078-47fa-ad88-45d8d4daded9
+2026/12/29 16:40:24 committed=true notified=true request=176e7243-e078-47fa-ad88-45d8d4daded9 bucket=yunhe-v22 key=smf-demo/SessionDataA/b5c94ea2-38fe-40bd-8425-453505b54fa8 type=SessionDataA source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}
+2026/12/29 16:40:24 metric=minio_get ns=5242463 key=smf-demo/ResultDataB/70625bc5-559c-4eb3-96cd-837c69179c3a
+gc 73 @120.056s 0%: 0.044+3.8+0.006 ms clock, 0.089+1.5/2.0/0+0.013 ms cpu, 3->4->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 74 @120.139s 0%: 0.12+1.9+0.008 ms clock, 0.25+0/1.1/1.0+0.017 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 75 @120.291s 0%: 0.045+2.5+0.005 ms clock, 0.090+0.062/0.30/2.0+0.011 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 76 @120.512s 0%: 0.055+2.9+0.012 ms clock, 0.11+0.048/1.7/1.4+0.025 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 77 @120.612s 0%: 0.038+4.6+0.054 ms clock, 0.077+0/1.1/1.1+0.10 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 78 @120.685s 0%: 0.037+2.7+0.007 ms clock, 0.074+0.069/1.0/1.9+0.014 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 79 @120.848s 0%: 0.093+0.87+1.1 ms clock, 0.18+0.085/0.24/1.0+2.2 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 80 @121.009s 0%: 0.34+0.89+0.006 ms clock, 0.69+0.074/0.57/0.58+0.012 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 81 @121.101s 0%: 0.040+1.7+0.022 ms clock, 0.081+0.044/0.69/0.85+0.045 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 82 @121.225s 0%: 0.019+2.9+0 ms clock, 0.039+0.064/0.12/0.99+0 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 83 @121.377s 0%: 0.041+1.1+0.006 ms clock, 0.082+0.090/0.57/0.69+0.012 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 84 @121.654s 0%: 0.042+1.2+0.027 ms clock, 0.084+0.072/0.62/0.68+0.054 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 85 @121.701s 0%: 0.020+2.7+0.004 ms clock, 0.040+0.080/0.89/1.2+0.009 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 86 @121.866s 0%: 0.040+0.80+0.006 ms clock, 0.081+0.070/0.25/0.98+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 87 @122.062s 0%: 0.070+2.2+0.006 ms clock, 0.14+0/1.2/0.47+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 88 @122.217s 0%: 0.039+1.3+0.023 ms clock, 0.078+0.082/0.32/0.86+0.046 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 89 @122.278s 0%: 0.042+0.83+0.006 ms clock, 0.084+0.19/0.34/0.75+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 90 @122.447s 0%: 0.10+0.93+0.013 ms clock, 0.21+0.084/0.48/0.73+0.027 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 91 @122.701s 0%: 0.050+2.6+0.008 ms clock, 0.10+0.081/0.89/1.9+0.016 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 92 @122.803s 0%: 0.041+1.6+0.035 ms clock, 0.083+0/0.60/0.82+0.070 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 93 @122.902s 0%: 0.16+5.7+0.008 ms clock, 0.33+0.10/0.21/4.6+0.016 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 94 @123.099s 0%: 0.069+1.3+0.038 ms clock, 0.13+0.11/1.1/0.57+0.077 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 95 @123.265s 0%: 0.051+0.80+0.005 ms clock, 0.10+0.083/0.17/1.0+0.011 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 96 @123.336s 0%: 0.088+1.6+0.025 ms clock, 0.17+0.10/0.77/1.0+0.051 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 97 @123.508s 0%: 0.045+1.3+0.006 ms clock, 0.090+0.52/0.84/0.58+0.012 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 98 @123.715s 0%: 0.37+0.78+0.006 ms clock, 0.75+0.086/0.68/0.50+0.012 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 99 @123.884s 0%: 0.042+1.7+0.047 ms clock, 0.084+0.059/0.71/0.55+0.094 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 100 @123.990s 0%: 0.33+1.5+0.002 ms clock, 0.67+0.078/0.51/1.4+0.005 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+2026/12/29 16:40:39 metric=minio_put ns=8598743 key=smf-demo/SessionDataA/ccfcd5b3-7bf8-4a7f-9d69-75cef115200f request=8d5bef53-afed-43e4-b764-11bb0147c6c1 ok=true
+2026/12/29 16:40:39 point=stored ns=124030799983 unix_ns=1798562439168070480 key=smf-demo/SessionDataA/ccfcd5b3-7bf8-4a7f-9d69-75cef115200f request=8d5bef53-afed-43e4-b764-11bb0147c6c1
+2026/12/29 16:40:39 point=published ns=124034219779 unix_ns=1798562439171490276 key=smf-demo/SessionDataA/ccfcd5b3-7bf8-4a7f-9d69-75cef115200f request=8d5bef53-afed-43e4-b764-11bb0147c6c1
+2026/12/29 16:40:39 committed=true notified=true request=8d5bef53-afed-43e4-b764-11bb0147c6c1 bucket=yunhe-v22 key=smf-demo/SessionDataA/ccfcd5b3-7bf8-4a7f-9d69-75cef115200f type=SessionDataA source={Node:{NodeID:node1 Epoch:e1a4115a-9bef-4176-8428-4127ee23e23b} RuntimeID:runtime-node1 ProcessID:1bda5923-0421-473c-9925-3bca39edb5fc}
+2026/12/29 16:40:39 metric=minio_get ns=5996266 key=smf-demo/ResultDataB/cf864650-05dd-4ea5-9428-a20078d3415e
+gc 101 @124.225s 0%: 0.062+2.2+0.007 ms clock, 0.12+0/0.21/1.9+0.014 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 102 @124.396s 0%: 0.062+3.1+0.027 ms clock, 0.12+0.087/0.32/1.4+0.054 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 103 @124.502s 0%: 0.042+1.7+0.028 ms clock, 0.084+0.10/0.42/0.80+0.057 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 104 @124.622s 0%: 0.041+4.4+0.007 ms clock, 0.082+0/1.2/0+0.015 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 105 @124.842s 0%: 0.075+1.7+0.006 ms clock, 0.15+0/0.51/0.93+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 106 @125.000s 0%: 0.057+0.86+0.006 ms clock, 0.11+0.085/0.20/1.1+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 107 @125.081s 0%: 0.065+2.1+0.006 ms clock, 0.13+0.56/0.15/1.7+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 108 @125.237s 0%: 0.040+1.4+0.029 ms clock, 0.080+0.080/0.46/0.91+0.058 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 109 @125.395s 0%: 0.061+1.9+0.006 ms clock, 0.12+0.055/0.49/1.3+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 110 @125.524s 0%: 0.026+6.5+0.007 ms clock, 0.053+0/2.7/0.77+0.015 ms cpu, 4->4->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 111 @125.668s 0%: 0.039+1.6+0.007 ms clock, 0.078+0.084/0.11/0.94+0.014 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 112 @125.892s 0%: 0.071+2.7+0.19 ms clock, 0.14+0.054/1.3/0.23+0.38 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 113 @126.044s 0%: 0.041+0.83+0.006 ms clock, 0.082+0.18/0.29/0.83+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 114 @126.122s 0%: 0.043+2.2+0.018 ms clock, 0.087+0.32/1.1/0+0.037 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 115 @126.300s 0%: 0.037+3.8+0.007 ms clock, 0.075+0.089/0.15/2.5+0.014 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 116 @126.473s 0%: 0.042+1.3+0.034 ms clock, 0.084+0/0.48/0.98+0.068 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 117 @126.635s 0%: 0.042+1.2+0.031 ms clock, 0.085+0.084/0.49/0.71+0.063 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 118 @126.723s 0%: 0.043+2.0+0.071 ms clock, 0.086+0.32/0.95/0.76+0.14 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 119 @126.950s 0%: 0.059+2.9+0.006 ms clock, 0.11+0.046/0.97/1.1+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 120 @127.119s 0%: 0.060+2.1+0.006 ms clock, 0.12+0/0.23/1.8+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 121 @127.233s 0%: 0.13+1.4+0.028 ms clock, 0.26+0.079/0.51/0.79+0.057 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 122 @127.348s 0%: 0.054+2.9+0.034 ms clock, 0.10+0.14/0.35/2.1+0.069 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 123 @127.503s 0%: 0.055+1.9+0.62 ms clock, 0.11+0/1.1/1.1+1.2 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 124 @127.671s 0%: 0.053+0.67+0.005 ms clock, 0.10+0.091/0.12/1.0+0.010 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 125 @127.756s 0%: 0.066+1.0+0.006 ms clock, 0.13+0.079/0.13/1.5+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 126 @128.034s 0%: 0.073+2.4+0.007 ms clock, 0.14+0.11/0.37/2.7+0.014 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 127 @128.205s 0%: 0.043+0.94+0.006 ms clock, 0.086+0.083/0.36/0.96+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 128 @128.336s 0%: 0.041+3.6+0.007 ms clock, 0.082+0.45/1.0/0.76+0.014 ms cpu, 4->4->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 129 @128.472s 0%: 0.060+2.0+0.006 ms clock, 0.12+0.053/0.31/2.0+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 130 @128.630s 0%: 0.079+2.1+0.006 ms clock, 0.15+0/1.3/0.13+0.012 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 131 @128.907s 0%: 0.046+1.1+0.006 ms clock, 0.092+0.13/0.26/1.6+0.013 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 132 @129.095s 0%: 0.067+3.6+0.006 ms clock, 0.13+0.16/2.4/2.6+0.013 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 133 @129.285s 0%: 0.086+3.2+0.006 ms clock, 0.17+0.048/3.5/0.46+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 134 @129.451s 0%: 0.079+2.0+0.006 ms clock, 0.15+0.092/0.96/1.4+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 135 @129.587s 0%: 0.042+1.7+0.030 ms clock, 0.084+0.48/0.85/0+0.061 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 136 @129.670s 0%: 0.039+1.2+0.027 ms clock, 0.079+0.064/0.32/0.89+0.055 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 137 @129.845s 0%: 0.10+2.6+0.028 ms clock, 0.20+0.41/1.6/0.98+0.057 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 138 @130.051s 0%: 0.075+2.5+0.035 ms clock, 0.15+0.083/1.3/0.29+0.070 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P
+gc 139 @133.348s 0%: 0.048+0.91+0.006 ms clock, 0.096+0.089/0.18/1.2+0.012 ms cpu, 3->3->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 2 P

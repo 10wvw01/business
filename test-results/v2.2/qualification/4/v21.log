@@ -1,0 +1,98 @@
+time="2026-12-30T01:05:55+08:00" level=warning msg="Found orphan containers ([yunhe-qualification-kafka-1 yunhe-qualification-init-volume-1]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container yunhe-qualification-pool2-1  Recreate
+ Container yunhe-qualification-pool1-1  Recreate
+ Container yunhe-qualification-pool3-1  Recreate
+ Container yunhe-qualification-pool1-1  Recreated
+ Container yunhe-qualification-node1-1  Recreate
+ Container yunhe-qualification-pool3-1  Recreated
+ Container yunhe-qualification-node3-1  Recreate
+ Container yunhe-qualification-pool2-1  Recreated
+ Container yunhe-qualification-node2-1  Recreate
+ Container yunhe-qualification-node1-1  Recreated
+ Container yunhe-qualification-runtime1-1  Recreate
+ Container yunhe-qualification-node3-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreate
+ Container yunhe-qualification-node2-1  Recreated
+ Container yunhe-qualification-runtime2-1  Recreate
+ Container yunhe-qualification-runtime1-1  Recreated
+ Container yunhe-qualification-runtime3-1  Recreated
+ Container yunhe-qualification-runtime2-1  Recreated
+ Container yunhe-qualification-pool2-1  Starting
+ Container yunhe-qualification-pool3-1  Starting
+ Container yunhe-qualification-pool1-1  Starting
+ Container yunhe-qualification-pool2-1  Started
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-pool1-1  Started
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-pool3-1  Started
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Starting
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Starting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-node3-1  Starting
+ Container yunhe-qualification-node2-1  Started
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-node1-1  Started
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-node3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-runtime2-1  Starting
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime1-1  Starting
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-runtime3-1  Starting
+ Container yunhe-qualification-runtime2-1  Started
+ Container yunhe-qualification-runtime1-1  Started
+ Container yunhe-qualification-runtime3-1  Started
+ Container yunhe-qualification-node3-1  Waiting
+ Container yunhe-qualification-runtime3-1  Waiting
+ Container yunhe-qualification-pool1-1  Waiting
+ Container yunhe-qualification-runtime1-1  Waiting
+ Container yunhe-qualification-node2-1  Waiting
+ Container yunhe-qualification-pool3-1  Waiting
+ Container yunhe-qualification-node1-1  Waiting
+ Container yunhe-qualification-pool2-1  Waiting
+ Container yunhe-qualification-runtime2-1  Waiting
+ Container yunhe-qualification-pool3-1  Healthy
+ Container yunhe-qualification-pool2-1  Healthy
+ Container yunhe-qualification-node2-1  Healthy
+ Container yunhe-qualification-node3-1  Healthy
+ Container yunhe-qualification-pool1-1  Healthy
+ Container yunhe-qualification-node1-1  Healthy
+ Container yunhe-qualification-runtime2-1  Healthy
+ Container yunhe-qualification-runtime1-1  Healthy
+ Container yunhe-qualification-runtime3-1  Healthy
+
+start 1798564000164344239 1 1
+
+2026/12/29 17:06:56 end_round=v21r1n1
+
+end 1798564016224148876 1 1
+start 1798564019730548393 1 2
+
+2026/12/29 17:07:20 end_round=v21r1n2
+
+end 1798564040487321834 1 2
+start 1798564043843643541 2 1
+
+2026/12/29 17:07:40 end_round=v21r2n1
+
+end 1798564060300452855 2 1
+start 1798564063606639587 2 2
+
+2026/12/29 17:08:00 end_round=v21r2n2
+
+end 1798564080058733322 2 2
+start 1798564083574808812 3 1
+
+2026/12/29 17:08:27 end_round=v21r3n1
+
+end 1798564107083094618 3 1
+start 1798564110588397710 3 2
+
+2026/12/29 17:08:45 end_round=v21r3n2
+
+end 1798564125943469006 3 2

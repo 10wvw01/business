@@ -1,0 +1,37 @@
+['40afaed870749d04564b99acaa621af5a8272342a0636bcbc260212b60c44223', '211c65d406408c758213c37db59824c70ab228fdb1587acaf2768dfe96383a90', '5bf6e764bf15a2b650571af95a3164765804a7a407da0f896b8f47fda8de5840']
+['fault-76c6b8-before0'] 1798560625684459182 1798560625698258439 <nil>
+runtime1-1  | 2026/12/29 16:10:35 callback_complete payload={"SessionID":"fault-76c6b8-before0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/b4aab503-ec1e-4ac6-9078-489b259abe50","type":"ResultDataB"}] at_unix_ns=1798560635084191740
+1798560635863026208 ('stop', 'kafka')
+ Container yunhe-v22-kafka-kafka-1  Stopping
+ Container yunhe-v22-kafka-kafka-1  Stopped
+
+['fault-76c6b8-offline0'] 1798560637793501231 1798560637793756079 dial tcp 127.0.0.1:19092: connect: connection refused
+1798560652799290659 ('ps', '-a')
+NAME                            IMAGE                                                                                      COMMAND                  SERVICE       CREATED          STATUS                        PORTS
+yunhe-v22-kafka-init-volume-1   apache/kafka:3.9.1                                                                         "chown 1000:1000 /vo…"   init-volume   6 minutes ago    Exited (0) 54 seconds ago     
+yunhe-v22-kafka-kafka-1         apache/kafka:3.9.1                                                                         "/__cacert_entrypoin…"   kafka         7 minutes ago    Exited (143) 15 seconds ago   
+yunhe-v22-kafka-minio-1         chainguard/minio@sha256:e8f093ed06f689c29bc6eb714971b0ccbf9134b564a8dea129df3d7acfad55ab   "/usr/bin/minio serv…"   minio         7 minutes ago    Up 7 minutes                  127.0.0.1:19000->9000/tcp
+yunhe-v22-kafka-node1-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node1         46 seconds ago   Up 42 seconds (healthy)       
+yunhe-v22-kafka-node2-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node2         46 seconds ago   Up 42 seconds (healthy)       
+yunhe-v22-kafka-node3-1         yunhe-v22:kafka                                                                            "/opt/pheromone/node…"   node3         46 seconds ago   Up 42 seconds (healthy)       
+yunhe-v22-kafka-pool1-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool1         47 seconds ago   Up 45 seconds (healthy)       
+yunhe-v22-kafka-pool2-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool2         47 seconds ago   Up 45 seconds (healthy)       
+yunhe-v22-kafka-pool3-1         yunhe-v22:kafka                                                                            "/bin/busybox sh -ec…"   pool3         47 seconds ago   Up 45 seconds (healthy)       
+yunhe-v22-kafka-runtime1-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime1      45 seconds ago   Up 39 seconds (healthy)       
+yunhe-v22-kafka-runtime2-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime2      45 seconds ago   Up 39 seconds (healthy)       
+yunhe-v22-kafka-runtime3-1      yunhe-v22:kafka                                                                            "/opt/pheromone/busi…"   runtime3      45 seconds ago   Up 39 seconds (healthy)
+1798560653163065458 ('start', 'kafka')
+ Container yunhe-v22-kafka-init-volume-1  Starting
+ Container yunhe-v22-kafka-init-volume-1  Started
+ Container yunhe-v22-kafka-init-volume-1  Waiting
+ Container yunhe-v22-kafka-init-volume-1  Exited
+ Container yunhe-v22-kafka-kafka-1  Starting
+ Container yunhe-v22-kafka-kafka-1  Started
+
+['fault-76c6b8-recovered10'] 1798560666308245306 1798560666359714150 <nil>
+runtime1-1  | 2026/12/29 16:11:32 callback_complete payload={"SessionID":"fault-76c6b8-recovered10","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/7ac74bca-5668-4fe6-a376-76957b8911e8","type":"ResultDataB"}] at_unix_ns=1798560692243615938
+['fault-76c6b8-recovered20'] 1798560692686088032 1798560692722541718 <nil>
+runtime2-1  | 2026/12/29 16:11:33 callback_complete payload={"SessionID":"fault-76c6b8-recovered20","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/48c632b2-b119-4e30-b6ff-185c58aa9a85","type":"ResultDataB"}] at_unix_ns=1798560693044741895
+['fault-76c6b8-recovered30'] 1798560694190600096 1798560694202808169 <nil>
+runtime3-1  | 2026/12/29 16:11:34 callback_complete payload={"SessionID":"fault-76c6b8-recovered30","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/924d3051-b157-472d-a918-d60fb7bc3d3c","type":"ResultDataB"}] at_unix_ns=1798560694363730207
+['40afaed870749d04564b99acaa621af5a8272342a0636bcbc260212b60c44223', '211c65d406408c758213c37db59824c70ab228fdb1587acaf2768dfe96383a90', '5bf6e764bf15a2b650571af95a3164765804a7a407da0f896b8f47fda8de5840']

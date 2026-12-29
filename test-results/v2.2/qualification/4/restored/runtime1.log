@@ -1,0 +1,15 @@
+2026/12/29 17:09:22 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node1.sock ID:runtime-node1 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+2026/12/29 17:09:22 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+2026/12/29 17:09:22 listen=/run/pheromone/ipc/runtime/runtime-node1.sock mode=0660
+[2m5:09PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0m5HaEYNPtX37Ua3gBAfR3gq [2mid=[0m5HaEYNPtX37Ua3gBAfR3gq
+2026/12/29 17:09:22 kafka ingress subscribed topic=business-input-node1 group=business-ingress-node1
+2026/12/29 17:09:22 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+2026/12/29 17:09:22 registered identity={RuntimeIdentity:{SchedulerEpoch:e8026b69-b27b-474f-82e3-9e23901b96f9 ProcessID:9829a044-1f44-459e-adb0-266382425ae3 RuntimeID:runtime-node1} Interval:100000000}
+2026/12/29 17:09:55 point=ingress ns=33130255416 unix_ns=1798564195541250866 session="fault-9c521a-final0"
+2026/12/29 17:09:55 metric=put ns=39448324 ref=smf-demo/SessionDataA/a516ea74-bdd5-4048-93f4-85a36852d202
+2026/12/29 17:09:55 kafka ingress stored key="fault-9c521a-final0" partition=0 offset=7199 ref=yunhe-v22/smf-demo/SessionDataA/a516ea74-bdd5-4048-93f4-85a36852d202
+2026/12/29 17:09:55 point=T16 ns=33321079867 unix_ns=1798564195732075946 message=68b38fd6-a5e3-40f9-b323-831b14b32dd8 key=smf-demo/ResultDataB/6cc3dbe1-1cb6-4536-99c5-72d1e553ac10
+2026/12/29 17:09:55 metric=get ns=4432916 ref=smf-demo/ResultDataB/6cc3dbe1-1cb6-4536-99c5-72d1e553ac10
+2026/12/29 17:09:55 business callback received refs=1
+2026/12/29 17:09:55 callback_complete payload={"SessionID":"fault-9c521a-final0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/6cc3dbe1-1cb6-4536-99c5-72d1e553ac10","type":"ResultDataB"}] at_unix_ns=1798564195736863484
+2026/12/29 17:09:55 message=68b38fd6-a5e3-40f9-b323-831b14b32dd8 pid=9829a044-1f44-459e-adb0-266382425ae3 ack=true reason=

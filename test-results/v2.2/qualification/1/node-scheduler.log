@@ -1,0 +1,62 @@
++ go version
+go version go1.24.13 linux/amd64
++ go mod tidy -diff
++ go mod verify
+all modules verified
++ go test -count=1 ./...
+?   	github.com/10wvw01/node-scheduler/cmd/node-scheduler	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor/pb	[no test files]
+ok  	github.com/10wvw01/node-scheduler/internal/actor/protoactor	0.133s
+ok  	github.com/10wvw01/node-scheduler/internal/node	0.221s
+ok  	github.com/10wvw01/node-scheduler/internal/node/discovery	0.007s
+ok  	github.com/10wvw01/node-scheduler/internal/node/noderesource	0.005s
+?   	github.com/10wvw01/node-scheduler/internal/node/scheduler	[no test files]
+ok  	github.com/10wvw01/node-scheduler/internal/node/scheduler/scoring	0.005s
+?   	github.com/10wvw01/node-scheduler/internal/node/taskstate	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/pluginloader	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/resourceprobe	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/timing	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/resource	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/manager	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/taskqueue	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/taskapi	[no test files]
+ok  	github.com/10wvw01/node-scheduler/tests/app	0.008s
+ok  	github.com/10wvw01/node-scheduler/tests/manager	0.303s
+ok  	github.com/10wvw01/node-scheduler/tests/node	0.019s
+ok  	github.com/10wvw01/node-scheduler/tests/noderesource	0.002s
+ok  	github.com/10wvw01/node-scheduler/tests/resource	0.002s
+ok  	github.com/10wvw01/node-scheduler/tests/runtime	16.017s
+ok  	github.com/10wvw01/node-scheduler/tests/scheduler	0.216s
+ok  	github.com/10wvw01/node-scheduler/tests/taskapi	0.006s
++ go vet ./...
++ go test -race -count=1 ./...
+?   	github.com/10wvw01/node-scheduler/cmd/node-scheduler	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/actor/pb	[no test files]
+ok  	github.com/10wvw01/node-scheduler/internal/actor/protoactor	2.239s
+ok  	github.com/10wvw01/node-scheduler/internal/node	1.252s
+ok  	github.com/10wvw01/node-scheduler/internal/node/discovery	1.027s
+ok  	github.com/10wvw01/node-scheduler/internal/node/noderesource	1.016s
+?   	github.com/10wvw01/node-scheduler/internal/node/scheduler	[no test files]
+ok  	github.com/10wvw01/node-scheduler/internal/node/scheduler/scoring	1.026s
+?   	github.com/10wvw01/node-scheduler/internal/node/taskstate	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/pluginloader	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/resourceprobe	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/platform/timing	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/resource	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/manager	[no test files]
+?   	github.com/10wvw01/node-scheduler/internal/runtime/taskqueue	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/runtime	[no test files]
+?   	github.com/10wvw01/node-scheduler/pkg/taskapi	[no test files]
+ok  	github.com/10wvw01/node-scheduler/tests/app	1.048s
+ok  	github.com/10wvw01/node-scheduler/tests/manager	1.316s
+ok  	github.com/10wvw01/node-scheduler/tests/node	1.046s
+ok  	github.com/10wvw01/node-scheduler/tests/noderesource	1.019s
+ok  	github.com/10wvw01/node-scheduler/tests/resource	1.019s
+ok  	github.com/10wvw01/node-scheduler/tests/runtime	17.793s
+ok  	github.com/10wvw01/node-scheduler/tests/scheduler	1.313s
+ok  	github.com/10wvw01/node-scheduler/tests/taskapi	1.018s

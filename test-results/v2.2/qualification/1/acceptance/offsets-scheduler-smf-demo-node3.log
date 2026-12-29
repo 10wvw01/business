@@ -1,0 +1,2 @@
+GROUP                    TOPIC             PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                                      HOST            CLIENT-ID
+scheduler-smf-demo-node3 pool-events-node3 0          -               0               -               node-scheduler@5fdfe7dd4336 (github.com/segmentio/kafka-go)-d86d0eda-2848-46e6-bfb9-3e07d3165092 /172.19.0.8     node-scheduler@5fdfe7dd4336 (github.com/segmentio/kafka-go)

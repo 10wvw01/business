@@ -1,0 +1,5 @@
+build/business-runtime: OK
+build/libvoicetask.so: OK
+build/data-pool: OK
+build/node-scheduler: OK
+build/app.json: OK

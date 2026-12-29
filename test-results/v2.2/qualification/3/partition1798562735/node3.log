@@ -1,0 +1,82 @@
+2026/12/29 16:45:38 sample=2300 id={SchedulerEpoch:688446da-f4e3-496b-9421-2985e22bd4a1 ProcessID:e7235a69-516d-459f-ab06-511a16309115 RuntimeID:runtime-node3} groups=[{GroupID:14560 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:20 Memory:13770752 Queue:0}}] slots=32
+2026/12/29 16:45:41 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:42 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:42 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:42 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:42 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:42 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:43 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:43 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:43 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:43 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:43 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:44 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:44 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:44 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:44 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:45 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:45 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:45 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:45 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:45 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:46 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:46 register=node2:8090 err=future: timeout
+2026/12/29 16:45:46 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:46 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:46 register=node1:8090 err=future: timeout
+2026/12/29 16:45:46 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:46 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:47 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:47 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:47 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:47 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:47 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:48 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:48 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:48 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:48 sample=2400 id={SchedulerEpoch:688446da-f4e3-496b-9421-2985e22bd4a1 ProcessID:e7235a69-516d-459f-ab06-511a16309115 RuntimeID:runtime-node3} groups=[{GroupID:14560 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:20 Memory:13783040 Queue:0}}] slots=32
+2026/12/29 16:45:48 subscription ended: failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+2026/12/29 16:45:48 subscribed kafka topic=pool-events-node3 group=scheduler-smf-demo-node3
+[2m4:45PM[0m [92mINF[0m [DeadLetter] [2mlib=[0mProto.Actor [2msystem=[0m9ezPA5XU6qdXJDYkiKfGRx [2mpid=[0m"Address:\"node3:8090\"  Id:\"future$22\"" [2mmessage=[0m"version:\"2.0\"  request_id:\"7c13a2e8-32f0-4518-ae82-c0d8f058abae\"  sender:{node_id:\"node2\"  epoch:\"62ec23d8-b04a-4322-a96c-f4418f5e0c14\"}  target_id:\"node3\"  target_epoch:\"688446da-f4e3-496b-9421-2985e22bd4a1\"  kind:\"Sync\"  code:\"UNREGISTERED\"  detail:\"UNREGISTERED\"" [2msender=[0m<nil>
+[2m4:45PM[0m [92mINF[0m [DeadLetter] [2mlib=[0mProto.Actor [2msystem=[0m9ezPA5XU6qdXJDYkiKfGRx [2mpid=[0m"Address:\"node3:8090\"  Id:\"future$21\"" [2mmessage=[0m"version:\"2.0\"  request_id:\"e96134fb-0b99-463b-a7c7-fc6de1675f10\"  sender:{node_id:\"node1\"  epoch:\"f63e0d4e-9df2-4276-96cc-16b68413e2c1\"}  target_id:\"node3\"  target_epoch:\"688446da-f4e3-496b-9421-2985e22bd4a1\"  kind:\"Sync\"  code:\"UNREGISTERED\"  detail:\"UNREGISTERED\"" [2msender=[0m<nil>
+2026/12/29 16:45:50 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=39 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:45:50 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=295 available=cpu_m:1100  memory_bytes:402653184
+[2m4:45PM[0m [92mINF[0m [DeadLetter] [2mlib=[0mProto.Actor [2msystem=[0m9ezPA5XU6qdXJDYkiKfGRx [2mthrottled=[0m3
+2026/12/29 16:45:51 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=40 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:45:51 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=296 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:52 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=41 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:45:52 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=297 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:53 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=42 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:45:53 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=298 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:54 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=43 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:45:54 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=299 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:55 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=44 available=cpu_m:261  memory_bytes:402653184
+2026/12/29 16:45:55 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=300 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:56 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=45 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:45:56 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=301 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:57 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=46 available=cpu_m:52  memory_bytes:402653184
+2026/12/29 16:45:57 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=302 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:45:58 sample=2500 id={SchedulerEpoch:688446da-f4e3-496b-9421-2985e22bd4a1 ProcessID:e7235a69-516d-459f-ab06-511a16309115 RuntimeID:runtime-node3} groups=[{GroupID:14560 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:18 Memory:13783040 Queue:0}}] slots=32
+2026/12/29 16:45:58 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=47 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:45:58 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=303 available=cpu_m:885  memory_bytes:402653184
+2026/12/29 16:45:59 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=48 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:45:59 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=304 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:46:00 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=49 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:46:00 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=305 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:46:01 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=50 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:46:01 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=306 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:46:02 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=51 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:46:02 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=307 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:46:03 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=52 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:46:03 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=308 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:46:04 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=53 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:46:04 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=309 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:46:05 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=54 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:46:05 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=310 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:46:06 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=55 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:46:06 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=311 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:46:07 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=56 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:46:07 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=312 available=cpu_m:1100  memory_bytes:402653184
+2026/12/29 16:46:08 sample=2600 id={SchedulerEpoch:688446da-f4e3-496b-9421-2985e22bd4a1 ProcessID:e7235a69-516d-459f-ab06-511a16309115 RuntimeID:runtime-node3} groups=[{GroupID:14560 ParentGroupID: Limit:{CPU:1200 Memory:536870912 Queue:0} Used:{CPU:21 Memory:14159872 Queue:0}}] slots=32
+2026/12/29 16:46:08 report node=node1 epoch=f63e0d4e-9df2-4276-96cc-16b68413e2c1 seq=57 available=cpu_m:300  memory_bytes:402653184
+2026/12/29 16:46:08 report node=node2 epoch=62ec23d8-b04a-4322-a96c-f4418f5e0c14 seq=313 available=cpu_m:1100  memory_bytes:402653184

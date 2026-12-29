@@ -1,0 +1,26 @@
+{
+  "node_id": "node2",
+  "actor": {
+    "provider": "protoactor",
+    "listen": "0.0.0.0:8090",
+    "advertise_addr": "node2:8090"
+  },
+  "discovery": {
+    "mode": "auto",
+    "seed_nodes": [
+      "node1:8090"
+    ],
+    "sync_interval_ms": 5000,
+    "offline_timeout_ms": 10000
+  },
+  "resource": {
+    "broadcast_interval_ms": 1000,
+    "expire_timeout_ms": 3000
+  },
+  "scheduling": {
+    "cpu_threshold": 0.1,
+    "memory_threshold": 0.1,
+    "max_hops": 0,
+    "remote_dispatch_timeout_ms": 500
+  }
+}

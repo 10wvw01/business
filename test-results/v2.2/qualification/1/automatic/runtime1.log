@@ -1,0 +1,34 @@
+runtime1-1  | 2026/12/29 16:32:18 v2.2 commit=dev go1.24.13 linux/amd64 {Limits:{MaxInflightEvents:1 WorkerCount:1 MaxInflightDispatch:4 QueueCapacity:32 DispatchTimeout:100ms AcceptDeadline:500ms} App:/opt/pheromone/config/app.json SO:/opt/pheromone/so Dir:/run/pheromone/ipc Pool:/run/pheromone/ipc/datapool.sock Node:/run/pheromone/ipc/node.sock Runtime:/run/pheromone/ipc/runtime/runtime-node1.sock ID:runtime-node1 Control:1048576 Frame:25165824 Object:16777216 Workers:2 Tasks:128 Messages:128 Connections:64 RPC:3s Event:500ms Message:1s SDK:3s Dedup:10m0s}
+runtime1-1  | 2026/12/29 16:32:18 app=smf-demo config_sha256=5f1ee228dd2859c2827ad36d0f76a5f0f15566a80acd619ade143625ef20e5f0
+runtime1-1  | 2026/12/29 16:32:18 listen=/run/pheromone/ipc/runtime/runtime-node1.sock mode=0660
+runtime1-1  | [2m4:32PM[0m [92mINF[0m actor system started [2mlib=[0mProto.Actor [2msystem=[0mZf3Rm6VaSugYPTNxatwTgC [2mid=[0mZf3Rm6VaSugYPTNxatwTgC
+runtime1-1  | 2026/12/29 16:32:18 kafka ingress subscribed topic=business-input-node1 group=business-ingress-node1
+runtime1-1  | 2026/12/29 16:32:18 so=libvoicetask.so sha256=46b4c5de0f03da35a3c063528bd663f85cf9d6fba3882e2f703d54c1a44bb778
+runtime1-1  | 2026/12/29 16:32:18 registered identity={RuntimeIdentity:{SchedulerEpoch:429949c9-46cc-49ad-8e88-ede2db84e9b9 ProcessID:dbbc70ea-c70c-4941-b83f-7d3236820557 RuntimeID:runtime-node1} Interval:100000000}
+runtime1-1  | 2026/12/29 16:32:31 point=ingress ns=13373792370 unix_ns=1798561951368779608 session="kafka-fa5536d2b3d30f8a"
+runtime1-1  | 2026/12/29 16:32:31 metric=put ns=15129243 ref=smf-demo/SessionDataA/dcb3b4e5-ebf1-4834-b330-897651ab6625
+runtime1-1  | 2026/12/29 16:32:31 kafka ingress stored key="kafka-fa5536d2b3d30f8a" partition=0 offset=28 ref=yunhe-v22/smf-demo/SessionDataA/dcb3b4e5-ebf1-4834-b330-897651ab6625
+runtime1-1  | 2026/12/29 16:32:31 point=T16 ns=13440770447 unix_ns=1798561951435757704 message=55359f41-ad2c-4481-924b-c28c5ea40ba6 key=smf-demo/ResultDataB/b58304d0-647c-4f35-a2d4-a130d636ef6a
+runtime1-1  | 2026/12/29 16:32:31 metric=get ns=5814589 ref=smf-demo/ResultDataB/b58304d0-647c-4f35-a2d4-a130d636ef6a
+runtime1-1  | 2026/12/29 16:32:31 business callback received refs=1
+runtime1-1  | 2026/12/29 16:32:31 callback_complete payload={"SessionID":"kafka-fa5536d2b3d30f8a","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/b58304d0-647c-4f35-a2d4-a130d636ef6a","type":"ResultDataB"}] at_unix_ns=1798561951441653296
+runtime1-1  | 2026/12/29 16:32:31 message=55359f41-ad2c-4481-924b-c28c5ea40ba6 pid=dbbc70ea-c70c-4941-b83f-7d3236820557 ack=true reason=
+runtime1-1  | 2026/12/29 16:32:52 point=ingress ns=34138923734 unix_ns=1798561972133911072 session="fault-b7fb9d-before0"
+runtime1-1  | 2026/12/29 16:32:52 metric=put ns=14615499 ref=smf-demo/SessionDataA/1ca5ebb1-16d6-48cb-9468-e45f57da6590
+runtime1-1  | 2026/12/29 16:32:52 kafka ingress stored key="fault-b7fb9d-before0" partition=0 offset=29 ref=yunhe-v22/smf-demo/SessionDataA/1ca5ebb1-16d6-48cb-9468-e45f57da6590
+runtime1-1  | 2026/12/29 16:32:52 point=T16 ns=34277648352 unix_ns=1798561972272634991 message=1a560ce7-3d82-4cf3-a510-1322f52309f0 key=smf-demo/ResultDataB/f0827465-a956-4643-a882-dab7a612f506
+runtime1-1  | 2026/12/29 16:32:52 metric=get ns=5470427 ref=smf-demo/ResultDataB/f0827465-a956-4643-a882-dab7a612f506
+runtime1-1  | 2026/12/29 16:32:52 business callback received refs=1
+runtime1-1  | 2026/12/29 16:32:52 callback_complete payload={"SessionID":"fault-b7fb9d-before0","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/f0827465-a956-4643-a882-dab7a612f506","type":"ResultDataB"}] at_unix_ns=1798561972278355478
+runtime1-1  | 2026/12/29 16:32:52 message=1a560ce7-3d82-4cf3-a510-1322f52309f0 pid=dbbc70ea-c70c-4941-b83f-7d3236820557 ack=true reason=
+runtime1-1  | 2026/12/29 16:32:54 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+runtime1-1  | 2026/12/29 16:32:55 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+runtime1-1  | 2026/12/29 16:33:05 kafka ingress retry fetch error=failed to dial: failed to open connection to kafka:9092: dial tcp: lookup kafka on 127.0.0.11:53: server misbehaving
+runtime1-1  | 2026/12/29 16:33:48 point=ingress ns=90571432756 unix_ns=1798562028566419876 session="fault-b7fb9d-recovered10"
+runtime1-1  | 2026/12/29 16:33:48 metric=put ns=15982927 ref=smf-demo/SessionDataA/bcef45fb-9e85-43a9-b57b-aeb8f26fd9ab
+runtime1-1  | 2026/12/29 16:33:48 kafka ingress stored key="fault-b7fb9d-recovered10" partition=0 offset=30 ref=yunhe-v22/smf-demo/SessionDataA/bcef45fb-9e85-43a9-b57b-aeb8f26fd9ab
+runtime1-1  | 2026/12/29 16:33:48 point=T16 ns=90713528499 unix_ns=1798562028708515830 message=5c3167d3-139b-4d05-8b90-76b2a6f4c9f0 key=smf-demo/ResultDataB/c674ca58-0658-4aa2-b8e4-37ed98dd9422
+runtime1-1  | 2026/12/29 16:33:48 metric=get ns=9029792 ref=smf-demo/ResultDataB/c674ca58-0658-4aa2-b8e4-37ed98dd9422
+runtime1-1  | 2026/12/29 16:33:48 business callback received refs=1
+runtime1-1  | 2026/12/29 16:33:48 callback_complete payload={"SessionID":"fault-b7fb9d-recovered10","Code":0} refs=[{"bucket":"yunhe-v22","object_key":"smf-demo/ResultDataB/c674ca58-0658-4aa2-b8e4-37ed98dd9422","type":"ResultDataB"}] at_unix_ns=1798562028717636864
+runtime1-1  | 2026/12/29 16:33:48 message=5c3167d3-139b-4d05-8b90-76b2a6f4c9f0 pid=dbbc70ea-c70c-4941-b83f-7d3236820557 ack=true reason=

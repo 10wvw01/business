@@ -1,0 +1,44 @@
+ Container yunhe-v22-kafka-minio-1  Running
+ Container yunhe-v22-kafka-init-volume-1  Creating
+ Container yunhe-v22-kafka-init-volume-1  Created
+ Container yunhe-v22-kafka-init-volume-1  Starting
+ Container yunhe-v22-kafka-init-volume-1  Started
+ Container yunhe-v22-kafka-init-volume-1  Waiting
+ Container yunhe-v22-kafka-init-volume-1  Exited
+ Container yunhe-v22-kafka-kafka-1  Starting
+ Container yunhe-v22-kafka-kafka-1  Started
+[2026-12-29 16:04:04,809] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:04,836] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:04,941] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:05,151] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:05,662] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:06,582] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:07,500] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:08,514] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:09,529] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:10,446] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2026-12-29 16:04:11,465] WARN [AdminClient clientId=adminclient-1] Connection to node -1 (kafka/172.18.0.2:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/ubuntu/codes/yunhe/business/scripts/v22kafka/lab.py", line 127, in setup
+    until(lambda: (run([WORK/"objects"],env=env),True)[1])
+  File "/home/ubuntu/codes/yunhe/business/scripts/v22kafka/lab.py", line 33, in until
+    v = f()
+        ^^^
+  File "/home/ubuntu/codes/yunhe/business/scripts/v22kafka/lab.py", line 127, in <lambda>
+    until(lambda: (run([WORK/"objects"],env=env),True)[1])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/codes/yunhe/business/scripts/v22kafka/lab.py", line 21, in run
+    return sp.check_output([str(a) for a in args], text=True, **kwargs).strip()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/codes/yunhe/business/build/v22kafka/objects'

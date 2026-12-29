@@ -1,0 +1,58 @@
+1798562105131956060 parallel1 40
+{'case': 'parallel1', 'count': 40, 'acked': 40, 'success': 40, 'no_resource': 0, 'other': 0, 'seconds': 2.43528845, 'tps': 16.425158999132115, 'node1': 0, 'node2': 15, 'node3': 25, 'mean': 58.14988845, 'p50': 36.823681, 'p95': 142.009169, 'p99': 249.068685, 'maximum': 249.068685}
+1798562108292518781 parallel2 40
+{'case': 'parallel2', 'count': 40, 'acked': 40, 'success': 40, 'no_resource': 0, 'other': 0, 'seconds': 2.031669693, 'tps': 19.688239745770524, 'node1': 0, 'node2': 15, 'node3': 25, 'mean': 98.01323795, 'p50': 86.709455, 'p95': 178.871855, 'p99': 231.862096, 'maximum': 231.862096}
+1798562111004102659 parallel4 40
+{'case': 'parallel4', 'count': 40, 'acked': 40, 'success': 39, 'no_resource': 1, 'other': 0, 'seconds': 1.891661307, 'tps': 20.616798501762663, 'node1': 0, 'node2': 15, 'node3': 24, 'mean': 182.83636392307693, 'p50': 174.896825, 'p95': 324.3818, 'p99': 337.401495, 'maximum': 337.401495}
+1798562113627179171 parallel8 40
+{'case': 'parallel8', 'count': 40, 'acked': 40, 'success': 36, 'no_resource': 4, 'other': 0, 'seconds': 1.333177075, 'tps': 27.00316460212159, 'node1': 0, 'node2': 15, 'node3': 21, 'mean': 251.36495780555555, 'p50': 256.550663, 'p95': 408.746701, 'p99': 409.042099, 'maximum': 409.042099}
+1798562115704703997 parallel16 48
+{'case': 'parallel16', 'count': 48, 'acked': 48, 'success': 40, 'no_resource': 8, 'other': 0, 'seconds': 1.280249268, 'tps': 31.243915540360224, 'node1': 0, 'node2': 23, 'node3': 17, 'mean': 381.57527105, 'p50': 417.309154, 'p95': 532.221733, 'p99': 631.330638, 'maximum': 631.330638}
+1798562117775178188 parallel32 96
+{'case': 'parallel32', 'count': 96, 'acked': 96, 'success': 55, 'no_resource': 41, 'other': 0, 'seconds': 2.151796432, 'tps': 25.560038664475304, 'node1': 0, 'node2': 19, 'node3': 36, 'mean': 656.3296666, 'p50': 733.381761, 'p95': 894.229442, 'p99': 912.812084, 'maximum': 912.812084}
+1798562120618662856 parallel64 192
+{'case': 'parallel64', 'count': 192, 'acked': 192, 'success': 108, 'no_resource': 84, 'other': 0, 'seconds': 4.171407433, 'tps': 25.89054215745317, 'node1': 0, 'node2': 36, 'node3': 72, 'mean': 1220.1672116203704, 'p50': 1410.300671, 'p95': 1598.759628, 'p99': 1627.412592, 'maximum': 1628.187399}
+1798562125473275486 parallel128 384
+{'case': 'parallel128', 'count': 384, 'acked': 384, 'success': 210, 'no_resource': 174, 'other': 0, 'seconds': 7.865588972, 'tps': 26.69857282748438, 'node1': 0, 'node2': 114, 'node3': 96, 'mean': 2195.7999425904763, 'p50': 2499.807277, 'p95': 2877.327775, 'p99': 2927.975076, 'maximum': 2940.156651}
+1798562134035248476 rate10 50
+{'case': 'rate10', 'count': 50, 'acked': 50, 'success': 50, 'no_resource': 0, 'other': 0, 'seconds': 4.929914564, 'tps': 10.142163591458134, 'node1': 0, 'node2': 25, 'node3': 25, 'mean': 39.00048408, 'p50': 37.191081, 'p95': 50.135911, 'p99': 90.518943, 'maximum': 90.518943}
+1798562139669393854 rate50 250
+{'case': 'rate50', 'count': 250, 'acked': 250, 'success': 127, 'no_resource': 123, 'other': 0, 'seconds': 5.44477261, 'tps': 23.325124683214273, 'node1': 0, 'node2': 65, 'node3': 62, 'mean': 669.4151101338583, 'p50': 596.043036, 'p95': 1178.211474, 'p99': 1227.09963, 'maximum': 1232.227118}
+1798562145853405132 rate100 500
+{'case': 'rate100', 'count': 500, 'acked': 500, 'success': 301, 'no_resource': 199, 'other': 0, 'seconds': 10.882592982, 'tps': 27.65884936594241, 'node1': 0, 'node2': 167, 'node3': 134, 'mean': 3134.6888767508303, 'p50': 3171.030056, 'p95': 5707.156111, 'p99': 5908.35039, 'maximum': 6034.556227}
+1798562157464433230 rate200 1000
+{'case': 'rate200', 'count': 1000, 'acked': 1000, 'success': 587, 'no_resource': 413, 'other': 0, 'seconds': 22.518782653, 'tps': 26.06712845207015, 'node1': 0, 'node2': 282, 'node3': 305, 'mean': 8730.887615197615, 'p50': 8608.450686, 'p95': 16716.73486, 'p99': 17397.317479, 'maximum': 17544.618964}
+1798562181032734256 rate500 2500
+{'case': 'rate500', 'count': 2500, 'acked': 2500, 'success': 1528, 'no_resource': 972, 'other': 0, 'seconds': 50.153605336, 'tps': 30.46640395567354, 'node1': 0, 'node2': 749, 'node3': 779, 'mean': 23842.47036774869, 'p50': 24242.752283, 'p95': 42944.601892, 'p99': 44654.429609, 'maximum': 44883.101839}
+1798562231983664032 size1024 5
+{'case': 'size1024', 'count': 5, 'acked': 5, 'success': 5, 'no_resource': 0, 'other': 0, 'seconds': 1.3846309, 'tps': 3.61107064705836, 'node1': 0, 'node2': 1, 'node3': 4, 'mean': 51.351849200000004, 'p50': 52.494164, 'p95': 58.9842, 'p99': 58.9842, 'maximum': 58.9842}
+1798562234378424872 size10240 5
+{'case': 'size10240', 'count': 5, 'acked': 5, 'success': 5, 'no_resource': 0, 'other': 0, 'seconds': 1.382069317, 'tps': 3.6177635510014, 'node1': 0, 'node2': 2, 'node3': 3, 'mean': 55.0909274, 'p50': 56.154283, 'p95': 61.479995, 'p99': 61.479995, 'maximum': 61.479995}
+1798562236796586329 size102400 5
+{'case': 'size102400', 'count': 5, 'acked': 5, 'success': 5, 'no_resource': 0, 'other': 0, 'seconds': 1.518706249, 'tps': 3.292275911350385, 'node1': 0, 'node2': 3, 'node3': 2, 'mean': 163.8609028, 'p50': 171.238134, 'p95': 195.582166, 'p99': 195.582166, 'maximum': 195.582166}
+1798562239358724254 size1048576 1
+{'case': 'size1048576', 'count': 1, 'acked': 0, 'success': 0, 'no_resource': 0, 'other': 0, 'seconds': 0.068973162, 'tps': 0.0, 'node1': 0, 'node2': 0, 'node3': 0}
+1798562240633279426 size10485760 1
+{'case': 'size10485760', 'count': 1, 'acked': 0, 'success': 0, 'no_resource': 0, 'other': 0, 'seconds': 0.222785835, 'tps': 0.0, 'node1': 0, 'node2': 0, 'node3': 0}
+yunhe-qualification-runtime2-1
+
+yunhe-qualification-runtime3-1
+
+1798562245451331070 limit0.7256m 90
+{'case': 'limit0.7256m', 'count': 90, 'acked': 90, 'success': 87, 'no_resource': 3, 'other': 0, 'seconds': 3.002651672, 'tps': 28.97438980727699, 'node1': 0, 'node2': 37, 'node3': 50, 'mean': 53.46729232183908, 'p50': 44.200965, 'p95': 120.154969, 'p99': 164.366967, 'maximum': 164.366967}
+yunhe-qualification-runtime2-1
+
+yunhe-qualification-runtime3-1
+
+1798562252383147863 limit1.2512m 90
+{'case': 'limit1.2512m', 'count': 90, 'acked': 90, 'success': 90, 'no_resource': 0, 'other': 0, 'seconds': 2.995364469, 'tps': 30.046427048006755, 'node1': 0, 'node2': 45, 'node3': 45, 'mean': 45.678288155555556, 'p50': 38.707994, 'p95': 105.514982, 'p99': 156.292465, 'maximum': 156.292465}
+yunhe-qualification-runtime2-1
+
+yunhe-qualification-runtime3-1
+
+1798562259311909408 limit1.6768m 90
+{'case': 'limit1.6768m', 'count': 90, 'acked': 90, 'success': 90, 'no_resource': 0, 'other': 0, 'seconds': 2.996538403, 'tps': 30.03465595832045, 'node1': 0, 'node2': 53, 'node3': 37, 'mean': 48.25575623333334, 'p50': 35.286565, 'p95': 143.478351, 'p99': 177.308341, 'maximum': 177.308341}
+yunhe-qualification-runtime2-1
+
+yunhe-qualification-runtime3-1
+

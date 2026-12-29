@@ -1,0 +1,8 @@
+ok  	github.com/10wvw01/business/tests/integration	0.028s
+Loaded image: yunhe-v22:kafka
+ Container yunhe-v22-kafka-minio-1  Running
+ Container yunhe-v22-kafka-kafka-1  Running
+ Container yunhe-v22-kafka-init-volume-1  Starting
+ Container yunhe-v22-kafka-init-volume-1  Started
+ Container yunhe-v22-kafka-init-volume-1  Waiting
+ Container yunhe-v22-kafka-init-volume-1  Exited
