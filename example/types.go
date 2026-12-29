@@ -1,4 +1,4 @@
-package business
+package example
 
 type SessionDataA struct {
 	SessionID string

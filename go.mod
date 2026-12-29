@@ -5,15 +5,16 @@ go 1.24.0
 toolchain go1.24.13
 
 require (
-	github.com/10wvw01/data-pool v0.0.0-20261228003617-9344ecbb2a46
-	github.com/10wvw01/node-scheduler v0.0.0-20261228004351-270552003356
+	github.com/segmentio/kafka-go v0.4.49
+	github.com/10wvw01/data-pool v0.0.0-20261229152047-2455f55b350d
+	github.com/10wvw01/node-scheduler v0.0.0-20261229151943-04deb9525e98
 	github.com/10wvw01/node-scheduler/common v0.0.0-20261228003322-069afaae12c7
 )
 
 require (
 	github.com/Workiva/go-datastructures v1.1.5 // indirect
 	github.com/asynkron/gofun v0.0.0-20220329210725-34fed760f4c2 // indirect
-	github.com/asynkron/protoactor-go v0.0.0-20250811172452-bf7e35c78401 // indirect
+	github.com/asynkron/protoactor-go v0.0.0-20250811172452-bf7e35c78401
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/dustin/go-humanize v1.0.1 // indirect

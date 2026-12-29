@@ -21,7 +21,7 @@ func TestBuiltPlugin(t *testing.T) {
 				args = append(args, "-race")
 			}
 		}
-		if out, e := exec.Command("go", append(args, "../../plugin")...).CombinedOutput(); e != nil {
+		if out, e := exec.Command("go", append(args, "../../example/plugin")...).CombinedOutput(); e != nil {
 			t.Fatal(e, string(out))
 		}
 	}

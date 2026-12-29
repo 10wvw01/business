@@ -12,7 +12,9 @@ import (
 func main() {
 	ctx, cancel := signal.NotifyContext(context.Background(), syscall.SIGTERM, syscall.SIGINT)
 	defer cancel()
-	if e := rt.Run(ctx, business.NewActor()); e != nil {
+	a := business.NewActor(cancel)
+	if e := rt.Run(ctx, a); e != nil {
 		log.Fatal(e)
 	}
+	if e := a.Error(); e != nil { log.Fatal(e) }
 }

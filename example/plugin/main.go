@@ -3,7 +3,7 @@ package main
 import (
 	"bytes"
 	"errors"
-	b "github.com/10wvw01/business/business"
+	b "github.com/10wvw01/business/example"
 	c "github.com/10wvw01/node-scheduler/common/contract"
 	a "github.com/10wvw01/node-scheduler/pkg/taskapi"
 	"log"

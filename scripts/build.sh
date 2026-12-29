@@ -4,7 +4,7 @@ export CGO_ENABLED=1
 test "$(go env GOVERSION)" = go1.24.13
 mkdir -p build
 go build -tags "${RUNTIME_TAGS:-}" -o build/business-runtime ./cmd/business-runtime
-go build -buildmode=plugin -o build/libvoicetask.so ./plugin
+go build -buildmode=plugin -o build/libvoicetask.so ./example/plugin
 CHECK_SO="$PWD/build/libvoicetask.so" go test -count=1 ./tests/integration
 if [[ ${1:-} == all ]]; then
   node=$(go list -m -f '{{.Dir}}' github.com/10wvw01/node-scheduler)
